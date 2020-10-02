@@ -1,18 +1,19 @@
 ## Yleistä
 
-Evaka on varhaiskasvatuksen toiminnanohjausjärjestelmä, jolla voidaan
+eVaka on varhaiskasvatuksen toiminnanohjausjärjestelmä, jolla voidaan
 hallita koko varhaiskasvatuksen elinkaari aina varhaiskasvatukseen 
 hakeutumisesta operatiiviseen toimintaan ja tietojen lakisääteiseen
 säilyttämiseen asti.
 
-Evaka on selainpohjainen järjestelmä, johon kirjaudutaan roolista riippuen erilaisilla tunnistautumisjärjestelmillä. Kuntalainen kirjautuu järjestelmään hyödyntäen vahvaa tunnistautumista. Kunnan työntekijä voi toimia järjestelmässä eri rooleissa, hän kirjautuu järjestelmään tavallisesti hyödyntäen kunnan omaa käyttäjänhallintajärjestelmää.
+eVaka on selainpohjainen järjestelmä, johon kirjaudutaan roolista riippuen erilaisilla tunnistautumisjärjestelmillä. Kuntalainen kirjautuu järjestelmään hyödyntäen vahvaa tunnistautumista. Kunnan työntekijä voi toimia järjestelmässä eri rooleissa, hän kirjautuu järjestelmään tavallisesti hyödyntäen kunnan omaa käyttäjänhallintajärjestelmää.
 
+![eVakan kontekstikaavio](images/evaka-context.png)
 
 ## Infrastruktuuri
 
-Evakan infrastruktuuri perustuu julkisen pilvipalvelualustan käyttöön,
+eVakan infrastruktuuri perustuu julkisen pilvipalvelualustan käyttöön,
 hyödyntäen tarkoituksenmukaisesti alustan valmiita palveluja, kuitenkin
-siten, ettei alusta itsessään rajoita kehittämistä. Evakan 
+siten, ettei alusta itsessään rajoita kehittämistä. eVakan 
 pilvipalvelualusta on [Amazon Web Services](https://aws.amazon.com) (AWS).
 
 Tärkeimmät käytössä olevat palvelut
@@ -26,7 +27,7 @@ Tärkeimmät käytössä olevat palvelut
 
 ## Arkkitehtuuri ja teknologiat
 
-Evakan teknologiavalinnoissa on painotettu teknologioiden yleisyyttä ja helppokäyttöisyyttä. Käytössä olevien teknologioiden määrää on
+eVakan teknologiavalinnoissa on painotettu teknologioiden yleisyyttä ja helppokäyttöisyyttä. Käytössä olevien teknologioiden määrää on
 tietoisesti pyritty pitämään mahdollisimman pienenä, jotta järjestelmän
 kehitys olisi yhdenmukaista, loogista ja tehokasta.
 
@@ -36,10 +37,11 @@ kompleksisuutta ja riippuvuuksia. Sen sijaan toteutuksessa on
 tavoiteltu aina mahdollisimman suoraviivaista ja yksinkertaista toteutustapaa, johon yleensä päästään ilman erillisiä apuvälineitä.
 Tarkoituksenmukaisissa tilanteissa, kuten käyttöliittymäkerroksessa, kehyksiä on kuitenkin hyödynnetty.
 
+![eVakan säiliökaavio](images/evaka-container.png)
 
 ### Frontend
 
-Evakan käyttöliittymäkerros, eli nk. frontend-kerros on toteutettu kahdella eri käyttöliittymäkehyksellä. Suurin osa käyttöliittymästä on
+eVakan käyttöliittymäkerros, eli nk. frontend-kerros on toteutettu kahdella eri käyttöliittymäkehyksellä. Suurin osa käyttöliittymästä on
 toteutettu [React Framework](https://reactjs.org) -kehyksellä. Osa käyttöliittymästä on toteutettu [VueJS](https://vuejs.org) -kehyksellä. Kaikki uusi käyttöliittymätoiminnallisuus toteutetaan React:illa ja VueJS-toteutusta pyritään siirtämään React:in piiriin mahdollisuuksien
 mukaan.
 
@@ -53,9 +55,9 @@ Lisäksi käyttöliittymäkerroksessa on käytetty seuraavia kirjastoja tai tekn
 
 ### API Gateway
 
-Evakan API Gateway huolehtii käyttäjän autentikoimisesta ja 
+eVakan API Gateway huolehtii käyttäjän autentikoimisesta ja 
 yhdistää tarvittaessa käyttöliittymäkerrokselle lähetettävää dataa. 
-Evakan arkkitehtuuriperiaatteiden mukaisesti API Gateway kuitenkin 
+eVakan arkkitehtuuriperiaatteiden mukaisesti API Gateway kuitenkin 
 välittää lähinnä välittää käyttöliittymäkerroksen (frontend) kutsut palvelukerrokselle (service).
 
 API Gateway on toteutettu [NodeJS](https://nodejs.org)

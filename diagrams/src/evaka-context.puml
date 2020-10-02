@@ -1,0 +1,46 @@
+' SPDX-FileCopyrightText: 2017-2020 City of Espoo
+'
+' SPDX-License-Identifier: LGPL-2.1-or-later
+
+@startuml 
+!includeurl https://raw.githubusercontent.com/RicardoNiepel/C4-PlantUML/release/1-0/C4_Context.puml
+
+title eVakan kontekstikaavio
+
+Person(hakija, "Kuntalainen", "Varhaiskasvatuksen tai esiopetuksen piirissä olevan lapsen huoltaja")
+System(evaka, "eVaka", "Järjestelmä varhaiskasvatukseen ja esiopetukseen hakemiseen ja hallintaan.")
+
+System_Ext(vtj, "Väestötietojärjestelmä", "Digi- ja väestötietoviraston palvelu kansalaisten tietojen hakemiseen")
+System_Ext(varda, "Varda", "Opetushallituksen järjestelmä varhaiskasvatuksen tilastointiin")
+System_Ext(koski, "Koski", "Opetushallituksen järjestelmä opintosuoritusten liittyen tutkintovaatimuksiin ja suorituksiin")
+System_Ext(suomifiviestit, "Suomi.fi -viestit", "Digi- ja väestötietoviraston palvelu paperisten ja sähköisten viestien lähettämiseen kansalaiselle")
+System_Ext(suomifi, "Suomi.fi -tunnistus", "Digi- ja väestötietoviraston kansallinen tunnistusportaali")
+System_Ext(ad, "Käyttäjätunnistus", "Virkamiesten tunnistaminen")
+System_Ext(finance, "Taloushallinto", "Kunnan taloushallinnon järjestelmä")
+
+Rel_R(hakija, evaka, "Hakee varhaiskasvatuspaikkaa huollettavalleen")
+Rel_U(hakija, suomifi, "Tunnistautuu")
+Rel_U(evaka, suomifi, "Ohjaa hakijan tunnistautumaan")
+Rel(evaka, ad, "Ohjaa kunnan työntekijän tunnistautumaan")
+Rel_U(evaka, vtj, "Hakee kuntalaisen tiedot ja huollettavat")
+Rel_U(evaka, varda, "Varhaiskasvatuksen tilastointi")
+Rel_U(evaka, koski, "Esiopetuksen ja valmistavan opetuksen opiskeluoikeudet")
+Rel_R(evaka, finance, "Lähettää varhaiskasvatuksen laskut")
+
+Rel(evaka, suomifiviestit, "Lähettää varhaiskasvatuksen päätökset kuntalaiselle")
+
+Boundary(kunnan_tyontekija, "Kunnan työntekijä") {
+  Person(palveluohjaaja, "Palveluohjaaja", "Vastaa oman palvelualueensa varhaiskasvatuksen sijoituksista ja päätöksistä")
+  Person(yksikon_esimies, "Yksikön esimies", "Vastaa yhdestä tai useammasta toimipisteestä, sekä yksikön henkilökunnasta")
+  Person(talouden_henkilo, "Talouden henkilö", "Huolehtii maksupäätöksistä ja laskuista")
+  Person(henkilokunta, "Henkilökunta", "Vastaa yksikköön sijoitettujen lasten poissaolomerkinnöistä")
+}
+
+Rel_U(palveluohjaaja, evaka, "Käsittelee hakemuksen, sijoittaa lapsen varhaiskasvatukseen ja tekee päätöksen")
+Rel_U(yksikon_esimies, evaka, "Ryhmittelee, merkitsee palvelutarpeet")
+Rel_U(henkilokunta, evaka, "Merkitsee poissaolot")
+Rel(talouden_henkilo, evaka, "Luo maksupäätökset ja laskut")
+
+Rel(kunnan_tyontekija, ad, "Tunnistautuu")
+
+@enduml
