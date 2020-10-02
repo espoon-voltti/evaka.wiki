@@ -1,5 +1,5 @@
 <p align="center">
-![eVaka](images/evaka-logo.png)
+<img src="images/evaka-logo.png" alt="eVaka" />
 </p>
 
 eVaka on moderneilla teknologioilla toteutettu avoimeen lähdekoodiin perustuva varhaiskasvatuksen toiminnanohjausjärjestelmä.
