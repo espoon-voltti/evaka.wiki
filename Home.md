@@ -1,4 +1,4 @@
-<p align="center">![eVakan logo]!(images/evaka-logo.png)</p>
+<p align="center">![eVakan logo](images/evaka-logo.png)</p>
 
 eVaka on moderneilla teknologioilla toteutettu avoimeen lähdekoodiin perustuva varhaiskasvatuksen toiminnanohjausjärjestelmä.
 
