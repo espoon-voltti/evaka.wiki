@@ -18,12 +18,13 @@ pilvipalvelualusta on [Amazon Web Services](https://aws.amazon.com) (AWS).
 
 Tärkeimmät käytössä olevat palvelut
 
-- Edustapalvelu (Amazon CloudFront) reitittää ja toimii välimuistina palveluiden edustalla
-- Sovelluksen käyttöliittymäkerros (frontend) tarjotaan CloudFrontin kautta AWS:n S3:sta
-- Palvelukerroksen palvelut (service) ajetaan Docker-containereissa ECS-klusterissa
-- Tietojen tallentamiseen käytetään PostgreSQL-tietokantapalvelinta RDS:ssa
-- Ajastettujen toimintojen ajamiseen käytetään AWS Lambda:a
-
+- Kuormantasaajat (AWS Elastic Load Balancing) ohjaavat liikennettä palveluiden edustalla ja ECS-klustereiden (Amazon Elastic Container Service) sisällä
+- Sovelluksen käyttöliittymäkerros (frontend) tarjotaan nginx:n kautta (Docker-kontti ECS-klusterissa) AWS:n S3:sta
+- Palvelukerroksen palvelut (service) ajetaan Docker-konteissa ECS-klusterissa
+- Tietojen tallentamiseen käytetään PostgreSQL-tietokantapalvelinta RDS:ssä
+- Sessioiden tallentamiseen ja palveluiden välimuistina käytetään Redistä (AWS ElastiCache)
+- Ajastettujen toimintojen ajamiseen käytetään AWS Lambda:a ja CloudWatch:ia
+- Salaisuuksia hallitaan Parameter Storessa (AWS Systems Manager)
 
 ## Arkkitehtuuri ja teknologiat
 
@@ -60,8 +61,8 @@ yhdistää tarvittaessa käyttöliittymäkerrokselle lähetettävää dataa.
 eVakan arkkitehtuuriperiaatteiden mukaisesti API Gateway kuitenkin 
 välittää lähinnä välittää käyttöliittymäkerroksen (frontend) kutsut palvelukerrokselle (service).
 
-API Gateway on toteutettu [NodeJS](https://nodejs.org)
--ohjelmointikielellä. Toteutuksessa on hyödynnetty mm. seuraavia kirjastoja:
+API Gateway on toteutettu [TypeScript](https://www.typescriptlang.org/)-ohjelmointikielellä,
+[NodeJS](https://nodejs.org)-runtime-ympäristössä. Toteutuksessa on hyödynnetty mm. seuraavia kirjastoja:
 
 - [ExpressJS](https://expressjs.org)
 - [PassportJS](http://www.passportjs.org/)
@@ -76,6 +77,7 @@ Palvelukerroksen toteuttamista ohjaavat samat arkkitehtuuriperiaatteet, kuin mui
 Tietokannan lisäksi palvelukerros integroituu erillisiin kolmannen osapuolen järjestelmiin. Tällaisia ovat mm. väestötietojärjestelmä (VTJ), valtakunnallinen Suomi.fi Viestit -palvelu, Opetushallituksen Varda- ja Koski-integraatiot, sekä erilaiset kuntakohtaiset taloushallinnon järjestelmät. Järjestelmiin pyritään integroitumaan REST/JSON -mekanismilla, tarvittaessa käytetään XML/SOAP -viestintää.
 
 Palvelukerros on Java-virtuaalikoneessa (JVM) ajettava ns. stand-alone -tyyppinen sovellus, joka on toteutettu Kotlin-ohjelmointikielellä. Sovelluksen ajamiseen ei tarvita erillistä sovelluspalvelinta, mutta ajoympäristössä on oltava Javan ajonaikainen ympäristö (JRE). Toteutuksen kannalta tärkeimpiä kirjastoja ja kehyksiä ovat mm.
+
 - [Spring Boot](https://spring.io/projects/spring-boot) sovelluksen stand-alone -ajamiseen
 - [Jdbi](https://jdbi.org/) tietokantayhteyksien käsittelyyn
 - [Jackson](https://github.com/FasterXML/jackson) JSON-käsittelyyn Java-ympäristössä
