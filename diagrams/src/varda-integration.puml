@@ -9,9 +9,9 @@ title eVakan Varda-integraatio
 System_Ext(varda, "Varda", "Opetushallituksen Varda-palvelu")
 
 Container_Boundary(aws, "AWS Virtual private cloud") {
-    Container(scheduler, "evaka-varda-update", "AWS Lambda Function", "Palvelu, joka kutsuu ajastetusti tietojen päivittämistä")
+    Container(scheduler, "evaka-scheduled-api-calls", "AWS Lambda Function + CloudWatch EventBridge rule", "Palvelu, joka kutsuu ajastetusti tietojen päivittämistä")
     Container_Boundary(api, "evaka-service") {
-        Component(controller, "VardaController", "Spring REST Controller", "Tarjoaa REST-rajapinnan päivitysajon käynnistämiseen")
+        Component(controller, "ScheduledOperationController", "Spring REST Controller", "Tarjoaa REST-rajapinnan päivitysajon käynnistämiseen")
         Component(service, "VardaService", "Spring service", "Toteuttaa Varda-sovelluslogiikan")
         Rel_L(controller, service, "Käyttää")
         Rel(service, varda, "Lähettää tiedot", "JSON / HTTPS")
