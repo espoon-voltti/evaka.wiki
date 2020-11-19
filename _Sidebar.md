@@ -1,4 +1,4 @@
-h2. Sisällysluettelo
+## Sisällysluettelo
 
 - [eVaka](Home.md)
 - [Yleinen arkkitehtuuridokumentaatio](Yleinen-arkkitehtuuridokumentaatio.md)
