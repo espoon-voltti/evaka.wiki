@@ -1,0 +1,26 @@
+' SPDX-FileCopyrightText: 2017-2020 City of Espoo
+'
+' SPDX-License-Identifier: LGPL-2.1-or-later
+
+@startuml kosi-integration
+!includeurl https://raw.githubusercontent.com/RicardoNiepel/C4-PlantUML/master/C4_Component.puml
+title eVakan Koski-integraatio
+
+System_Ext(koski, "Koski", "Opetushallituksen Koski-tietovaranto")
+
+Container_Boundary(aws, "AWS Virtual private cloud") {
+    Container(scheduler, "evaka-scheduled-api-calls", "AWS Lambda Function + CloudWatch EventBridge rule", "Palvelu, joka kutsuu ajastetusti tietojen päivittämistä")
+    Container_Boundary(api, "evaka-service") {
+        Component(controller, "ScheduledOperationController", "Spring REST Controller", "Tarjoaa REST-rajapinnan päivitysajon käynnistämiseen")
+        Component(service, "KoskiUpdateService", "Spring service", "Toteuttaa Koskeen liittyvän sovelluslogiikan")
+        Rel_L(controller, service, "Käyttää")
+        Rel(service, koski, "Lähettää tiedot", "JSON / HTTPS")
+        Rel(koski, service, "Palauttaa yksilöivät tunnisteet lähetetyistä tiedoista", "JSON / HTTPS")
+    }
+    ContainerDb(db, "evaka-db", "Postgres v10 AWS RDS", "Tallentaa tiedot, joista opinto-oikeudet koostetaan.")
+    Rel_U(service, db, "Koostaa opinto-oikeuksien tiedot", "JDBC")
+}
+
+Rel_D(scheduler, controller, "Kutsuu", "REST / HTTP")
+
+@enduml

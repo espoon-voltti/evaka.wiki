@@ -12,13 +12,13 @@ Container_Boundary(aws, "AWS Virtual private cloud") {
     Container(scheduler, "evaka-scheduled-api-calls", "AWS Lambda Function + CloudWatch EventBridge rule", "Palvelu, joka kutsuu ajastetusti tietojen päivittämistä")
     Container_Boundary(api, "evaka-service") {
         Component(controller, "ScheduledOperationController", "Spring REST Controller", "Tarjoaa REST-rajapinnan päivitysajon käynnistämiseen")
-        Component(service, "VardaService", "Spring service", "Toteuttaa Varda-sovelluslogiikan")
+        Component(service, "VardaUpdateService", "Spring service", "Toteuttaa Varda-sovelluslogiikan")
         Rel_L(controller, service, "Käyttää")
         Rel(service, varda, "Lähettää tiedot", "JSON / HTTPS")
         Rel(varda, service, "Palauttaa yksilöivät tunnisteet lähetetyistä tiedoista", "JSON / HTTPS")
     }
     ContainerDb(db, "evaka-db", "Postgres v10 AWS RDS", "Tallentaa toimipisteiden, asiakkaiden, sijoitusten ja päätösten tiedot.")
-    Rel_U(service, db, "Koostaa toimipisteiden tiedot", "JDBC")
+    Rel_U(service, db, "Koostaa toimipisteiden ja asiakkaiden tiedot", "JDBC")
 }
 System_Ext(varda, "Varda", "Opetushallituksen Varhaiskasvatuksen tietovaranto")
 
