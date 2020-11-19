@@ -1,6 +1,6 @@
 ## Sisällysluettelo
 
-- [eVaka](Home.md)
-- [Yleinen arkkitehtuuridokumentaatio](Home)
+- [[eVaka|Home]]
+- [[Yleinen arkkitehtuuridokumentaatio|Yleinen-arkkitehtuuridokumentaatio]]
 - [Varda-integraatio](Varda-integraatio)
 - [Koski-integraatio](Koski-integraaatio)
