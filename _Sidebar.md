@@ -3,4 +3,4 @@
 - [[eVaka|Home]]
 - [[Yleinen arkkitehtuuridokumentaatio|Yleinen-arkkitehtuuridokumentaatio]]
 - [[Varda-integraatio|Varda-integraatio]]
-- [[Koski-integraatio|Koski-integraaatio]]
+- [[Koski-integraatio|Koski-integraatio]]
