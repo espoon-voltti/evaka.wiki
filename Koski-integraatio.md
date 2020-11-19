@@ -35,3 +35,15 @@ hakee viimeisimmät Koskeen lähetettävät tiedot `evaka-db`-tietokannasta. Tie
 
 ## Tunnistautuminen ja palomuuriavaukset
 
+`evaka-service` tunnistautuu Basic Authentication 
+-menetelmällä Kosken tarjoamaa rajapintaa vasten.
+
+eVakan ja Kosken välinen kommunikointi tapahtuu suojatun HTTPS/TLS-yhteyden yli. Koski ei pakota käyttämään tiettyä
+TLS-versiota, mutta eVaka käyttää yhteydenottoihin vain TLSv1.2 tai uudempaa versiota. Yhteydenotto epäonnistuu, mikäli 
+vastaanottaja yrittää tarjota vanhempaa versiota protokollasta.
+
+eVakan ja Kosken välisessä kommunikaatiossa käytetään nimettyä sertifikaattia. eVaka ottaa tietoturvasyistä 
+yhteyttä Koskeen käyttäen eVakan luotettujen sertifikaattien säilöön (trust store) erikseen tallennettua Kosken 
+sertifikaattia.
+
+Yhteydenottoja Koski-järjestelmään ei ole rajattu palomuurilla.
