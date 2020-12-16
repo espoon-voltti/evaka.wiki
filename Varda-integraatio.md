@@ -50,3 +50,9 @@ Vardan palomuuriin.
 Tuotannon basic authentication -tunnukset voidaan rotatoida vaihtamalla Varda-palvelukäyttäjän salasana. Salasanan voi 
 vaihtaa kaupungin Opintopolun pääkäyttäjä. Katso tarkemmat ohjeet [CSC:n dokumentaatiosta](https://confluence.csc.fi/pages/viewpage.action?pageId=78156789#Vardank%C3%A4ytt%C3%A4j%C3%A4hallinta-7.Varda-palveluk%C3%A4ytt%C3%A4j%C3%A4(vainintegraationylitietoasy%C3%B6tt%C3%A4v%C3%A4ttoimijat)). Käyttäjätunnus ja salasana -yhdistelmä enkoodataan Base64-menetelmällä ja päivitetään AWS Parameter Storen `/prod/evaka/varda/basic_auth` -avaimeen.
 
+### Virhekoodisto
+
+Varda käyttää virhekoodistoaan kuvaamaan eri virhetilanteita koneluettava(mma)ssa muodossa:
+
+- QA: <https://virkailija.testiopintopolku.fi/varda/julkinen/koodistot/vardavirheviestit>
+- Tuotanto: <https://virkailija.opintopolku.fi/varda/julkinen/koodistot/vardavirheviestit>
