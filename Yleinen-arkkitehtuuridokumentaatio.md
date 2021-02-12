@@ -12,7 +12,7 @@ säilyttämiseen asti.
 
 eVaka on selainpohjainen järjestelmä, johon kirjaudutaan roolista riippuen erilaisilla tunnistautumisjärjestelmillä. Kuntalainen kirjautuu järjestelmään hyödyntäen vahvaa tunnistautumista. Kunnan työntekijä voi toimia järjestelmässä eri rooleissa, hän kirjautuu järjestelmään tavallisesti hyödyntäen kunnan omaa käyttäjänhallintajärjestelmää.
 
-![eVakan kontekstikaavio](images/evaka-context.png)
+![eVakan kontekstikaavio](images/evaka-context-new.png)
 
 ## Infrastruktuuri
 
