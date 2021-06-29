@@ -47,16 +47,11 @@ Tarkoituksenmukaisissa tilanteissa, kuten käyttöliittymäkerroksessa, kehyksi�
 
 ### Frontend
 
-eVakan käyttöliittymäkerros, eli nk. frontend-kerros on toteutettu kahdella eri käyttöliittymäkehyksellä. Suurin osa käyttöliittymästä on
-toteutettu [React Framework](https://reactjs.org) -kehyksellä. Osa käyttöliittymästä on toteutettu [VueJS](https://vuejs.org) -kehyksellä. Kaikki uusi käyttöliittymätoiminnallisuus toteutetaan React:illa ja VueJS-toteutusta pyritään siirtämään React:in piiriin mahdollisuuksien
-mukaan.
+eVakan käyttöliittymäkerros, eli nk. frontend-kerros on toteutettu [React Framework](https://reactjs.org) -kehyksellä. Lisäksi käyttöliittymäkerroksessa on käytetty seuraavia kirjastoja tai teknologioita:
 
-Lisäksi käyttöliittymäkerroksessa on käytetty seuraavia kirjastoja tai teknologioita:
-
-- Bulma
-- StyledComponents
-- FortAwesome
-- GoogleMaps
+- [StyledComponents](https://styled-components.com/)
+- [FontAwesome](https://fontawesome.com/)
+- [OpenStreetMap](https://www.openstreetmap.org/)
 
 
 ### API Gateway
