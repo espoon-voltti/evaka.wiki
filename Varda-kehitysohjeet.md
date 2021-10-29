@@ -4,11 +4,11 @@ Varda integraation toteutus on `VardaUpdateService` -luokassa [vardan rajapintaa
 
 ## Vaadittavat käyttöönoton esitoimet jos vanhaa varda-dataa ei ole
 
-Tauluun varda_organizer lisätään kunnan varda-organisoijatunniste. Vardaan vietävät lapset on ensin resetoitava (kts alla). Ajastettu päivittäinen varda sync job vie muuttuneet tiedot vardaan.
+Tauluun `varda_organizer` lisätään kunnan varda-organisoijatunniste. Vardaan vietävät lapset on ensin resetoitava (kts alla). Ajastettu päivittäinen varda sync job vie muuttuneet tiedot vardaan.
 
 ## Vaadittavat käyttöönoton esitoimet jos vanhaa varda-dataa on
 
-Tauluun varda_organizer lisätään kunnan varda-organisoijatunniste. Vardassa olevat yksikkötiedot lisätään `varda_unit` -tauluun. Vardassa olevat lapsi -tietueet lisätään `varda_organizer_child` -tauluun.
+Tauluun `varda_organizer` lisätään kunnan varda-organisoijatunniste. Vardassa olevat yksikkötiedot lisätään `varda_unit` -tauluun. Vardassa olevat lapsi -tietueet lisätään `varda_organizer_child` -tauluun.
 
 Vardaan vietävät lapset resetoidaan (kts alla). Ajastettu päivittäinen varda sync job vie muuttuneet tiedot vardaan.
 
