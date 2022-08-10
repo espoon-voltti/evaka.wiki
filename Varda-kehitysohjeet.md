@@ -1,14 +1,16 @@
 # Varda kehitysohjeet
 
-Varda integraation toteutus on `VardaUpdateService` -luokassa [vardan rajapintaa](https://virkailija.testiopintopolku.fi/varda/julkinen/swagger) vasten.
+Varda integraation toteutus on `VardaUpdateService` ja `VardaResetService` -luokissa [vardan rajapintaa](https://virkailija.testiopintopolku.fi/varda/julkinen/swagger) vasten.
 
 ## Vaadittavat käyttöönoton esitoimet jos vanhaa varda-dataa ei ole
 
-Tauluun `varda_organizer` lisätään kunnan varda-organisoijatunniste. Vardaan vietävät lapset on ensin resetoitava (kts alla). Ajastettu päivittäinen varda sync job vie muuttuneet tiedot vardaan.
+Vardaan vietävät lapset on ensin resetoitava (kts alla). Ajastettu päivittäinen VardaReset -palvelu alustaa maksimissaan 1000 vielä vardasta puuttuvaa lasta vardaan. Tämän jälkeen VardaUpdate -ajastuspalvelu vie näiden lapsien muuttuneet tiedot vardaan.
 
 ## Vaadittavat käyttöönoton esitoimet jos vanhaa varda-dataa on
 
-Tauluun `varda_organizer` lisätään kunnan varda-organisoijatunniste. Vardassa olevat yksikkötiedot lisätään `varda_unit` -tauluun. Vardassa olevat lapsi -tietueet lisätään `varda_organizer_child` -tauluun.
+Ympäristömuuttujiin `evaka.oph.organizer_oid`, `evaka.oph.municipality_code` ja `evaka.oph.organizer_id` lisätään Vardata saadut kunnan varda-organisoijatunnisteet. 
+
+Vardassa mahdollisesti olevat olemassaolevat yksikkötiedot lisätään `varda_unit` -tauluun. Mahdollisesti vardassa olemassaolevat lapsi -tietueet lisätään `varda_organizer_child` -tauluun.
 
 Vardaan vietävät lapset resetoidaan (kts alla). Ajastettu päivittäinen varda sync job vie muuttuneet tiedot vardaan.
 
@@ -28,5 +30,12 @@ Jos operaatio ei onnistunut, kyseinen kenttä on tyhjä, ja seuraavalla ajolla l
 
 Kun esitiedot on asetettu ja lapset resetoitu, varsinainen päivittäinen vardan tietojen päivitys tapahtuu ajastetulla `VardaUpdateService.startVardaUpdate` -operaatiolla. Päivityksen piirissä on ne lapset, jotka löytyvät onnistuneesti resetoituina `varda_reset_child` -taulusta (kts yllä).
 
+## Varda virhetiedot
+
+Varhan virheet löytyvät pääkäyttäjän Vardavirheet -raportista. Raportista voi myös valita lapsen tietojen uudelleenalustus (kts alla), ja uudelleenalustuksen ajo vardaan. 
+
+## Lapsen tietojen vieminen vardaa uudelleen
+
+Jos lapsen tiedot halutaan jostain syystä viedä vardaan koko historian ajalta uudestaan, se onnistuu nollaamalla varda_reset_child -taulun `reset_timestamp` -kenttä.
 
 
