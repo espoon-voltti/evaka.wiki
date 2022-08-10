@@ -9,23 +9,18 @@ SPDX-License-Identifier: LGPL-2.1-or-later
 
 Opetushallituksen hallinnoimaan [Varda-tietovarantoon](https://github.com/Opetushallitus/varda) kerätään tiedot varhaiskasvatuksessa olevista lapsista, toimipaikoista sekä henkilöstöstä. Tietoa voidaan hyödyntää niin kunnallisessa kuin valtakunnallisessa kehittämisessä ja päätöksenteossa. [Lisätietoja OPH:n Varda-sivuilta](https://www.oph.fi/fi/palvelut/varhaiskasvatuksen-tietovaranto-varda).
 
-eVakan Varda-integraatio päivittää kerran vuorokaudessa varhaiskasvatuksen piirissä olevien lasten, huoltajien ja
-toimipisteiden tieot Varda-tietovarantoon.
+eVakan Varda-integraatio päivittää varhaiskasvatuksen piirissä olevien lasten, huoltajien ja
+toimipisteiden tiedot Varda-tietovarantoon.
 
 ## Integraation tekninen kuvaus
 
 ![Varda-integraation kuvaus](images/varda-integration.png)
 
-
 Varda-integraatio eVakassa on osa [`evaka-service`](https://github.com/espoon-voltti/evaka/tree/master/service):ä, johon on toteutettu eVakan liiketoimintalogiikka.
-Tiedot päivitetään eVakasta Vardaan kerran vuorokaudessa ajastetusti.
 
-Ajastus on toteutettu AWS CloudWatch EventBridge Rulella, joka kutsuu Lambda-funktiota `evaka-scheduled-api-calls`. 
-Tämä käynnistää asynkronisen tietojen päivitysoperaation `evaka-service`:ssä.
+Tiedot päivitetään eVakasta Vardaan ajastetusti.
 
-`evaka-service` tarjoaa REST-rajapinnan tietojen päivittämisen aloittamiseen. Rajapintaa kutsumalla `evaka-service`
-hakee viimeisimmät Vardaan lähetettävät tiedot `evaka-db`-tietokannasta. Tiedot muutetaan Vardan haluamaan muotoon (ks. 
-[tietomallien kuvaukset](https://tietomallit.suomi.fi/model/varda/)), jonka jälkeen ne lähetetään Vardan tarjoamaan REST-rajapintaan.
+Ajastus on toteutettu evakan [`ScheduledJob`](https://github.com/espoon-voltti/evaka/blob/master/service/src/main/kotlin/fi/espoo/evaka/shared/job/ScheduledJobs.kt) - ajastuspalveluilla _VardaUpdate_ ja _VardaReset_.
 
 ### Tunnistautuminen ja palomuuri
 
