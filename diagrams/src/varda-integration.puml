@@ -3,25 +3,26 @@
 ' SPDX-License-Identifier: LGPL-2.1-or-later
 
 @startuml varda-integration
-!includeurl https://raw.githubusercontent.com/RicardoNiepel/C4-PlantUML/master/C4_Component.puml
+!includeurl https://github.com/plantuml-stdlib/C4-PlantUML/raw/v2.0.0/C4_Component.puml
 title eVakan Varda-integraatio
 
 System_Ext(varda, "Varda", "Opetushallituksen Varda-palvelu")
 
 Container_Boundary(aws, "AWS Virtual private cloud") {
-    Container(scheduler, "evaka-scheduled-api-calls", "AWS Lambda Function + CloudWatch EventBridge rule", "Palvelu, joka kutsuu ajastetusti tietojen päivittämistä")
     Container_Boundary(api, "evaka-service") {
-        Component(controller, "ScheduledOperationController", "Spring REST Controller", "Tarjoaa REST-rajapinnan päivitysajon käynnistämiseen")
-        Component(service, "VardaUpdateService", "Spring service", "Toteuttaa Varda-sovelluslogiikan")
-        Rel_L(controller, service, "Käyttää")
+        Component(reset, "evaka-varda-reset", "Evaka scheduled job", "Palvelu, jolla lapsen tiedot alustetaan vardaan")
+        Component(scheduler, "evaka-varda-update", "Evaka scheduled job", "Palvelu, joka kutsuu ajastetusti tietojen päivittämistä")
+        Component(updateService, "VardaUpdateService", "Spring service", "Toteuttaa Varda-päivityslogiikan")
+        Component(resetService, "VardaResetService", "Spring service", "Toteuttaa Varda-alustuslogiikan")
         Rel(service, varda, "Lähettää tiedot", "JSON / HTTPS")
         Rel(varda, service, "Palauttaa yksilöivät tunnisteet lähetetyistä tiedoista", "JSON / HTTPS")
     }
-    ContainerDb(db, "evaka-db", "Postgres v10 AWS RDS", "Tallentaa toimipisteiden, asiakkaiden, sijoitusten ja päätösten tiedot.")
-    Rel_U(service, db, "Koostaa toimipisteiden ja asiakkaiden tiedot", "JDBC")
+    ContainerDb(db, "evaka-db", "Postgres AWS RDS", "Tallentaa toimipisteiden, asiakkaiden, sijoitusten ja päätösten tiedot.")
+    Rel_U(service, db, "Koostaa toimipisteiden tiedot", "JDBC")
 }
 System_Ext(varda, "Varda", "Opetushallituksen Varhaiskasvatuksen tietovaranto")
 
-Rel_D(scheduler, controller, "Kutsuu", "REST / HTTP")
+Rel_D(scheduler, updateService, "Kutsuu")
+Rel_D(reset, resetService, "Kutsuu")
 
 @enduml
