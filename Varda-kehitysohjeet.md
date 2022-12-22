@@ -22,7 +22,7 @@ Lapsen varda reset tehdään lisäämällä lapsi `varda_reset_child` tauluun, j
 
 `curl -vv -X POST http://evaka-srv.internal.espoon-voltti.fi/varda-dev/reset-children?addNewChildren=false`
 
-tai ajamalla ajastettu operaatio joka kutsuu samaa endpointtia. Jos reset onnistuu, taulun reset_timestamp kenttään tulee kyseinen ajankohta.
+tai ajamalla ajastettu operaatio joka kutsuu samaa endpointtia, tai käynnistämällä reset varda-virheet -raportista löytyvällä _Käynnistä lasten resetointi_-napilla. Jos reset onnistuu, taulun reset_timestamp kenttään tulee kyseinen ajankohta.
 Jos operaatio ei onnistunut, kyseinen kenttä on tyhjä, ja seuraavalla ajolla lapsen resetointia yritetään uudelleen.
 
 
