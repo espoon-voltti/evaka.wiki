@@ -6,4 +6,3 @@
   - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
 - [[Koski-integraatio|Koski-integraatio]]
 - [[Prosessikaaviot|Prosessikaaviot]]
-- [[Suunnittelulinjauksia|Suunnittelulinjauksia]]
