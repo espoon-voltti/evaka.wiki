@@ -88,7 +88,38 @@ TODO: sendFamilyUpdatedMessage joka tarkoittaa GenerateFinanceDecisions koodissa
 
 ## Maksupäätökset
 
+Maksupäätökset ovat (jääkaappi)perhekohtaisia.
+
+Uusi maksupäätösluonnos syntyy, jos
+
+- H)uoltajat: huoltaja tai puoliso on muuttunut
+- L)apset: lapset ovat muuttuneet
+- M)aksumuutos: lapsikohtainen alennus on muuttunut
+- MA)ksuasetusmuutos: maksuasetuksia on muutettu
+- P)erhekoko: perhekoko on muuttunut
+- PT) PalveluTarve: jonkun lapsen palveluntarve on muuttunut
+- S)ijoitus: jonkun lapsen sijoitus on muuttunut
+- SA) SisarAlennus: jonkun lapsen sisaralennus on muuttunut
+- T)ulot: aikuisen tai lapsen tulot ovat muuttuneet
+
 ## Palvelusetelien arvopäätökset
+
+Palvelusetelien arvopäätökset ovat lapsikohtaisia.
+
+Uusi palvelusetelin arvopäätösluonnos syntyy, jos
+
+- H)uoltajat: huoltaja tai puoliso on muuttunut
+- M)aksumuutos: lapsikohtainen alennus on muuttunut
+- PUUTTUU: MA)ksuasetusmuutos: maksuasetuksia on muutettu
+- O)mavastuuosuus: Omavastuuosuus on muuttunut
+- OM) Omavastuuosuus ennen lapsikohtaisia alennuksia on muuttunut
+- P)erhekoko: perhekoko on muuttunut
+- PA) Perusarvo: palvelusetelin perusarvo on muuttunut
+- PS) Palvelusetelin arvo: palvelusetelin arvo on muuttunut
+- PT) PalveluTarve: lapsen palveluntarve on muuttunut
+- S)ijoitus: jonkun lapsen sijoitus on muuttunut
+- SA) SisarAlennus: jonkun lapsen sisaralennus on muuttunut
+- T)ulot: aikuisen tai lapsen tulot ovat muuttuneet
 
 # Laskutus
 
