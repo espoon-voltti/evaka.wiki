@@ -49,6 +49,7 @@ TODO: käyttöliittymä
 
 - Kuntalainen toimittaa kaikkien perheen jäsenten tuloselvitykset, jotka käsitellään ja tulotiedot syötetään eVakaan käsin
 - Euroopan kemikaaliviraston (ECHA) korotus
+
 ## Sijoitus
 
 - Käsitellyn hakemuksen perusteella
@@ -57,11 +58,38 @@ TODO: käyttöliittymä
 
 - Korotuksia oli käytössä lähinnä käyttöönotossa, ei enää Espoossa (koska kemikaalivirasto käsitellään automaattisesti)
 - Erillinen päätös (päätöspohja valitaan maksupäätöstä tehtäessä) alennuksesta tai vapautuksesta. Perheet saavat jopa hakematta, mutta yleensä hakemalla. Hakeminen ei mene eVakan kautta. Päätös tehdään eVakassa manuaalisesti maksupäätöksen tekemisen yhteydessä. Espoossa yksi henkilö tekee näitä.
+
 # Talouspäätökset
+
+### Talouspäätösluonnokset generoidaan (uudelleen) automaattisesti
+
+#### Automaattinen muutos
+
+- Tieto henkilön menehtymisestä saadaan DVV:ltä (`DvvModificationsService.kt`)
+
+#### Käyttäjä muuttaa tietoja
+
+TODO: sendFamilyUpdatedMessage joka tarkoittaa GenerateFinanceDecisions koodissa?
+
+- Talouden maksuasetukset muuttuvat (`FeeAlterationController.kt`)
+- Vanhemmuustiedot muuttuvat (`ParentshipService.kt`)
+- Parisuhteen tiedot muuttuvat (`PartnershipsController.kt`)
+- Monistuneet kuntalaiset - raportin yhdistämistoiminnossa (`MergeService.kt`)
+- Tuen tarve lisätään / poistetaan / muuttuu (`AssistanceNeedService.kt`)
+- Tuen tarpeen palvelusetelikerroin muuttuu (`AssistanceNeedVoucherCoefficientController.kt`)
+- Tulot muuttuvat (`IncomeController.kt`)
+- Sijoitus muuttuu (`PlacementService.kt`)
+- Hakemus hyväksytään ja syntyy sijoitus (`PlacementPlanService.kt`)
+- Palveluntarve muuttuu (`ServiceNeedController.kt`)
+
+#### Kuntalainen muuttaa tietoja
+
+- Kuntalainen lopettaa sijoituksen (`PlacementControllerCitizen.kt`)
 
 ## Maksupäätökset
 
 ## Palvelusetelien arvopäätökset
+
 # Laskutus
 
 # Palveluseteliraportti
