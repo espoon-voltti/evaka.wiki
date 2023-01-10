@@ -63,24 +63,26 @@ TODO: käyttöliittymä
 
 ### Talouspäätösluonnokset generoidaan (uudelleen) automaattisesti
 
+- Automatiikan hoitaa `AsyncJob` nimeltä `GenerateFinanceDecisions` (toteutus `FeeDecisionGenerationJobProcessor.kt`)
 #### Automaattinen muutos
 
-- Tieto henkilön menehtymisestä saadaan DVV:ltä (`DvvModificationsService.kt`)
+- DVV:n Muutostietopalvelusta saadaan tieto muutoksesta (`DvvModificationsService.kt`)
+  - menehtymisestä seuraa generointi suoraan (`DvvModificationsService.kt`)
+  - muissa tapauksissa haetaan VTJ:stä viimeisimmät tiedot ja triggeröidään generointi (`UpdateFromVtjAsyncJobProcessor.kt` -> `FridgeFamilyService.kt` -> `ParentshipService.kt`)
 
 #### Käyttäjä muuttaa tietoja
 
-TODO: sendFamilyUpdatedMessage joka tarkoittaa GenerateFinanceDecisions koodissa?
-
-- Talouden maksuasetukset muuttuvat (`FeeAlterationController.kt`)
 - Vanhemmuustiedot muuttuvat (`ParentshipService.kt`)
 - Parisuhteen tiedot muuttuvat (`PartnershipsController.kt`)
-- Monistuneet kuntalaiset - raportin yhdistämistoiminnossa (`MergeService.kt`)
+- Lapsen alennukset, vapautukset tai korotukset muuttuvat (`FeeAlterationController.kt`)
 - Tuen tarve lisätään / poistetaan / muuttuu (`AssistanceNeedService.kt`)
-- Tuen tarpeen palvelusetelikerroin muuttuu (`AssistanceNeedVoucherCoefficientController.kt`)
 - Tulot muuttuvat (`IncomeController.kt`)
-- Sijoitus muuttuu (`PlacementService.kt`)
 - Hakemus hyväksytään ja syntyy sijoitus (`PlacementPlanService.kt`)
+- Sijoitus muuttuu (`PlacementService.kt`)
 - Palveluntarve muuttuu (`ServiceNeedController.kt`)
+- Monistuneet kuntalaiset - raportin yhdistämistoiminnossa (`MergeService.kt`)
+- Talouden maksuasetukset muuttuvat (`FinanceBasicsController.kt`)
+- Tuen tarpeen palvelusetelikerroin muuttuu (`AssistanceNeedVoucherCoefficientController.kt`)
 
 #### Kuntalainen muuttaa tietoja
 
