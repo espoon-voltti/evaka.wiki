@@ -4,7 +4,7 @@
 
 ### Talouden maksuasetukset
 
-[<img src="images/TaloudenMaksuasetukset.png" width="200"/>](images/TaloudenMaksuasetukset.png)
+[<img src="images/TaloudenMaksuasetukset.png" width="400"/>](images/TaloudenMaksuasetukset.png)
 
 - enimmäismaksu, pienin perittävä
 - tulorajat
@@ -152,7 +152,7 @@ Normaalissa tapauksessa luodaan uusi luonnos tästä päivästä eteenpäin. Jos
 
 #### Nollapäätös
 
-[<img src="images/nollapaatos.png" width="200"/>](images/nollapaatos.png)
+[<img src="images/nollapaatos.png" width="800"/>](images/nollapaatos.png)
 
 - Kun päämiehellä ei enää generoidu laskuja (lapset eivät ole enää maksullisessa hoidossa tai hänen maksupäätöksensä halutaan mitätöidä), generoituu hänelle viimeiseksi erityinen "nollapäätös", eli maksupäätös, jonka summa on nolla. Se näkyy eVakassa luonnoksena, mutta kun se "lähetetään", se vain häviää näkyvistä (eikä asiakkalle lähetetä mitään).
 
@@ -206,13 +206,13 @@ Automaattista hyvityslaskutusta ei vielä 7.2.2023 ole. Automatiikka voisi tulla
 
 ## Laskujen siirtäminen laskutukseen
 
-[<img src="images/SiirraValitutLaskut.png" width="200"/>](images/SiirraValitutLaskut.png)
+[<img src="images/SiirraValitutLaskut.png" width="400"/>](images/SiirraValitutLaskut.png)
 
 Laskujen siirtäminen. Huom. Espoossa ESPi ja JoTo määrittelevät laskun päivän ja eräpäivän (tilanne 7.2.2023), joten niiden muuttaminen tässä dialogissa ei vaikuta mitään. Community on vuonna 2023 eläkkeelle jäänyt Espoon laskutusjärjestelmä.
 
 ## Laskujen täsmäytys
 
-[<img src="images/LaskujenTasmaytys.png" width="200"/>](images/LaskujenTasmaytys.png)
+[<img src="images/LaskujenTasmaytys.png" width="800"/>](images/LaskujenTasmaytys.png)
 
 - Tämä on yhteenveto laskuista, jotka on "Siirretty" -tilassa ja joilla on valittu luontipäivämäärä.
 
@@ -243,7 +243,7 @@ Laskujen siirtäminen. Huom. Espoossa ESPi ja JoTo määrittelevät laskun päiv
 
 ### Hyvitykset ja korotukset
 
-[<img src="images/HyvityksetJaKorotukset.png" width="200"/>](images/HyvityksetJaKorotukset.png)
+[<img src="images/HyvityksetJaKorotukset.png" width="800"/>](images/HyvityksetJaKorotukset.png)
 
 Koska hyvityslaskutoiminnallisuutta ei ole (7.2.2023), osa laskujen korjauksista tehdään syöttämällä kuukauden aikana hyvitys/korotusrivejä etukäteen päämiehen sivulla. eVaka osaa lisätä nämä korjausrivit automaattisesti tuleville laskuille, mahdollisesti jyvittäen (mikäli summa ei sovi yhdelle laskulle).
 
