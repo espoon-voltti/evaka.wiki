@@ -149,7 +149,9 @@ Kommentit:
 - erityistä tukea tarvitsevat kunnallinen päiväkoti ja pph eriteltynä ryhmäperhepäivähoito, ostopalveluna ja palvelusetelillä järjestetty
 - ilta- ja ympärivuorokautisessa olevat lapset kunnallinen päiväkoti ja pph eriteltynä ryhmäperhepäivähoito, ostopalveluna järjestetty
 
-Vastaus: 4pack tarpeet? Tämä tehtiin Espoolle taannoin.
+Taustaa: raportointi on tehty raakaraportin pohjalta, tällä raportilla ilmeisesti tuotiin puuttuvaa dataa lisää.
+
+TODO: raportin nimen muuttaminen kuvaavammaksi
 
 ## Raakaraportti
 
@@ -169,7 +171,7 @@ Henkilökuntaa ryhmässä - sarake. Reaaliaikaisten kohdalla laskenta työn alla
 
 Kysymys: tähän sain palautetta että ei palvele meitä. Yritän selvittää ennen palaveria, että miksi ei.
 
-Tuen päätökset tehdääjn tällä.
+Tuen päätökset tehdään tällä.
 
 ## Sijoitusten määrä
 
