@@ -74,17 +74,11 @@ Kyllä, eikä siirtohakemuksia.
 
 - Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
 
-TODO: Käyttöaste ei toimi?
-
-- pitäisi toimia
-
-TODO: ottaako ollenkaan huomioon sopimuslaisia?
-
-- ei pitäisi vaikuttaa, tosin juuri eilen 7.2.2023 alkaen niille voi vasta asettaa oman kertoimen
+Huom: kuluvalle päivälle ei kannata käyttää tätä vaan yksikön sivulta.
 
 TODO: mitkä kaavat ovat taustalla?
 
-- eVakassa on yksi yhteinen laskenta käytössä
+- eVakassa on yksi yhteinen laskenta käytössä, laskentaa korjattu 7.2.2023
 
 ## Lasten kielet ja iät yksiköissä
 
