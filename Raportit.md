@@ -16,7 +16,7 @@ Onnistuu, jos lapsi ei ole kahta kertaa päämiehen alla, ja jos ei ole vielä t
 
 Jos siivoaminen ei onnistu, datan siivoaminen pitää tehdä kehittäjien puolesta tarkemman tutkimuksen jälkeen.
 
-Jos on monistunut kuntalainen, niin laskutus voi toimia vain toisella.
+Jos on monistunut kuntalainen, niin lasku muodostuu vain toiselle.
 
 ## Perhekonfliktit
 
