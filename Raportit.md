@@ -14,6 +14,10 @@ Jos molempiin ihmisiin liittyy kuitenkin niin paljon tietoja, ettei yhdistämien
 
 Onnistuu, jos lapsi ei ole kahta kertaa päämiehen alla, ja jos ei ole vielä tehty maksupäätöksiä molemmille (toiselle saa).
 
+Jos siivoaminen ei onnistu, datan siivoaminen pitää tehdä kehittäjien puolesta tarkemman tutkimuksen jälkeen.
+
+Jos on monistunut kuntalainen, niin laskutus voi toimia vain toisella.
+
 ## Perhekonfliktit
 
 - Palveluohjaus, Talous, Yksikön johtaja
