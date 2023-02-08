@@ -46,21 +46,17 @@ Yksiköiden johtajan vastuulla. Espoossa Talous käyttää tätä ja muistuttaa 
 
 - Palveluohjaus, Talous
 
-### Kenen käytössä/vastuulla huolehtia tämä raportti?
+Ei enää käytössä Espoossa. Migraation jälkeen oli tärkeä.
 
-Kunta voi sopia vastuun. Espoossa Palvelunohjaus.
-
-### Jos on tilapäinen osoite, niin miksi tulee raportille
-
-TODO: eVaka ei tue tilapäistä osoitetta henkilön tiedoissa?
+TODO: poistetaan raportti?
 
 ## Lapsi eri osoitteessa
 
 - Palveluohjaus, Talous
 
-### Miten tehdään korjaukset?
+Ei enää käytössä Espoossa. Migraation jälkeen oli tärkeä.
 
-TODO: Olemalla yhteydessä vanhempiin?
+TODO: poistetaan raportti?
 
 ## Saapuneet hakemukset
 
