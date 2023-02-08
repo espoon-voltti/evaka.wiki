@@ -24,15 +24,17 @@ Jos on monistunut kuntalainen, niin lasku muodostuu vain toiselle.
 
 ### Kenen käytössä/vastuulla huolehtia tämä raportti?
 
-Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä.
+Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Yksikön johtajan vastuulla Espoossa. Tampereella Pääkäyttäjä (käyttöönoton yhteydessä). Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa.
 
 ## Puuttuvat päämiehet
 
 - Palveluohjaus, Talous, Yksikön johtaja
 
+Esim. jos päämies kuolee, lapsi nousee tälle listalle. Efficasta on voinut tulla päämiehettömiä lapsia migraatiossa. Myös sijaislapset nousevat raportille.
+
 ### Kenen käytössä/vastuulla huolehtia tämä raportti?
 
-Kunta voi sopia vastuun. Espoossa ei Talous.
+Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Yksikön johtajan vastuulla Espoossa. Tampereella Pääkäyttäjä tekee yhteistyötä eri tahojen kanssa. Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa.
 
 ## Puuttuvat palvelutarpeet
 
