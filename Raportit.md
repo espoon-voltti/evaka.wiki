@@ -114,7 +114,7 @@ Totta: kysely on raskas, jolloin käyttöliittymä saattaa lopettaa vastauksen o
 
 Kysymys: miksi antaa pelkän palvelusetelialueen eikä mille alueelle
 
-Valintalista antaa ne alueet, joilla lapsia on aloittamassa.
+Valintalista antaa ne alueet, joilla lapsia on aloittamassa. Vaatii tehtyjä päätöksiä alueelle, että nousee valittavaksi.
 
 ## Varhaiskasvatuksessa lopettavat lapset
 
@@ -122,7 +122,7 @@ Valintalista antaa ne alueet, joilla lapsia on aloittamassa.
 
 Kysymys: Tässä ei aluetta eikä päiväkotia
 
-Ei ole ollut tarvetta.
+Ei ole ollut tarvetta vielä niin paljon että olisi priorisoitunut.
 
 ## Läsnäolot
 
@@ -130,7 +130,9 @@ Ei ole ollut tarvetta.
 
 Kysymys: eikö saa suoraan läsnäolon määrää? Miksi avoimista ei tule mitään tietoa?
 
-Raportti tehtiin pikaisesti korona-ajan käyttöön. Voisiko poistaa?
+Raportti tehtiin pikaisesti korona-ajan käyttöön.
+
+TODO: voisiko poistaa?
 
 ## Palveluseteliyksiköt
 
