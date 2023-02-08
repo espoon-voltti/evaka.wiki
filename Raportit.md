@@ -40,7 +40,7 @@ Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Yksik�
 
 - Talous, Palveluohjaus, Yksikön johtaja, Hallinto
 
-Talous käyttää tätä ja muistuttaa yksiköitä.
+Yksiköiden johtajan vastuulla. Espoossa Talous käyttää tätä ja muistuttaa yksiköitä.
 
 ## Puoliso eri osoitteessa
 
