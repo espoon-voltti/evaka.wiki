@@ -12,6 +12,8 @@ eVakan kuntalaisten tietoihin; mahdollistaa duplikaattien poiston ja yhdistämis
 
 Jos molempiin ihmisiin liittyy kuitenkin niin paljon tietoja, ettei yhdistämien ole mahdollista (esim. toinen on lapsi, tota koskee hakemus ja toinen aikuinen, joka on tehnyt hakemuksen). Taulukosta voi päätellä syitä.
 
+Onnistuu, jos lapsi ei ole kahta kertaa päämiehen alla, ja jos ei ole vielä tehty maksupäätöksiä molemmille (toiselle saa).
+
 ## Perhekonfliktit
 
 - Palveluohjaus, Talous, Yksikön johtaja
