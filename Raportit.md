@@ -94,7 +94,7 @@ Tarkempi tieto on lisäkehitystä (ja tällä hetkellä 7.2.2023 työn alla eVak
 
 TODO: Eikö saa palveluntarpeittain?
 
-- mitä tarkoitetaan kysymyksellä? Yhteenveto toisinpäin? Excelillä?
+Voidaan kehittää kuntakohtaisesti tai 4pack-päätöksellä.
 
 ## Lasten tuen tarpeet ja tukitoimet
 
