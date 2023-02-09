@@ -46,7 +46,7 @@ Yksiköiden johtajan vastuulla. Espoossa Talous käyttää tätä ja muistuttaa 
 
 - Palveluohjaus, Talous
 
-Ei enää käytössä Espoossa. Migraation jälkeen oli tärkeä.
+Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä.
 
 TODO: poistetaan raportti?
 
@@ -54,7 +54,7 @@ TODO: poistetaan raportti?
 
 - Palveluohjaus, Talous
 
-Ei enää käytössä Espoossa. Migraation jälkeen oli tärkeä.
+Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä.
 
 TODO: poistetaan raportti?
 
@@ -76,9 +76,9 @@ Kyllä, eikä siirtohakemuksia.
 
 Huom: kuluvalle päivälle ei kannata käyttää tätä vaan yksikön sivulta.
 
-TODO: mitkä kaavat ovat taustalla?
+eVakassa on yksi yhteinen laskenta käytössä, laskentaa korjattu 7.2.2023
 
-- eVakassa on yksi yhteinen laskenta käytössä, laskentaa korjattu 7.2.2023
+TODO: kaavan dokumentointi
 
 ## Lasten kielet ja iät yksiköissä
 
@@ -92,8 +92,6 @@ Tarkempi tieto on lisäkehitystä (ja tällä hetkellä 7.2.2023 työn alla eVak
 
 - Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
 
-TODO: Eikö saa palveluntarpeittain?
-
 Voidaan kehittää kuntakohtaisesti tai 4pack-päätöksellä.
 
 ## Lasten tuen tarpeet ja tukitoimet
@@ -106,13 +104,13 @@ Voidaan kehittää kuntakohtaisesti tai 4pack-päätöksellä.
 
 Kysymys: Antaa usein herjan tietojen haku epäonnistui. Pitää sulkea eVaka ja kirjautua uudestaan, että tiedot saa. Lisäksi tulee muistaa laskutuspäivä, jotta tiedon saa.
 
-Totta: kysely on raskas, jolloin käyttöliittymä saattaa lopettaa vastauksen odottamisen. Jos yrittää saman tien uudestaan, tilanne jopa pahenee. Tämä on kehityslistalla. Samoin tuo laskutuspäivän valinta.
+Kysely on raskas, jolloin käyttöliittymä saattaa lopettaa vastauksen odottamisen. Jos yrittää saman tien uudestaan, tilanne jopa pahenee. Tämä on kehityslistalla. Samoin tuo laskutuspäivän valinta.
 
 ## Varhaiskasvatuksessa aloittavat lapset
 
 - Palveluohjaus, Talous
 
-Kysymys: miksi antaa pelkän palvelusetelialueen eikä mille alueelle
+Kysymys: miksi antaa pelkän palvelusetelialueen eikä mille alueelle?
 
 Valintalista antaa ne alueet, joilla lapsia on aloittamassa. Vaatii tehtyjä päätöksiä alueelle, että nousee valittavaksi.
 
@@ -132,7 +130,7 @@ Kysymys: eikö saa suoraan läsnäolon määrää? Miksi avoimista ei tule mitä
 
 Raportti tehtiin pikaisesti korona-ajan käyttöön.
 
-TODO: voisiko poistaa?
+TODO: Poistetaan raportti
 
 ## Palveluseteliyksiköt
 
@@ -169,15 +167,13 @@ Henkilökuntaa ryhmässä - sarake. Reaaliaikaisten kohdalla laskenta työn alla
 
 ## Tuen päätökset
 
-Kysymys: tähän sain palautetta että ei palvele meitä. Yritän selvittää ennen palaveria, että miksi ei.
-
-Tuen päätökset tehdään tällä.
+Tuen päätöksien käsittelyraportti. Pääsy on kaikilla, jotka merkitään päättäjäksi päätökselle.
 
 ## Sijoitusten määrä
 
 Kysymys: Mikä on laskennallisen määrän kaava?
 
-Vastaus: ?
+TODO: kaavan dokumentointi
 
 ## Sijoitusten hahmotteluraportti
 
