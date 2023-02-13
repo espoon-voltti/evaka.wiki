@@ -214,7 +214,7 @@ Laskujen siirtäminen. Huom. Espoossa ESPi ja JoTo määrittelevät laskun päiv
 
 [<img src="images/LaskujenTasmaytys.png" width="800"/>](images/LaskujenTasmaytys.png)
 
-- Tämä on yhteenveto laskuista, jotka on "Siirretty" -tilassa ja joilla on valittu luontipäivämäärä.
+- Tämä on yhteenveto laskuista, jotka on "Siirretty" -tilassa ja joiden luontipäivämäärä on sen kuukauden aikana, jolle päivämäärä on valittu. Siksi päivämäärä valinnan ei tarvitse olla tarkka.
 
 - Osoitteettomia: nämä on lähetetty laskutusjärjestelmään, mutta niihin on laitettu osoitteeksi Espoossa PL 30, 02070 ESPOON KAUPUNKI. Esim. Espoossa näitä on n. 30 per kk.
 
