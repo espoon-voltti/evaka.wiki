@@ -79,7 +79,7 @@ Kehittäjät muuttavat näitä asetuksia.
 
 - Automatiikan hoitaa `AsyncJob` nimeltä `GenerateFinanceDecisions` (toteutus `FeeDecisionGenerationJobProcessor.kt`)
 
-HUOM: toteutus (7.2.2023) on sellainen, että vaikka vain perheen yksi luonnos generoidaan uusiksi (tai luodaan uusi luonnos), perheen kaikkien muidenkin maksupäätösluonnosten "Luotu" -päivämäärä päivittyy vastaamaan tämähetkistä päivämäärää
+HUOM: toteutus (7.2.2023) on sellainen, että vaikka vain perheen yksi luonnos generoidaan uusiksi (tai luodaan uusi luonnos), perheen kaikkien muidenkin Luonnos-tilaisten maksupäätösten "Luotu" -päivämäärä päivittyy vastaamaan tämähetkistä päivämäärää, vaikka niitä ei muuten lasketa uusiksi (eikä niihin liittyen päivity tieto siitä, ette ne on luotu uusiksi.
 
 Poikkeus: jos tiedot muuttuu tulevaisuudessa esim. jatkamalla sijoitusta, eVaka ei luo uutta luonnosta vaan siirtää aikaisemman päättymispäivää (joka on jo lähetetty) eteenpäin. Tämä koska päätöksellä ei ole päättymispäivää, mutta laskujen muodostus vaatii ajantasaisen päätöksen. Jos tulevaisuudessa alkava päätös lähetetään, tästä tulee bugi. Päätökset eivät voi olla lähetetty-tilassa päällekäin kannassa. Joten tulevaisuudessa lähetetty päätös estää sitä edeltävän päätöksen voimassaoloajan jatkamisen.
 
