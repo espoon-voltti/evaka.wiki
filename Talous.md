@@ -275,3 +275,15 @@ Oikeus on Espoossa, mutta ei käytetä:
 - Puoliso eri osoitteessa
 - Lapsi eri osoitteessa
 - Tuen päätökset
+
+# Tuloselvitys ja tulotiedot
+
+Kuntalainen ilmoittaa tulonsa kuntalaisen käyttöliittymän tuloselvitys-lomakkeella.
+Talous luo tuloselvityksen perusteella henkilölle tulotiedot, ja merkitsee tuloselvityksen
+käsitellyksi.
+
+Henkilön Vanhentuvista tulotiedoista lähetetään tulotietomuistutus jos kaikki ehdot toteutuvat:
+ - Tuloselvityksellä on päättymispäivä enintään 1kk päässä tästä päivästä
+ - Henkilö kuuluu jääkaappiperheeseen päämiehenä tai puolisona
+ - Jääkaappiperheessä on lapsi jolla on maksullinen sijoitus päättymispäivän jälkeisenä päivänä
+ - Henkilöllä ei ole ole olemassa käsittelemätöntä tuloselvitystä joka on joko kuukautta uudempi tai sen päättymispäivä ulottuu tulotietojen vanhenemispäivän yli
