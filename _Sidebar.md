@@ -6,5 +6,7 @@
   - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
 - [[Koski-integraatio|Koski-integraatio]]
 - [[Prosessikaaviot|Prosessikaaviot]]
-- [[Talous|Talous]]
-- [[Raportit|Raportit]]
+- Henkilökunnan eVaka:
+  - [[Lapsen sivu|Lapsen sivu]]
+  - [[Talous|Talous]]
+  - [[Raportit|Raportit]]
