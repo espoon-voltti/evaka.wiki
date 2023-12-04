@@ -75,42 +75,11 @@ Kehittäjät muuttavat näitä asetuksia.
 
 # Talouspäätökset
 
-### Talouspäätösluonnokset generoidaan (uudelleen) automaattisesti tietojen muuttuessa
-
-- Automatiikan hoitaa `AsyncJob` nimeltä `GenerateFinanceDecisions` (toteutus `FeeDecisionGenerationJobProcessor.kt`)
-
-HUOM: toteutus (7.2.2023) on sellainen, että vaikka vain perheen yksi luonnos generoidaan uusiksi (tai luodaan uusi luonnos), perheen kaikkien muidenkin Luonnos-tilaisten maksupäätösten "Luotu" -päivämäärä päivittyy vastaamaan tämähetkistä päivämäärää, vaikka niitä ei muuten lasketa uusiksi (eikä niihin liittyen päivity tieto siitä, ette ne on luotu uusiksi.
-
-Poikkeus: jos tiedot muuttuu tulevaisuudessa esim. jatkamalla sijoitusta, eVaka ei luo uutta luonnosta vaan siirtää aikaisemman päättymispäivää (joka on jo lähetetty) eteenpäin. Tämä koska päätöksellä ei ole päättymispäivää, mutta laskujen muodostus vaatii ajantasaisen päätöksen. Jos tulevaisuudessa alkava päätös lähetetään, tästä tulee bugi. Päätökset eivät voi olla lähetetty-tilassa päällekäin kannassa. Joten tulevaisuudessa lähetetty päätös estää sitä edeltävän päätöksen voimassaoloajan jatkamisen.
-
-#### Automaattinen muutos
-
-- DVV:n Muutostietopalvelusta saadaan tieto muutoksesta (`DvvModificationsService.kt`)
-
-  - menehtymisestä seuraa generointi suoraan (`DvvModificationsService.kt`)
-  - muissa tapauksissa haetaan VTJ:stä viimeisimmät tiedot ja triggeröidään generointi (`UpdateFromVtjAsyncJobProcessor.kt` -> `FridgeFamilyService.kt` -> `ParentshipService.kt`)
-
-#### Käyttäjä muuttaa tietoja
-
-- Vanhemmuustiedot muuttuvat (`ParentshipService.kt`)
-- Parisuhteen tiedot muuttuvat (`PartnershipsController.kt`)
-- Lapsen alennukset, vapautukset tai korotukset muuttuvat (`FeeAlterationController.kt`)
-- Tuen tarve lisätään / poistetaan / muuttuu (`AssistanceNeedService.kt`)
-- Tulot muuttuvat (`IncomeController.kt`)
-- Hakemus hyväksytään ja syntyy sijoitus (`PlacementPlanService.kt`)
-- Sijoitus muuttuu (`PlacementService.kt`)
-- Palveluntarve muuttuu (`ServiceNeedController.kt`)
-- Monistuneet kuntalaiset - raportin yhdistämistoiminnossa (`MergeService.kt`)
-- Talouden maksuasetukset muuttuvat (`FinanceBasicsController.kt`)
-- Tuen tarpeen palvelusetelikerroin muuttuu (`AssistanceNeedVoucherCoefficientController.kt`)
-
-#### Kuntalainen muuttaa tietoja
-
-- Kuntalainen lopettaa sijoituksen (`PlacementControllerCitizen.kt`)
+Talouspäätökset tarkoittavat maksupäätöksiä sekä palveluseteliyksiköiden arvopäätöksiä. Talouspäätösluonnokset generoidaan uudelleen kun niihin vaikuttavat tiedot muuttuvat sekä lisäksi joka yö.
 
 ## Maksupäätökset
 
-Maksupäätökset ovat (jääkaappi)perhekohtaisia.
+Maksupäätökset ovat (jääkaappi)perhekohtaisia. Ne lähetetään kuntalaiselle ja hänen kanssavelalliselle puolisolleen. Päätöksessä kerrotaan varhaiskasvatusmaksun suuruus, ja sen perusteella eVaka muodostaa kuukausittain laskut.
 
 Maksupäätös voidaan tehdä, kun on olemassa
 
@@ -119,7 +88,7 @@ Maksupäätös voidaan tehdä, kun on olemassa
 - sijoitus
 - yksikkö, johon on sijoitettu, on eVakasta laskutettava
 
-Maksupäätökset tehdään, vaikka päiväkodin johtaja ei olisi kirjannut palveluntarvetta eVakaan.
+Maksupäätökset tehdään, vaikka päiväkodin johtaja ei olisi kirjannut palveluntarvetta eVakaan. Tällöin käytetään oletuspalveluntarvetta.
 
 TODO: kuva Maksupäätökset -sivulta selitettynä
 
@@ -139,26 +108,56 @@ Uusi maksupäätösluonnos syntyy automaattisesti, jos
 
 (Isot kirjaimet yo. listassa näkyvät Muutos-ikoneina Talouden Maksupäätökset-sivulla.)
 
-Normaalissa tapauksessa luodaan uusi luonnos tästä päivästä eteenpäin. Jos tietoja muutetaan historiassa, päivämäärä otetaan muutoksen alkamisesta.
-
-### Maksupäätösten tekeminen
-
-- Talouskoordinaattori tarkistaa Puuttuvat palvelutarpeet -raportteja ja pyytää päiväkodin johtajia korjaamaan
-- TODO: Varhaiskasvatuksessa aloittavat lapset - raporttia käytetään - mihin?
-
-- [Prosessikaavio](https://github.com/espoon-voltti/evaka/wiki/Prosessikaaviot)
-
-  - Lähettäminen
-
 #### Nollapäätös
 
 [<img src="images/nollapaatos.png" width="800"/>](images/nollapaatos.png)
 
-- Kun päämiehellä ei enää generoidu laskuja (lapset eivät ole enää maksullisessa hoidossa tai hänen maksupäätöksensä halutaan mitätöidä), generoituu hänelle viimeiseksi erityinen "nollapäätös", eli maksupäätös, jonka summa on nolla. Se näkyy eVakassa luonnoksena, mutta kun se "lähetetään", se vain häviää näkyvistä (eikä asiakkalle lähetetä mitään).
+- Kun päämiehellä ei enää generoidu laskuja (lapset eivät ole enää maksullisessa hoidossa tai hänen maksupäätöksensä halutaan mitätöidä), generoituu hänelle viimeiseksi erityinen "nollapäätös", eli maksupäätös, jonka summa on nolla. Se näkyy eVakassa luonnoksena, mutta kun se "lähetetään", se vain päättää voimassa olevan maksupäätöksen ja häviää näkyvistä (eikä asiakkalle lähetetä mitään).
 
 #### Luo takautuvia maksupäätösluonnoksia
 
 eVaka luo muutoksien pohjalla uusia maksupäätösluonnoksia automaattisesti Espoossa menneisyyteen 1.3.2020 asti, mutta ei aikaisempiin (liittyy Espoon käyttöönottoon ja migraatioon). Tämän rajoituksen voi ohittaa päämiehen "Luo takautuvia maksupäätösluonnoksia" -toiminnallisuuden avulla.
+
+### Generointialgoritmi
+
+Uudet luonnokset muodostetaan tietylle päämiehelle seuraavan logiikan mukaisesti.
+
+#### Termimäärittelyt:
+
+- Atominen aikaväli: Useiden aikasarjojen lomittuessa atominen aikaväli on intersektio, jonka sisällä mikään tiedoista ei muutu.
+
+#### Vaihe I, luonnosten muodostaminen
+
+1. Haetaan päämiehen entiset maksupäätökset.
+2. Haetaan päämieheen liittyvät perhesuhteet (puolisot, lapset, puolisoiden lapset). Jokaiselle atomiselle aikavälille valitaan tosiasialliseksi perheen päämieheksi joko generoinnin kohdehenkilö tai puoliso. Päämieheksi valitaan se kumman alaisuudessa on enemmän lapsia tai tasatilanteessa kummalla on nuorin lapsi. Mikäli kohdehenkilö on aikavälillä perheen päämies, merkitään lapsiksi molempien lapset, muuten ei lapsia.
+3. Haetaan kaikkien kohdan 2 perheiden henkilöiden tulotiedot.
+4. Haetaan kaikkien kohdan 2 perheiden lasten sijoitus- ja palveluntarvetiedot. Kerhosijoitukset, koululaisten vuorohoitosijoitukset ja tilapäiset sijoitukset jätetään kokonaan pois (eivät vaikuta myöskään sisarusalennukseen).
+5. Haetaan kaikkien kohdan 2 perheiden lasten maksumuutokset/huojennokset/korotukset (FeeAlterations).
+6. Haetaan maksurajat (FeeThresholds).
+7. Haetaan palveluntarpeiden maksutiedot (ServiceNeedOptionFee).
+8. Muodostetaan kohdista 2-7 atomiset aikavälit ja kerätään jokaisesta maksuperustetietue (FeeBasis). Maksuperustetietue sisältää muiden tietojen kuten perhekoon lisäksi listan lapsimaksuperusteita (ChildFeeBasis). Niiden muodostamiseksi järjestetään perheen lapset iän mukaan (tasatilanteessa hetun ja id:n), poislukien ne, joille ei ole kohdan 4 sijoitustietoa, ja merkitään lapsen järjestysnumero lapsimaksuperusteeseen. Lisäksi merkitään lapsen muiden maksumuutosten joukkoon ECHA-korotus mikäli aikavälillä joku perheen aikuisista työskentelee tulotietojen mukaan Euroopan kemikaalivirastossa.
+9. Muodostetaan jokaisesta edellisen kohdan maksuperustetietueesta varsinainen maksupäätös. Tässä lapsirivit muodostetaan lapsimaksuperusteista seuraavien kohtien 10-14 mukaisesti.
+10. Mikäli sijoituksen päätöstyyppinä ei ole maksupäätös (esim. lapsi on palveluseteliyksikössä), ei muodosteta lapsiriviä. Huom: Sisarusalennusvaikutus säilyy koska lapsien järjestysnumerot tallennettiin aiemmin.
+11. Lasketaan sisarusalennus lapsen järjestysnumeron perusteella. Alennusmäärät haetaan kohdan 7 tiedoista (Tampere?), tai jos niitä ei ole, niin kohdan 6 tiedoista.
+12. Otetaan perusmaksu (baseFee) kohdan 7 tiedoista (Tampere?), tai lasketaan se kohdan 6 tiedoista perhekoon ja tulotietojen perusteella.
+13. Lasketaan maksu ennen maksumuutoksia (feeBeforeAlterations) vähentämällä sisarusalennus perusmaksusta ja kertomalla tulos palveluntarpeen kertoimella (feeCoefficient).
+14. Lasketaan lopullinen maksu (finalFee) lisäämällä/vähentämällä maksumuutokset.
+15. Maksupäätöksen kokonaismaksu muodostuu lapsirivien summasta.
+
+#### Vaihe II, luonnosten yhdistely ja karsiminen
+
+Suoritetaan jokaiselle vaiheessa I muodostetulle luonnokselle seuraavat askeleet:
+
+1. Mikäli lähetetyissä aktiivisissa maksupäätöksissä on jo riittävän samanlainen päätös, voidaan tämä luonnos pudottaa pois. Riittävän samanlainen määritellään niin, että lähetetyn päätöksen aikaväli sisältää luonnoksen koko aikavälin ja päätösten muu sisältö on riittävän sama. Tässä on lisäksi huomioitava, että mikäli joku muu edellisen vaiheen luonnoksista tulisi lähetettäessä mitätöimään kyseisen lähetetyn päätöksen tai lyhentämään sen kestoa niin, ettei se enää sisällä koko luonnoksen aikaväliä, ei luonnosta tällöin kuitenkaan saa pudottaa pois.
+2. Jos luonnoksessa ei ole yhtään lapsiriviä (tyhjä tai mitätöivä päätös) eikä sillä aikavälillä ole minään päivänä aktiivista päätöstä, voidaan luonnos pudottaa pois.
+3. Yhdistetään peräkkäiset sisällöltään riittävän identtiset luonnokset.
+4. Suoritetaan kohta 1 vielä uudelleen.
+5. Mikäli ohitetut luonnokset tilassa löytyy täsmälleen samalle aikavälille sisällöltään riittävän identtinen luonnos, pudotetaan tämä luonnos pois.
+
+#### Vaihe III, muutosten tallennus
+
+1. Poistetaan kaikki vanhat luonnokset.
+2. Tallennetaan tilalle uudet luonnokset. Mikäli poistetuissa luonnoksissa oli identtisiä luonnoksia uusiin verrattuina, kopioidaan niistä luontipäivämäärät uusiin.
 
 ## Palvelusetelien arvopäätökset
 
