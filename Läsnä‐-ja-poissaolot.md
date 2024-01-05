@@ -1,0 +1,52 @@
+# Johdanto
+
+Evakassa lapsella on läsnäolovarauksia (alla varauksia), läsnäolototeumia (alla läsnäoloja) ja poissaoloja. Näistä syntyy toisinaan monimutkaisiakin yhdistelmiä, sillä esimerkiksi läsnäolo ja poissaolo eivät ole aina toisensa poissulkevia. Lapsi on esimerkiksi voinut olla yhden päivän aikana läsnä esiopetuksessa, mutta poissa liittyvästä varhaiskasvatuksesta. Tai lapsi voi olla paikalla esiopetuksessa vain hyvin lyhyen aikaa, jolloin läsnäoloajasta huolimatta merkitään myös esiopetuspoissaolo, koska oppivelvollisuuden seuraamisen näkökulmasta lapsi ei saanut esiopetusta riittävästi. Varaukset ja läsnäolot ovat ensisijaisesti operatiiviseen tasoon ja työvuorosuunnitteluun liittyviä käsitteitä, kun taas poissaolot ovat ensisijaisesti laskutukseen ja raportointiin liittyviä. Tulevia varauksia ja poissaoloja merkitsee ensisijaisesti huoltajat mikäli mahdollista, toteumia vain henkilökunta.
+
+Varauksella on alku- ja loppuaika. Normaalisti varauksia on yhtenä päivänä vain yksi, mutta vuorohoitolapsilla voi olla kaksi. Heidän yön yli menevät varaukset merkitään kahdessa osassa, joista ensimmäinen loppuu 23:59 ja toinen alkaa 00:00. Mikäli lapsella on sijoituksena pelkkä esiopetus tai kerho, niin varauksia ei koskaan merkitä vaan lapsen odotetaan noudattavan säännöllistä aikaa (fixed schedule) ja olevan poissa toimintakauden ulkopuolella sekä taukoina (term break).
+
+Läsnäolot toimivat muuten samalla tavalla, mutta niitä voi olla yhtenä päivänä useampikin mikäli lapsi poistuu välissä esim käymään lääkärissä.
+
+Poissaololla on kategoria, joka kertoo kohdistuuko poissaolo maksuttomaan toimintaan (esiopetus, valmistava, kerho, 5-vuotiaiden ilmainen osuus) vai maksulliseen toimintaan (varhaiskasvatus, liittyvä varhaiskasvatus, 5-vuotiaiden ilmaisen osan ylittävä varhaiskasvatus). Lapsen sijoitustyypistä riippuu voivatko poissaolot kuulua kumpaan kategoriaan vai molempiin. Saman kategorian poissaoloja voi samana päivänä olla lapsella vain yksi. Poissaololla on aina myös syy, jolla voi olla vaikutus laskutukseen.
+
+## Poissaolojen syntyminen päivän läsnäoloajasta
+
+Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko merkitä poissaolo ja kumpaan kategoriaan vai molempiin. Alla kuvataan logiikka, milloin kumpaankin kategoriaan tulee poissaolo.
+
+### Esiopetus
+
+- Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä esiopetusaikana (oletus 9-13) alle 60 min
+- Maksullisen toiminnan (BILLABLE) poissaoloa ei voi merkitä
+
+### Esiopetus ja liittyvä varhaiskasvatus / Esiopetuksen kerho
+
+- Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä esiopetusaikana (oletus 9-13) alle 60 min
+- Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min ennen esiopetusaikaa ja alle 15 min sen jälkeen
+
+### Valmistava opetus
+
+- Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä opetusaikana (oletus 9-14) alle 60 min
+- Maksullisen toiminnan (BILLABLE) poissaoloa ei voi merkitä
+
+### Valmistava opetus ja liittyvä varhaiskasvatus
+
+- Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä opetusaikana (oletus 9-14) yhteensä alle 60 min
+- Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min ennen opetusaikaa ja alle 15 min sen jälkeen
+
+### Varhaiskasvatus / Osapäiväinen varhaiskasvatus / Tilapäinen kokopäiväinen varhaiskasvatus / Tilapäinen osapäiväinen varhaiskasvatus
+
+- Maksuttoman toiminnan (NONBILLABLE) poissaoloa ei voi merkitä
+- Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min
+
+### 5-vuotiaiden varhaiskasvatus / 5-vuotiaiden osapäiväinen varhaiskasvatus
+
+- Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min
+- Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 4h 15 min
+
+### Kerho / Koululaisten vuorohoito
+
+- Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min
+- Maksullisen toiminnan (BILLABLE) poissaoloa ei voi merkitä
+
+## Henkilökunnan läsnäolot
+
+Toisin kuin lapsilla, henkilökunnan läsnäolojen tietomallissa alku- ja loppuaika voivat olla eri päivinä, joten yön yli menevistä ei tule tietokantaan kahta riviä.
