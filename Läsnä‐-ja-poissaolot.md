@@ -10,7 +10,7 @@ Poissaololla on kategoria, joka kertoo kohdistuuko poissaolo maksuttomaan toimin
 
 ## Poissaolojen syntyminen päivän läsnäoloajasta
 
-Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko merkitä poissaolo ja kumpaan kategoriaan vai molempiin. Alla kuvataan logiikka, milloin kumpaankin kategoriaan tulee poissaolo.
+Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko merkitä poissaolo ja kumpaan kategoriaan vai molempiin. Alla kuvataan logiikka kullekin sijoitustyypille, milloin kumpaankin kategoriaan tulee poissaolo.
 
 ### Esiopetus
 
