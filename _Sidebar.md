@@ -10,3 +10,4 @@
   - [[Lapsen sivu|Lapsen sivu]]
   - [[Talous|Talous]]
   - [[Raportit|Raportit]]
+  - [[Läsnä‐ ja poissaolot|Läsnä‐ ja poissaolot]]
