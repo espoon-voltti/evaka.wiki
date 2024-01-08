@@ -26,7 +26,7 @@ uudestaan.
 
 ### Päivittäinen varhaiskasvatusaika (ei käytössä kaikissa kunnissa)
 
-Jos lapsen sijoitustyyppi vaatii läsnäolovarauksia ja varausta ei ole tehty, näytetään eri näkymissä henkilökunnalle
+Jos lapsen sijoitustyyppi vaatii läsnäolovarauksia, mutta varausta ei ole tehty, näytetään eri näkymissä henkilökunnalle
 sen sijaan päivittäinen varhaiskasvatusaika. Päivittäisen varhaiskasvatusajan voi luoda käyttäen samaa aikaa joka
 päivälle (säännöllinen varhaiskasvatusaika) tai viikonpäivittäin vaihtuvia aikoja (epäsäännöllinen varhaiskasvatusaika).
 Lapselle voi myös merkitä vaihtelevan varhaiskasvatusajan, joka tarkoittaa että ajat eivät ole tiedossa etukäteen
