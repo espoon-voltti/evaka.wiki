@@ -23,3 +23,19 @@ Kun uuden lomakkeen luo, voi valita:
 
 Samaa lomaketta ei voi olla auki useampaa kappaletta. Jos lomake on valmis-tilassa, voi saman lomakkeen luoda
 uudestaan.
+
+### Päivittäinen varhaiskasvatusaika (ei käytössä kaikissa kunnissa)
+
+Jos lapsen sijoitustyyppi vaatii läsnäolovarauksia ja varausta ei ole tehty, näytetään eri näkymissä henkilökunnalle
+sen sijaan päivittäinen varhaiskasvatusaika. Päivittäisen varhaiskasvatusajan voi luoda käyttäen samaa aikaa joka
+päivälle (säännöllinen varhaiskasvatusaika) tai viikonpäivittäin vaihtuvia aikoja (epäsäännöllinen varhaiskasvatusaika).
+Lapselle voi myös merkitä vaihtelevan varhaiskasvatusajan, joka tarkoittaa että ajat eivät ole tiedossa etukäteen
+lainkaan.
+
+Mikäli lapselle merkitään epäsäännöllinen varhaiskasvatusaika, jossa joidenkin viikonpäivien merkintä jätetään tyhjäksi,
+luodaan lapselle automaattisesti poissaolomerkinnät näille päiville sijoituksen loppuun asti. Poissaolomerkinnät
+poistetaan tai muutetaan, jos lapselle luodaan myöhemmin uusi erilainen päivittäinen varhaiskasvatusaika.
+
+Päivittäisen varhaiskasvatusajan luominen poistaa lapselta kaikki läsnäolovaraukset kyseiseltä ajalta, poislukien
+lomakauden ajalle merkityt varaukset. Jos varauksia poistetaan, näytetään lapsen huoltajalle kehoitus tehdä varaukset
+uudestaan kun hän seuraavan kerran käyttää eVakan kalenteria.
