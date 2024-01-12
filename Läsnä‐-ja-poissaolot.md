@@ -46,10 +46,14 @@ Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko me
 - Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min
 - Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 4h 15 min
 
-### Kerho / Koululaisten vuorohoito
+### Koululaisten vuorohoito
 
 - Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min
 - Maksullisen toiminnan (BILLABLE) poissaoloa ei voi merkitä
+
+### Kerho
+
+- Poissaoloja ei käytetä
 
 ## Henkilökunnan läsnäolot
 
