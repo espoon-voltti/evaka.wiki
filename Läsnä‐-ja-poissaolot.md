@@ -53,7 +53,7 @@ Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko me
 
 ### Kerho
 
-- Poissaoloja ei käytetä
+- Poissaoloja ei päätellä koska kerhoissa ei käytetä varauksia eikä läsnäoloaikoja
 
 ## Henkilökunnan läsnäolot
 
