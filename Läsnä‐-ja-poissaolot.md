@@ -58,3 +58,14 @@ Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko me
 ## Henkilökunnan läsnäolot
 
 Toisin kuin lapsilla, henkilökunnan läsnäolojen tietomallissa alku- ja loppuaika voivat olla eri päivinä, joten yön yli menevistä ei tule tietokantaan kahta riviä.
+
+### Henkilökunnan läsnäolojen automaattinen katkaiseminen
+
+Avoimiksi jääneet sisäänkirjautumiset kirjataan ulos yöllisessä automaattioperaatiossa:
+
+* Jos työvuorosuunnittelu on käytössä
+** Suunnitellut läsnäolot joiden suunniteltu lähtöaika on menneisyydessä merkitään lähteneeksi suunnitelman mukaan, jos kyseessä ei ole perusteltu muutos
+
+* Jos työvuorosuunnittelu ei ole käytössä:
+** Ei-vuorohoitoyksikössä, jos edellisen vuorokauden puolella on kirjauduttu sisään muttei ulos, kirjataan ulos käyttäen kellonaikaa 20.00 jos sisäänkirjaus on ennen sitä, muuten 00.00
+** Vuorohoitoyksikössä, jos sisäänkirjautumisesta on yli 12 tuntia, kirjataan ulos käyttäen kellonaikaa sisäänkirjautuminen plus 12 tuntia
