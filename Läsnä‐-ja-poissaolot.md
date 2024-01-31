@@ -36,7 +36,7 @@ Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko me
 - Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min ennen opetusaikaa ja alle 15 min sen jälkeen
 - Esiopetuskauden ulkopuolella ja opetustaukojen aikana käytetään samaa logiikkaa kuin varhaiskasvatussijoituksella
 
-### Varhaiskasvatus / Osapäiväinen varhaiskasvatus / Tilapäinen kokopäiväinen varhaiskasvatus / Tilapäinen osapäiväinen varhaiskasvatus
+### Varhaiskasvatus / Osapäiväinen varhaiskasvatus / Tilapäinen kokopäiväinen varhaiskasvatus / Tilapäinen osapäiväinen varhaiskasvatus / Esiopetukseen liittyvä varhaiskasvatus (ilman esiopetusta) / Valmistavaan opetukseen liittyvä varhaiskasvatus (ilman valmistavaan opetusta)
 
 - Maksuttoman toiminnan (NONBILLABLE) poissaoloa ei voi merkitä
 - Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min
