@@ -1,12 +1,33 @@
 # Johdanto
 
-Evakassa lapsella on läsnäolovarauksia (alla varauksia), läsnäolototeumia (alla läsnäoloja) ja poissaoloja. Näistä syntyy toisinaan monimutkaisiakin yhdistelmiä, sillä esimerkiksi läsnäolo ja poissaolo eivät ole aina toisensa poissulkevia. Lapsi on esimerkiksi voinut olla yhden päivän aikana läsnä esiopetuksessa, mutta poissa liittyvästä varhaiskasvatuksesta. Tai lapsi voi olla paikalla esiopetuksessa vain hyvin lyhyen aikaa, jolloin läsnäoloajasta huolimatta merkitään myös esiopetuspoissaolo, koska oppivelvollisuuden seuraamisen näkökulmasta lapsi ei saanut esiopetusta riittävästi. Varaukset ja läsnäolot ovat ensisijaisesti operatiiviseen tasoon ja työvuorosuunnitteluun liittyviä käsitteitä, kun taas poissaolot ovat ensisijaisesti laskutukseen ja raportointiin liittyviä. Tulevia varauksia ja poissaoloja merkitsee ensisijaisesti huoltajat mikäli mahdollista, toteumia vain henkilökunta.
+Evakassa lapsella on läsnäolovarauksia (alla varauksia), läsnäolototeumia (alla läsnäoloja) ja poissaoloja. Näistä syntyy toisinaan monimutkaisiakin yhdistelmiä, sillä esimerkiksi läsnäolo ja poissaolo eivät ole aina toisensa poissulkevia. Lapsi on esimerkiksi voinut olla yhden päivän aikana läsnä esiopetuksessa, mutta poissa liittyvästä varhaiskasvatuksesta. Tai lapsi voi olla paikalla esiopetuksessa vain hyvin lyhyen aikaa, jolloin läsnäoloajasta huolimatta merkitään myös esiopetuspoissaolo, koska oppivelvollisuuden seuraamisen näkökulmasta lapsi ei saanut esiopetusta riittävästi. Varaukset ja läsnäolot ovat ensisijaisesti operatiiviseen tasoon ja työvuorosuunnitteluun liittyviä käsitteitä, kun taas poissaolot ovat ensisijaisesti laskutukseen ja raportointiin liittyviä. Tulevia varauksia ja poissaoloja merkitsevät ensisijaisesti huoltajat mikäli mahdollista, toteumia vain henkilökunta.
 
-Varauksella on alku- ja loppuaika. Normaalisti varauksia on yhtenä päivänä vain yksi, mutta vuorohoitolapsilla voi olla kaksi. Heidän yön yli menevät varaukset merkitään kahdessa osassa, joista ensimmäinen loppuu 23:59 ja toinen alkaa 00:00. Mikäli lapsella on sijoituksena pelkkä esiopetus tai kerho, niin varauksia ei koskaan merkitä vaan lapsen odotetaan noudattavan säännöllistä aikaa (fixed schedule) ja olevan poissa toimintakauden ulkopuolella sekä taukoina (term break).
+Varauksella on alku- ja loppuaika. Normaalisti varauksia on yhtenä päivänä vain yksi, mutta vuorohoitolapsilla voi olla kaksi. Heidän yön yli menevät varauksensa merkitään kahdessa osassa, joista ensimmäinen loppuu 23:59 ja toinen alkaa 00:00. Mikäli lapsella on sijoituksena pelkkä esiopetus tai kerho, niin varauksia ei koskaan merkitä vaan lapsen odotetaan noudattavan säännöllistä aikaa (fixed schedule) ja olevan poissa toimintakauden ulkopuolella sekä opetustaukoina, kuten joululoma ja hiihtoloma (term break).
 
-Läsnäolot toimivat muuten samalla tavalla, mutta niitä voi olla yhtenä päivänä useampikin mikäli lapsi poistuu välissä esim käymään lääkärissä.
+Läsnäolot toimivat muuten samalla tavalla, mutta niitä voi olla yhtenä päivänä useampikin mikäli lapsi poistuu välissä esim. käymään lääkärissä.
 
-Poissaololla on kategoria, joka kertoo kohdistuuko poissaolo maksuttomaan toimintaan (esiopetus, valmistava, kerho, 5-vuotiaiden ilmainen osuus) vai maksulliseen toimintaan (varhaiskasvatus, liittyvä varhaiskasvatus, 5-vuotiaiden ilmaisen osan ylittävä varhaiskasvatus). Lapsen sijoitustyypistä riippuu voivatko poissaolot kuulua kumpaan kategoriaan vai molempiin. Saman kategorian poissaoloja voi samana päivänä olla lapsella vain yksi. Poissaololla on aina myös syy, jolla voi olla vaikutus laskutukseen.
+Poissaololla on tyyppi (ks. alla) sekä kategoria, joka kertoo kohdistuuko poissaolo maksuttomaan toimintaan (esiopetus, valmistava, kerho, 5-vuotiaiden ilmainen osuus) vai maksulliseen toimintaan (varhaiskasvatus, liittyvä/täydentävä varhaiskasvatus, 5-vuotiaiden ilmaisen osan ylittävä varhaiskasvatus). Lapsen sijoitustyypistä riippuu voivatko poissaolot kuulua yhteen kategoriaan vai molempiin. Saman kategorian poissaoloja voi samana päivänä olla lapsella vain yksi. Poissaololla on aina myös syy, jolla voi olla vaikutus laskutukseen.
+
+## Poissaolotyypit
+
+* Muu poissaolo
+* Sairaus
+* Suunniteltu poissaolo (vuorotyö, sopimuksen mukainen, tms. kunnan käytännöistä riippuen)
+* Ilmoittamaton poissaolo
+* Maksuton päivä
+* Isyys-/vanhempainvapaa
+* Kesäajan maksuton poissaolo
+* Ilmoittamaton päivytystysajan poissaolo
+
+Kaikki poissaolotyypit eivät ole käytössä kaikissa kunnissa.
+
+## Kuntalaisen tekemät merkinnät
+
+Kuntalainen voi merkitä lapselle varauksia ja poissaoloja. Kunkin viikon varauskalenteri lukkiutuu konfiguroitavissa olevana ajanhetkenä (esim. edellisen viikon maanantaina klo 18:00), jonka jälkeen kuntalainen ei voi enää tehdä varauksia kyseisen viikon päiville. 
+
+Poissaoloa merkitessä kuntalainen voi valita poissaolotyypin rajatuista vaihtoehdoista. Oletuksena valittavat tyypit ovat muu poissaolo ja sairaus, mutta konfiguraatiolla voi mahdollistaa suunnitellun poissaolon merkitsemisen vuorohoitoyksikön lapsille. Jos lapsen palveluntarpeessa on sopimuspäivät, lukkiutumattomalle ajalle merkittyjen muu poissaolo -merkintöjen tyypiksi vaihdetaan automaattisesti suunniteltu poissaolo.
+
+Poissaoloja voi merkitä myös lukkiutuneelle ajalle, mutta ei menneisyyteen. Kun kuntalaisen merkitsee poissaolon lukitulle ajalle, säilyy myös mahdollinen varaus. Ei-lukitun ajan osalta varaus poistuu. Kuntalainen ei voi poistaa lukkiutuneen ajan poissaolomerkintöjä. Kuntalainen ei voi poistaa tai muuttaa henkilökunnan tekemää poissaolomerkintää.
 
 ## Poissaolojen syntyminen päivän läsnäoloajasta
 
