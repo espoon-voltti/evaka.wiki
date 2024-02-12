@@ -8,6 +8,6 @@ Henkilöllä voi olla VTJ henkilötiedoissa monta osoitetta. Evaka valitsee käy
 3. Vakinainen kotimainen lähiosoite
 
 
-## MUTPa-integraatio
+## VTJ Muutostietopalvelusta-integraatio
 
-MUTPan kautta tulee tieto siitä että jonkin eVakassa olevan henkilön VTJ-tiedot ovat muuttuneet. Evaka hakee herätteen saatuaan muuttuneet tiedot VTJKysely-integraation kautta.
+VTJ Muutostietopalvelusta eli MUTPasta tulee tieto siitä että eVakassa olevan henkilön VTJ-tiedot ovat muuttuneet. Tämän herätteen saatuaan eVaka hakee henkilön viimeisimmät tiedot VTJKysely-integraation kautta.
