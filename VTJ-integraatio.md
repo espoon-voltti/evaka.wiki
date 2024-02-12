@@ -1,6 +1,6 @@
-eVaka käyttää kahta eri VTJ-rajapintaa: henkikökysely SOAP-rajapintaa, ja muutostietopalvelu MUTPa REST-rajapintaa
+eVaka käyttää kahta eri VTJ-rajapintaa: henkilön kaikki tiedot haetaan [VTJKysely-palvelusta](https://dvv.fi/vtjkysely-rajapinta), ja tiedot muutoksista saadaan [VTJ Muutostietopalvelusta](https://dvv.fi/vtj-muutosrajapinta).
 
-## Henkilökysely-integraatio
+## VTJKysely-integraatio
 
 Henkilöllä voi olla VTJ henkilötiedoissa monta osoitetta. Evaka valitsee käytettävän osoitteen seuraavassa järjestyksessä:
 1. Kotimainen postiosoite TAI
@@ -10,4 +10,4 @@ Henkilöllä voi olla VTJ henkilötiedoissa monta osoitetta. Evaka valitsee käy
 
 ## MUTPa-integraatio
 
-Käytettävä [MUTPa rajapinta](https://dvv.fi/vtj-muutosrajapinta).
+MUTPan kautta tulee tieto siitä että jonkin eVakassa olevan henkilön VTJ-tiedot ovat muuttuneet. Evaka hakee herätteen saatuaan muuttuneet tiedot VTJKysely-integraation kautta.
