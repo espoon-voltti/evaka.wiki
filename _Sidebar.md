@@ -2,6 +2,7 @@
 
 - [[eVaka|Home]]
 - [[Yleinen arkkitehtuuridokumentaatio|Yleinen-arkkitehtuuridokumentaatio]]
+- [[VTJ-integraatio|VTJ-integraatio]]
 - [[Varda-integraatio|Varda-integraatio]]
   - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
 - [[Koski-integraatio|Koski-integraatio]]
