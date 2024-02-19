@@ -19,13 +19,11 @@ toimipisteiden tiedot Varda-tietovarantoon.
 |------|----------|-------------|
 |henkilo| henkilo_oid |  lapselle asetettu oph tunniste (oph_person_oid) |
 |henkilo| henkilotunnus |    lapsen hetu   |
-
 |lapsi|henkilo_oid| lapselle asetettu oph tunniste|
 |lapsi|vakatoimija_oid| eVakaan asetettu oph tunniste|
 |lapsi|oma_organisaatio_oid|PAOS: eVakaan asetettu oph tunniste|
 |lapsi|paos_organisaatio_oid|PAOS: yksikön tietoihin asetettu Järjestäjän OID |
 |lapsi|lahdejarjestelma|eVakaan asetettu lähdejärjestelmätunniste|
-
 |varhaiskasvatuspaatos|toimipaikka_oid|palveluntarpeeseen liitetyn sijoituksen yksikön oph tunniste|
 |varhaiskasvatuspaatos|alkamis_pvm|palveluntarpeen alkamispäivä|
 |varhaiskasvatuspaatos|paattymiss_pvm|palveluntarpeen päättymispäivä|
@@ -38,11 +36,7 @@ toimipisteiden tiedot Varda-tietovarantoon.
 |varhaiskasvatuspaatos|pikakasittely_kytkin|hakemukselta kiireellisyys-merkintä|
 |varhaiskasvatuspaatos|jarjestamismuoto_koodi|palveluntarpeeseen liitetyn sijoituksen yksikön järjestämismuoto|
 ||||
-||||
-||||
-||||
-||||
-||||
+
 
 ## Integraation tekninen kuvaus
 
