@@ -14,7 +14,7 @@ toimipisteiden tiedot Varda-tietovarantoon.
 
 ## Vardaan lähetettävät tiedot
 
-### henkilo -tieto
+### lapsen tiedot
 |Varda-tietue| kenttä   |      Tiedon sijainti eVakassa      |
 |------|----------|-------------|
 |henkilo| henkilo_oid |  lapselle asetettu oph tunniste (oph_person_oid) |
@@ -38,11 +38,33 @@ toimipisteiden tiedot Varda-tietovarantoon.
 |varhaiskasvatussuhde|alkamis_pvm|palveluntarpeen alkamispäivä|
 |varhaiskasvatussuhde|paattymis_pvm|palveluntarpeen päättymispäivä|
 |varhaiskasvatussuhde|toimipaikka_oid|palveluntarpeeseen liitetyn sijoituksen yksikön oph tunniste|
-|maksutiedot|||
-|maksutiedot|||
-|maksutiedot|||
-|maksutiedot|||
-|maksutiedot|||
+|maksutiedot|huoltajat|tiedon lähetyspäivän mukaiset eVakaan merkityt lapsen huoltajat|
+|maksutiedot|alkamis_pvm|joko talouden päätöksen tai palveluntarpeen alkupäivä|
+|maksutiedot|paattymis_pvm|joko talouden päätöksen tai palveluntarpeen loppupäivä|
+|maksutiedot|maksun_peruste_koodi|talouden päätökseltä löytyvän sijoituksen tyyppi|
+|maksutiedot|asiakasmaksu / palveluseteli_arvo|talouden päätöksen kokonaissumma|
+|maksutiedot|perheen_koko|perheen koko talouden päätökseltä|
+
+### Toimipaikan tiedot
+
+|Varda-tietue| kenttä   |      Tiedon sijainti eVakassa      |
+|------|----------|-------------|
+|toimipaikka| lahdejarjestelma | eVakakohtainen asetus |
+|toimipaikka| organisaatio_oid | toimipaikalle asetettu Oph tunniste|
+|toimipaikka|vakajarjestaja|eVakakohtainen asetus|
+|toimipaikka|yhteystiedot| yksikön yhteystiedot|
+|toimipaikka|puhelinnumero| yksikölle merkityn johtajan puhelinnumero|
+|toimipaikka|sahkopostiosoite|yksikölle merkityn johtajan sähköpostiosoite|
+|toimipaikka|varhaiskasvatuspaikat|yksikön tietoihin merkitty kapasiteetti|
+|toimipaikka|alkamis_pvm|yksikön aloituspäivämäärä|
+|toimipaikka|paattymis_pvm|yksikön sulkemispäivämäärä|
+|toimipaikka|kunta_koodi|eVaka-kohtainen asetus|
+|toimipaikka|toiminnallinenpainotus_kytkin|asetetaan arvoon false|
+|toimipaikka|kasvatusopillinen_jarjestelma_koodi|asetetaan arvoon kj98|
+|toimipaikka|jarjestamismuoto_koodi|yksikön järjestämismuoto|
+|toimipaikka|toimintamuoto_koodi|yksikön toimintamuoto|
+|toimipaikka|toimintakieli_koodi|yksikön kielitieto|
+|toimipaikka|kielipainotus_kytkin|asetetaan jos yksikölle on asetettu kielipainotus|
 
 ## Integraation tekninen kuvaus
 
