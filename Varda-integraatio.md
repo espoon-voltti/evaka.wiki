@@ -12,6 +12,18 @@ Opetushallituksen hallinnoimaan [Varda-tietovarantoon](https://github.com/Opetus
 eVakan Varda-integraatio päivittää varhaiskasvatuksen piirissä olevien lasten, huoltajien ja
 toimipisteiden tiedot Varda-tietovarantoon.
 
+## Vardaan lähetettävät tiedot
+
+### henkilo -tieto
+|Varda-tietue| kenttä   |      Tiedon sijainti eVakassa      |
+|------|----------|-------------|
+|henkilo| henkilo_oid |  lapselle asetettu oph tunniste (oph_person_oid) |
+|henkilo| henkilotunnus |    lapsen hetu   |
+|lapsi|henkilo_oid| lapselle asetettu oph tunniste|
+|lapsi|oma_organisaatio_oid|eVakaan asetettu oph tunniste|
+|lapsi|paos_organisaatio_oid|yksikön tietoihin asetettu Järjestäjän OID |
+|lapsi|lahdejarjestelma|eVakaan asetettu lähdejärjestelmätunniste|
+
 ## Integraation tekninen kuvaus
 
 ![Varda-integraation kuvaus](images/varda-integration.png)
