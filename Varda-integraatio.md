@@ -26,7 +26,7 @@ toimipisteiden tiedot Varda-tietovarantoon.
 |lapsi|lahdejarjestelma|eVakaan asetettu lähdejärjestelmätunniste|
 |varhaiskasvatuspaatos|toimipaikka_oid|palveluntarpeeseen liitetyn sijoituksen yksikön oph tunniste|
 |varhaiskasvatuspaatos|alkamis_pvm|palveluntarpeen alkamispäivä|
-|varhaiskasvatuspaatos|paattymiss_pvm|palveluntarpeen päättymispäivä|
+|varhaiskasvatuspaatos|paattymis_pvm|palveluntarpeen päättymispäivä|
 |varhaiskasvatuspaatos|hakemus_pvm|joko hakemuksen lähetyspäivä, luomispäivä tai 15 päivää ennen palveluntarpeen aloitusta|
 |varhaiskasvatuspaatos|vuorohoito_kytkin|palveluntarpeen vuorohoitotieto|
 |varhaiskasvatuspaatos|tilapainen_vaka_kytkin|päätellään palveluntarpeen tyypistä|
@@ -35,8 +35,14 @@ toimipisteiden tiedot Varda-tietovarantoon.
 |varhaiskasvatuspaatos|vuorohoito_kytkin|palveluntarpeen vuorohoitotieto|
 |varhaiskasvatuspaatos|pikakasittely_kytkin|hakemukselta kiireellisyys-merkintä|
 |varhaiskasvatuspaatos|jarjestamismuoto_koodi|palveluntarpeeseen liitetyn sijoituksen yksikön järjestämismuoto|
-||||
-
+|varhaiskasvatussuhde|alkamis_pvm|palveluntarpeen alkamispäivä|
+|varhaiskasvatussuhde|paattymis_pvm|palveluntarpeen päättymispäivä|
+|varhaiskasvatussuhde|toimipaikka_oid|palveluntarpeeseen liitetyn sijoituksen yksikön oph tunniste|
+|maksutiedot|||
+|maksutiedot|||
+|maksutiedot|||
+|maksutiedot|||
+|maksutiedot|||
 
 ## Integraation tekninen kuvaus
 
