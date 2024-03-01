@@ -18,3 +18,11 @@ Laitimmaislaskennan loppusummasta vähennetään 4 tuntia.
 
 ## Loma-ajat
 Mikäli halutaan, että loma-ajalla koko aika on maksullista, lapselle on tehtävä uusi "vain varhaiskasvatus"-tyyppinen sijoitus loma-ajaksi.
+
+## Poisaolot
+Avoimelle ajalle: Varaus poistuu -> Käytetty palveluntarve 0
+
+Lukitulle ajalle: varaus säilyy -> Käytetty palveluntarve määräytyy varauksen pituuden mukaan
+
+### Ei varausta + poissaolo
+Käytetty palveluntarve määräytyy palveluntarpeen mukaan: kuukauden palveluntarve / 21
