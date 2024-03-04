@@ -18,8 +18,13 @@ Varauskalenterin lukkiutumisen jälkeen merkitty poissaolo jättää varauksen v
 ## Esiopetus / valmistava opetus + täydentävä varhaiskasvatus
 eVakaan määritellään yksikön tietoihin opetuksen alku- ja loppuaika. Tämä ajanjakso poistetaan käytetystä palveluntarpeesta.
 
+Esimerkki: Varaus 7.45-16.00, yksikön esiopetusaika 9.00-13.00 -> Käytetty palveluntarve 7.45-9.00 + 13.00-16.00 eli 4 tuntia 15 minuuttia.
+
 ## 5-vuotiaiden maksuton + täydentävä varhaiskasvatus
+
 Laitimmaislaskennan loppusummasta vähennetään 4 tuntia.
+
+Esimerkki: Varaus 9.00-16.00 -> Käytetty palveluntarve 7 - 4 = 3 tuntia.
 
 ## Loma-ajat
 Mikäli halutaan, että loma-ajalla koko aika on maksullista, lapselle on tehtävä uusi "vain varhaiskasvatus"-tyyppinen sijoitus loma-ajaksi.
