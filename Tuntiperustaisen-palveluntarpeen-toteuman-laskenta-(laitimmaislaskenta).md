@@ -1,12 +1,17 @@
 # Sovelluskohde
 Kunnissa joissa varhaiskasvatuksen käytetään tuntipohjaista palveluntarvetta lasketaan käytetyn palvelun määrä ns. laitimmaislaskennalla.
 
-Laitimmaislaskennassa kullekkin päivälle lasketaan käytetty palveluntarve aika minuutin tarkkuudella. Pohjan käytetylle palveluntarpeelle muodostavat päivälle tehtyn läsnäolovarauksen alku- ja loppuajat. Tämän jälkee tarkastellaan henkilökunnan merkitsemiä läsnäolokirjausten alku- ja loppuaikoja jotka voivat suurentaa käytettyä palveluntarvetta.
+Laitimmaislaskennassa kullekin päivälle lasketaan käytetty palveluntarve minuutin tarkkuudella. Pohjan käytetylle palveluntarpeelle muodostavat päivälle tehtyn läsnäolovarauksen alku- ja loppuajat. Tämän jälkeen tarkastellaan henkilökunnan merkitsemiä läsnäolokirjausten alku- ja loppuaikoja jotka voivat suurentaa käytettyä palveluntarvetta.
 
-## Esimerkki varhaiskasvatuksessa
+Esimerkki varhaiskasvatuksessa:
+
 <img width="558" alt="image" src="https://github.com/espoon-voltti/evaka/assets/886091/47dd1a6a-a083-442e-a29f-2e39ef6f0040">
 
 Päivälle on tehty läsnäolovaraus 08.00-16.00. Lapsi on kirjattu saapuneeksi klo 09.10 ja lähteneeksi 5 minuuttia myöhemmin kuin varauksen loppu. Käytetyksi palveluntarpeeksi lasketaan 8 tuntia 5 minuuttia (08.00-16.10). Laskennassa käytetään siis laitimmaisia aikoja.
+
+Mikäli päivälle on merkitty sopimuksen mukainen poissaolo, on käytetty palveluntarve 0 minuuttia. Sopimuksen mukainen poissaolo syntyy, kun kuntalainen merkitsee poissaolon ennen varauskalenterin lukkiutumista.
+
+Varauskalenterin lukkiutumisen jälkeen merkitty poissaolo jättää varauksen voimaan, jolloin käytetty palveluntarve määräytyy varauksen mukaan. Jos varaustakaan ei ole, käytetään koko kuukauden palveluntarpeen tuntimäärää jaettuna 21:llä.
 
 # Erikoistapaukset
 
@@ -18,11 +23,3 @@ Laitimmaislaskennan loppusummasta vähennetään 4 tuntia.
 
 ## Loma-ajat
 Mikäli halutaan, että loma-ajalla koko aika on maksullista, lapselle on tehtävä uusi "vain varhaiskasvatus"-tyyppinen sijoitus loma-ajaksi.
-
-## Poisaolot
-Avoimelle ajalle: Varaus poistuu -> Käytetty palveluntarve 0
-
-Lukitulle ajalle: varaus säilyy -> Käytetty palveluntarve määräytyy varauksen pituuden mukaan
-
-### Ei varausta + poissaolo
-Käytetty palveluntarve määräytyy palveluntarpeen mukaan: kuukauden palveluntarve / 21
