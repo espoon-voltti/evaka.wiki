@@ -12,4 +12,5 @@
   - [[Talous|Talous]]
   - [[Raportit|Raportit]]
   - [[Läsnä‐ ja poissaolot|Läsnä‐ ja poissaolot]]
+- [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
