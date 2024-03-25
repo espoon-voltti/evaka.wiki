@@ -6,4 +6,4 @@ Osakuun laskutus perustuu päivähintaan. Päivähinta lasketaan jakamalla asiak
 
 Päivähintoja peritään lapselta niin monta kuin kuukaudelle jää yksikön toimintapäiviä aloitus-/lopetuspäivä huomioonottaen. Vuoroyksiköissä päivähintoja peritään jokaiselta yksikön toimintapäivältä, kuitenkin enintään 5 per viikko sekä enintään kuukauden arkipäivien määrä.
 
-Esimerkiksi jos kuun viimeinen päivä on sunnuntai ja lapsi aloittaa päiväyksikössä tiistaina, häneltä peritään 4 päivähintaa (ti, ke, to, pe). Jos lapsi on vuoroyksikössä, häneltä peritään 5 päivähintaa (ti-la).
+Esimerkiksi jos kuun viimeinen päivä on sunnuntai ja lapsi aloittaa päiväyksikössä kuun viimeisen viikon tiistaina, häneltä peritään 4 päivähintaa (ti, ke, to, pe). Jos lapsi on vuoroyksikössä, häneltä peritään 5 päivähintaa (ti-la).
