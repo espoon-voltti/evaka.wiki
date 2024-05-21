@@ -1,0 +1,25 @@
+eVaka ydin tiimi esittelee uudet ominaisuudet n. kahden viikon välein.
+
+## 7.5.2024
+[Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-05-07-eVaka-demo.pptx?d=w5abcfc26ba064188a309d3fc0f25cbbe&csf=1&web=1&e=s4P1Hm)
+
+[Videotaltiointi](https://espoo365.sharepoint.com/:v:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-05-07-eVaka-demo.mp4?csf=1&web=1&e=r6wlK4)
+* Muutosloki [GitHubissa](https://github.com/espoon-voltti/evaka/releases)
+* Palvelusetelien arvojen lisäys ja poisto​
+* Yksikölle erilliset vuorohoidon aukioloajat​
+* Tallennetaan ja näytetään laskuun liittyvät maksupäätökset​
+* Tallennetaan ja näytetään talouden aikajanalla tieto päämiessuhteen lisääjästä/muokkaajasta
+* Näytetään viestinnässä vastaanottajan lisäfiltterit kun viestiä lähetetään henkilökohtaiselta tai kunnalliselta tililtä
+* Ei lähetetä push-notifikaatioita mobiiliin tiedotteista
+* Yksikkölistauksen filtteröinti järjestämismuodon mukaan​
+* Kuntalaisen omat asetukset -parannuksia​
+## 12.3.2024
+[Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-03-12-eVaka-demo.pptx?d=w9d95fb14ce5b49cf97c0c78b496a6949&csf=1&web=1&e=fOmCgE)
+
+[Videotaltiointi](https://espoo365.sharepoint.com/:v:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-03-12-eVaka-demo.mp4?csf=1&web=1&e=HBouhf)
+## 27.2.2024
+[Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-02-27-eVaka-demo.pptx?d=w457a3ee7dc2f492ca99b0a06c34d2fea&csf=1&web=1&e=hucHHd)
+
+[Videotaltiointi](https://espoo365.sharepoint.com/:v:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-02-27-eVaka-demo.mp4?csf=1&web=1&e=HC7bKt)
+## 16.1.2024
+[Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-01-16-eVaka-demo.pptx?d=w33357399d8b74d0296fe35cfa46d6535&csf=1&web=1&e=YdpzJD)
