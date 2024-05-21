@@ -6,8 +6,7 @@ eVaka ydin tiimi esittelee uudet ominaisuudet n. kahden viikon välein.
 Videotaltiointi
 * Palvelusetelien arvojen lisäys ja poisto​
 * Yksikölle erilliset vuorohoidon aukioloajat​
-*Näytetään viestinnässä vastaanottajan lisäfiltterit kun viestiä lähetetään henkilökohtaiselta tai kunnalliselta tililtä​
-* Ei lähetetä push-notifikaatioita mobiiliin tiedotteista​
+* Näytetään viestinnässä vastaanottajan lisäfiltterit kun viestiä lähetetään henkilökohtaiselta tai kunnalliselta tililtä​
 * Yksikkölistauksen filtteröinti järjestämismuodon mukaan​
 * Erillisen osoitesivun latausnappi aikuisen henkilösivun perustietoihin​
 
