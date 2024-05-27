@@ -7,7 +7,7 @@ Raportit osiosta löytyvä ruokailijaraportti näyttää päivä- ja yksikkökoh
 
 
 # Tilauksen tekeminen Jamixiin
-Kutakin Jamix asiakasnumeroa kohden haetaan tehdään yksi tilaus per päivä.
+Kutakin Jamix asiakasnumeroa kohden haetaan tehdään yksi tilaus per päivä. Ennen tilausten lähetystä eVaka hakee Jamix rajapinnasta asiakaslistauksen jotta se voi muuttaa ryhmään tallennetun asiakasnumero customerID-tunnisteeksi.
 
 # Läsnäolojen päättely
 ## Varhaiskasvatus sijoitus
