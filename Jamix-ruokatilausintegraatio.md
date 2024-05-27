@@ -17,6 +17,7 @@ Lapselle tilataan päiväkodin esiopetusaikana tarjottavat ruoat.
 # Asetukset
 * Ryhmäkohtainen Jamix asiakasnumero
 * Päiväkodin ruokailuajat
+* Päiväkodin aukiolopäivät
 * Päiväkodin esiopetusaika
 * Esiopetuksen toimintakaudet
 * Lapsen erityisruokavalio ja ruoan rakenne
