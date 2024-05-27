@@ -2,7 +2,9 @@
 Ruokatilausintegraatio tekee läsnäolovarauksiin perustuvat ruokatilaukset käyttäen Jamix-rajapintaa. Tilaus tehdään maanantain ja tiistain välisenä yönä aina seuraavalle viikolle. Tilattavia ruokia ovat: aamupala, lounas, välipala, päivällinen ja iltapala.
 
 # Ruokailijaraportti
-Raportit osiosta löytyvä ruokailijaraportti näyttää päivä ja yksikkökohtaisen ruokatilauksen. 
+Raportit osiosta löytyvä ruokailijaraportti näyttää päivä- ja yksikkökohtaisen ruokatilauksen. Jos lapsella on erityisruokavalio tai ruoan rakenne valittu, tämä näytetään raportissa omalla rivillään ja lisätietokentässä on lapsen nimi.
+![image](https://github.com/espoon-voltti/evaka/assets/886091/91e98200-1ec2-4869-ae68-a54e268cc5b7)
+
 
 # Tilauksen tekeminen Jamixiin
 Kutakin Jamix asiakasnumeroa kohden haetaan tehdään yksi tilaus per päivä.
