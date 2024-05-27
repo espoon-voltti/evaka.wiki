@@ -6,6 +6,7 @@
 - [[Varda-integraatio|Varda-integraatio]]
   - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
 - [[Koski-integraatio|Koski-integraatio]]
+- [[Jamix-ruokatilausintegraatio|Jamix-ruokatilausintegraatio]]
 - [[Prosessikaaviot|Prosessikaaviot]]
 - Henkilökunnan eVaka:
   - [[Lapsen sivu|Lapsen sivu]]
