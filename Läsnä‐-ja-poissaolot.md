@@ -90,3 +90,19 @@ Avoimiksi jääneet sisäänkirjautumiset kirjataan ulos yöllisessä automaatti
 * Jos työvuorosuunnittelu ei ole käytössä:
     * Ei-vuorohoitoyksikössä, jos edellisen vuorokauden puolella on kirjauduttu sisään muttei ulos, kirjataan ulos käyttäen kellonaikaa 20.00 jos sisäänkirjaus on ennen sitä, muuten 00.00
     * Vuorohoitoyksikössä, jos sisäänkirjautumisesta on yli 12 tuntia, kirjataan ulos käyttäen kellonaikaa sisäänkirjautuminen plus 12 tuntia
+
+# Vuorohoito, toimintapäivät, toiminta-ajat
+
+Yksikölle asetetaan toimintapäivät ja -ajat. Huoltaja voi tehdä varauksia/poissaoloja vain näiden sisällä. 
+
+Jos on rastittu "Yksikkö tarjoaa ilta- ja vuorohoitoa", tällöin yksikkö näkyy haussa vuorohoitoyksikkönä ja yksikölle on määriteltävä myös vuorohoidon toimintapäivät ja -ajat. Näiden on oltava vähintään yhtä laajat kuin normaalien aikojen. Mikäli lapsen palveluntarpeessa on merkitty vuorohoito, saa huoltaja palveluntarpeen voimassaoloaikana tehdä varauksia ja merkitä poissaoloja myös laajempien vuorohoidon aukioloaikojen puitteissa.
+
+Mikäli vuorohoitolapselle on merkitty varauksia/poissaoloja normaalien aukioloaikojen ulkopuolelle (viikonlopulle), jonka jälkeen palveluntarpeesta poistetaan vuorohoito, ei näitä varauksia/poissaoloja kuitenkaan peruta automaattisesti, vaan ne voidaan tarvittaessa poistaa henkilökunnan toimesta.
+
+## Pyhäpäivät
+
+Normaalisti yksiköt eivät ole auki pyhäpäivinä. Mikäli vuorohoitoyksiköllä on rastittu "Vuorohoito on auki myös pyhäpäivinä", on yksikkö kuitenkin auki niille lapsille, joiden palveluntarpeessa on merkitty vuorohoito.
+
+## Tilapäinen vuorohoito (feature flagin takana)
+
+Jos lapsen palveluntarpeessa on asetettu tilapäinen vuorohoito, voi huoltaja tehdä varauksia/poissaoloja 24/7 riippumatta yksikön toimintapäivistä/ajoista. Jos varaus menee yksikön toiminta-aikojen ulkopuolelle, näytetään yksikön kalenterissa varoitus, joka ohjaa yksikön johtajaa tekemään lapselle varasijoituksen toiseen yksikköön, jossa on riittävät aukioloajat.
