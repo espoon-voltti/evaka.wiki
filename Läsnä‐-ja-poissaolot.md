@@ -76,11 +76,15 @@ Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko me
 
 - Poissaoloja ei päätellä koska kerhoissa ei käytetä varauksia eikä läsnäoloaikoja
 
-## Henkilökunnan läsnäolot
+## Lasten läsnäolojen automaattinen katkaiseminen
+
+Aukijääneet läsnäolot katkaistaan yöllisessä ajossa ja lähtöajaksi asetetaan 23:59. Tämä ei koske vuorohoidossa olevia lapsia paitsi jos sijoitus on päättynyt kyseiseen yksikköön eli läsnäolo unohtui auki (vara)sijoituksen viimeisenä päivänä.
+
+# Henkilökunnan läsnäolot
 
 Toisin kuin lapsilla, henkilökunnan läsnäolojen tietomallissa alku- ja loppuaika voivat olla eri päivinä, joten yön yli menevistä ei tule tietokantaan kahta riviä.
 
-### Henkilökunnan läsnäolojen automaattinen katkaiseminen
+## Henkilökunnan läsnäolojen automaattinen katkaiseminen
 
 Avoimiksi jääneet sisäänkirjautumiset kirjataan ulos yöllisessä automaattioperaatiossa. Jos kirjaus on tyyppiä koulutus tai muu työ ja alkuaika osuu työvuorosuunnitelmarivin sisään, päätetään se suunniteltuna päättymisaikana. Muuten mikäli sisäänkirjautumisesta on yli 12 tuntia, asetetaan päättymisajaksi 12 tuntia sisäänkirjautumisesta.
 
