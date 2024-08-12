@@ -6,7 +6,8 @@ eVaka ydin tiimi esittelee uudet ominaisuudet n. kahden viikon välein.
 
 [Videotaltiointi](https://espoo365.sharepoint.com/:v:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/[2024-06-18-eVaka-demo.mp4](https://espoo365.sharepoint.com/:v:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-06-18-eVaka-demo.mp4?csf=1&web=1&e=y01GXw)?csf=1&web=1&e=y01GXw)
 * Tilapäiset ilmoitukset kuntalaiselle ja henkilökunnalle
-* 
+* Asiakasmaksut raportti​
+* Lisätty lapsen syntymäaika ja kieli tulevat esikoululaiset raportille
 
 ## 4.6.2024
 [Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-06-04-eVaka-demo.pptx?d=wcbf989161481480fb40f91a8e855503b&csf=1&web=1&e=xKD7bn)
