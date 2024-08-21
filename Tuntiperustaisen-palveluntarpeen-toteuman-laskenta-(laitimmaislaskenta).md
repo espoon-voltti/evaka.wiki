@@ -28,3 +28,8 @@ Esimerkki: Varaus 9.00-16.00 -> Käytetty palveluntarve 7 - 4 = 3 tuntia.
 
 ## Loma-ajat
 Mikäli halutaan, että loma-ajalla koko aika on maksullista, lapselle on tehtävä uusi "vain varhaiskasvatus"-tyyppinen sijoitus loma-ajaksi.
+
+## Maksuttomat poissaolot
+Jotkin poissaolotyypit tuottavat laskulle päiväkohtaista hyvitystä (maksuton päivä, vanhempainvapaa, loma-ajan maksuton poissaolo). Nämä päivät kuluttavat palveluntarpeen tunteja, koska muuten tapahtuisi "tuplahyvitys" (lapsi saisi hyvityksen laskulle JA voisi käyttää tunnit muina päivinä).
+
+Jos tällaiselle päivälle ei ole varausta, käytetään kulutettuna tuntimääränä palveluntarpeen tuntimäärää jaettuna kuukauden toimintapäivien lukumäärällä, eli sijoitusyksikön aukiolopäivien määrällä kyseisessä kuussa (vuorohoitolapsilla vuorohoidon aukiolopäivien määrä). Toimintapäivien määrää käytetään 21:n sijaan, jotta yli 21 toimintapäivän kuukausille ei muodostuisi tuntimäärän ylitystä.
