@@ -29,7 +29,7 @@ Poissaoloa merkitessä kuntalainen voi valita poissaolotyypin rajatuista vaihtoe
 
 Poissaoloja voi merkitä myös lukkiutuneelle ajalle, mutta ei menneisyyteen. Kun kuntalaisen merkitsee poissaolon lukitulle ajalle, säilyy myös mahdollinen varaus. Ei-lukitun ajan osalta varaus poistuu. Kuntalainen ei voi poistaa lukkiutuneen ajan poissaolomerkintöjä. Kuntalainen ei voi poistaa tai muuttaa henkilökunnan tekemää poissaolomerkintää.
 
-### Loma-ajan vaikutus merkintöihin
+### Loma-ajan vaikutus kuntalaisen tekemiin merkintöihin
 
 Pääkäyttäjä voi luoda eVakaan loma-aikoja, jotka rajoittavat kuntalaisten mahdollisuuksia merkitä varauksia ja poissaoloja. Loma-aikaan liittyy kyselyaikaväli, jolloin varauksia voi tehdä, ja jolloin kuntalaiselle näytetään kehoitus tehdä loma-ajan varaukset. Ideana on, että toiminnassa saadaan riittävästi etukäteen tietoon kuntalaisten läsnä- ja poissaolopäivät kapasiteetin varmistamiseksi esim. syys- tai joululomalla.
 
