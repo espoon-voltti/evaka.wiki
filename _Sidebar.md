@@ -12,6 +12,6 @@
   - [[Lapsen sivu|Lapsen sivu]]
   - [[Talous|Talous]]
   - [[Raportit|Raportit]]
-  - [[Läsnä‐ ja poissaolot|Läsnä‐ ja poissaolot]]
+  - [[Varaukset, läsnäolot ja poissaolot|Varaukset, läsnäolot ja poissaolot]]
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
