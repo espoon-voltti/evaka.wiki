@@ -1,10 +1,16 @@
 eVaka ydin tiimi esittelee uudet ominaisuudet n. kahden viikon välein.
 
-## 28.8.2024
-[Slidet](https://espoo365.sharepoint.com/TODO)
+## 27.8.2024
+[Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/[2024-08-27-eVaka-demo.pptx](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/2024-08-27-eVaka-demo.pptx?d=w7201209301cc400cb101e7c2215dbaef&csf=1&web=1&e=ZvOAnc)?d=w7201209301cc400cb101e7c2215dbaef&csf=1&web=1&e=ZvOAnc)
 
 [Videotaltiointi](https://espoo365.sharepoint.com/TODO)
-* Keskusteluaikavaraus
+* Keskusteluaikavaraus 
+
+## 13.8.2024
+[Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/[2024-08-13-eVaka-demo.pptx](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/2024-08-13-eVaka-demo.pptx?d=wc092b04ca9f74298bfa3d8c091250c08&csf=1&web=1&e=4ejDCW)?d=wc092b04ca9f74298bfa3d8c091250c08&csf=1&web=1&e=4ejDCW)
+
+[Videotaltiointi](https://espoo365.sharepoint.com/TODO)
+* 
 
 ## 18.6.2024
 [Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/[2024-06-18-eVaka-demo.pptx](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-06-18-eVaka-demo.pptx?d=wd689d0e294324402b9f0ef2c69fcf76d&csf=1&web=1&e=0jogB8)?d=wd689d0e294324402b9f0ef2c69fcf76d&csf=1&web=1&e=0jogB8)
