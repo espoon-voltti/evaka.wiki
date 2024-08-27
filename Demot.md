@@ -3,7 +3,7 @@ eVaka ydin tiimi esittelee uudet ominaisuudet n. kahden viikon välein.
 ## 27.8.2024
 [Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/[2024-08-27-eVaka-demo.pptx](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/2024-08-27-eVaka-demo.pptx?d=w7201209301cc400cb101e7c2215dbaef&csf=1&web=1&e=ZvOAnc)?d=w7201209301cc400cb101e7c2215dbaef&csf=1&web=1&e=ZvOAnc)
 
-[Videotaltiointi](https://espoo365.sharepoint.com/TODO)
+[Videotaltiointi](https://espoo365.sharepoint.com/:u:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/[2024-08-27-eVaka-demo.mp4.url](https://espoo365.sharepoint.com/:u:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/2024-08-27-eVaka-demo.mp4.url?csf=1&web=1&e=ldq6qt)?csf=1&web=1&e=ldq6qt)
 * Keskusteluaikavaraus 
 
 ## 13.8.2024
