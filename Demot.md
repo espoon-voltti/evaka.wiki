@@ -9,8 +9,15 @@ eVaka ydin tiimi esittelee uudet ominaisuudet n. kahden viikon välein.
 ## 13.8.2024
 [Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/[2024-08-13-eVaka-demo.pptx](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/2024-08-13-eVaka-demo.pptx?d=wc092b04ca9f74298bfa3d8c091250c08&csf=1&web=1&e=4ejDCW)?d=wc092b04ca9f74298bfa3d8c091250c08&csf=1&web=1&e=4ejDCW)
 
-[Videotaltiointi](https://espoo365.sharepoint.com/TODO)
-* 
+[Videotaltiointi](https://espoo365.sharepoint.com/:u:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-Loppuvuosi/2024-08-13-Meeting%20Recording.mp4.url?csf=1&web=1&e=dT7n10)
+* Loma-ajan kyselyihin lisätty avauspäivä
+* Kunnan tiedotteiden sähköpostiherätteissä näytetään tiedotteen otsikko
+* Henkilökunnan mobiili: HUOM. muistiinpano ikonit lapsilistassa
+* Henkilökunnan mobiili: Kasvatusvastuullisuus näytetään henkilökuntalistauksessa
+* Henkilökunnan mobiili: Varasijoitukset näkyvissä tulevissa päivissä
+* Yksikkösivulla lapsilistaus siirretty henkilökuntalistauksen yläpuolelle
+* Testiympäristö indikoidaan vasemman yläreunan "lapulla"
+* Raportit aakkosjärjestyksessä
 
 ## 18.6.2024
 [Slidet](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/[2024-06-18-eVaka-demo.pptx](https://espoo365.sharepoint.com/:p:/r/sites/eVakatoinenaalto/Shared%20Documents/General/09%20Demot/2024-alkuvuosi/2024-06-18-eVaka-demo.pptx?d=wd689d0e294324402b9f0ef2c69fcf76d&csf=1&web=1&e=0jogB8)?d=wd689d0e294324402b9f0ef2c69fcf76d&csf=1&web=1&e=0jogB8)
