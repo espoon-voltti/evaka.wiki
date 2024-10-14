@@ -2,6 +2,7 @@
 
 - [[eVaka|Home]]
 - [[Yleinen arkkitehtuuridokumentaatio|Yleinen-arkkitehtuuridokumentaatio]]
+- [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
 - [[VTJ-integraatio|VTJ-integraatio]]
 - [[Varda-integraatio|Varda-integraatio]]
   - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
