@@ -15,9 +15,13 @@ eVaka käyttää mm. näitä avoimen lähdekoodin kirjastoja sessiohallintaan:
 
 eVaka käyttää kirjautumiseen ydinjärjestelmän ulkopuolisia palveluita SAML-integraatioiden kautta. Koko eVaka voidaan jakaa kahteen osaan ja molemmissa osissa on kaksi SAML-integraatiota:
 
-Kuntalaisen puoli (koodin puolella ns. "citizen", "enduser", tai "customer"): Suomi.fi SAML vahva tunnistautuminen, Keycloak SAML ("citizen"/"customer" realm)
+Kuntalaisen puoli (koodin puolella ns. "citizen", "enduser", tai "customer"):
+- Suomi.fi SAML vahva tunnistautuminen
+- Keycloak SAML ("citizen"/"customer" realm)
 
-Työntekijöiden puoli (koodin puolella ns. "internal" tai "employee"): AD SAML, Keycloak SAML ("employee"/"evaka" realm)
+Työntekijöiden puoli (koodin puolella ns. "internal" tai "employee"):
+- AD SAML
+- Keycloak SAML ("employee"/"evaka" realm)
 
 Näiden lisäksi internal-puolella on mobiililaitteille oma paritusmekanismi, jolla perustetaan pitkäkestoinen token laitteen automaattikirjautumiselle. Mobiililaitteet ovat API-poluissa omassa lokerossaan, eikä niillä ole pääsyä tavallisten käyttäjien endpointteihin tai toisinpäin.
 
@@ -25,7 +29,7 @@ eVaka käyttää mm. näitä avoimen lähdekoodin kirjastoja SAML-kirjautumiseen
 
 - `passport`: yleinen viitekehys kirjautumiselle
 - `passport-saml`: SAML-viestien luku ja kirjoitus, integraatio passportin kanssa
-- `zod`: SAML-kirjautumisviestien käyttäjätietojen tarkempi luku ja validaatio
+- `zod`: SAML-kirjautumisviestien käyttäjätietojen tarkempi luku ja validaatio. `passport-saml` lukee käyttäjä-"profiilin" kentät XML:stä tavalliseen JS-objektiin, joka sitten syötetään tälle kirjastolle
 
 Jokaiselle SAML-integraatiolle luodaan oma `passport-saml` konfiguraatio-objekti, joka sisältää enimmäkseen kaikille integraatioille yhteisiä kenttiä, mutta myös integraatiokohtaisia kenttiä (esim. IDP:n osoite, sertifikaatit, joskus tarkempia SAML-protokollan konfiguraatioita) joista iso osa luetaan ympäristömuuttujista.
 
