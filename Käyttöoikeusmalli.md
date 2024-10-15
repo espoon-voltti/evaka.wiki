@@ -2,20 +2,20 @@ eVakan käyttöoikeusmalli perustuu pääsääntöisesti *käyttäjätyyppeihin*
 
 # Käyttäjätyypit
 
-Erityyppiset käyttäjät mallinnetaan eVakassa *käyttäjätyypeillä* (`AuthenticatedUser` evaka-servicessä). Käyttäjätyyppi kuvaa minkälainen käyttäjä on kyseessä, millä tavalla käyttäjä on tunnistautunut, ja missä järjestelmän osassa käyttäjä operoi.
+Erilaiset käyttäjät mallinnetaan eVakassa *käyttäjätyypeillä* (`AuthenticatedUser`). Käyttäjätyyppi kuvaa minkälainen käyttäjä on kyseessä, millä tavalla käyttäjä on tunnistautunut, ja missä järjestelmän osassa käyttäjä operoi.
 
 - `AuthenticatedUser.Citizen`: kuntalainen joka on joko tunnistaunut vahvasti (`authLevel=CitizenAuthLevel.STRONG`) tai kevyesti (`authLevel=CitizenAuthLevel.WEAK`). Tämä käyttäjä voi kutsua vain servicen `/citizen/`-alkuisia API-endpointteja.
 - `AuthenticatedUser.Employee`: kunnan työntekijä tai palvelutuottaja. Tämä käyttäjä voi kutsua vain servicen `/employee/`-alkuisia API-endpointteja.
 - `AuthenticatedUser.MobileDevice`: kunnan paritettu mobiililaite. Tämä käyttäjä voi kutsua vain servicen `/employee-mobile/`-alkuisia API-endpointteja. Jos joku työntekijä on kirjautunut erikseen vielä PIN-koodilla, käyttäjätieto sisältää myös tiedon työntekijästä.
 - `AuthenticatedUser.Integration`: kolmannen osapuolen integraatio. Tämä käyttäjä voi kutsua vain servicen `/integration/`-alkuisia API-endpointteja
-- `AuthenticatedUser.SystemInternalUser`: eVaka-järjestelmän sisäinen käyttäjä joita on 1 kpl. Tätä käyttäjätietoa käytetään vain kutsuihin joita apigw tekee suoraan evaka-serviceen. Tämä käyttäjä voi kutsua vain servicen `/system/` -alkuisia API-endpointteja.
+- `AuthenticatedUser.SystemInternalUser`: eVaka-järjestelmän sisäinen käyttäjä. Tätä käyttäjätietoa käytetään vain kutsuihin joita apigw tekee suoraan evaka-serviceen. Tämä käyttäjä voi kutsua vain servicen `/system/` -alkuisia API-endpointteja.
 - ei käyttäjää: järjestelmässä on myös muutama API-endpoint joita voi kutsua ilman mitään sessiota tai käyttäjää. API-polut alkavat jollain näistä: `/citizen/public/`, `/employee/public/`, `/employee-mobile/public/`. Kaikki muut järjestelmän endpointit vaativat jonkin käyttäjätiedon.
 
 # Käyttäjäroolit
 
-eVakan käyttäjäroolit voidaan jakaa kahteen ryhmään: globaalit roolit, ja kohdistetut roolit. Roolit koskevat vain työntekijäkäyttäjiä (`AuthenticatedUser.Employee`).
+eVakan käyttäjäroolit voidaan jakaa kahteen ryhmään: globaalit roolit, ja kohdistetut roolit. Roolit koskevat vain työntekijäkäyttäjiä (`AuthenticatedUser.Employee`) ja ne ovat täysin eVakan omassa hallinnassa, eikä niitä päätellä esim. AD-kirjautumisen yhteydessä AD:sta.
 
-Jokaisella käyttäjällä voi olla 0-N kpl globaaleja rooleja, ja nämä roolit liittyvät vain käyttäjään eivätkä liity esim. mihinkään tiettyyn alueeseen, yksikköön, tai ryhmään.
+Jokaisella käyttäjällä voi olla 0-N kpl globaaleja rooleja, ja nämä roolit liittyvät vain käyttäjään eivätkä siis liity esim. mihinkään tiettyyn alueeseen, yksikköön, tai ryhmään.
 
 Globaalien roolien lisäksi käyttäjä voidaan luvittaa yhteen tai useampaan yksikköön kohdistetuilla rooleilla. Sama käyttäjä voi olla luvitettuna eri kohdistetulla rooleilla eri yksiköissä, mutta jokaista yksikköä kohden rooleja voi olla vain yksi. Yksi käyttäjä voi siis olla esim. johtaja yksikössä A ja VEO yksikössä B, mutta ei voi olla sekä johtaja että VEO yksikössä C.
 
@@ -53,3 +53,19 @@ Nämä roolit ovat vanhoja ja sama tieto käyttäjästä mallinnetaan nykyään 
 Muut vanhat roolit:
 
 - `GROUP_STAFF`: vanha ryhmän henkilökunnan rooli, joka mallinnetaan nykyään antamalla yksikkötasolla `STAFF`-rooli ja lisäämäällä vielä erillinen luvitus ryhmään
+
+# Käyttöoikeussäännöt
+
+## Toimenpiteet (`Action`)
+
+eVakan käyttöoikeussäännöt liittyvät toimenpiteisiin, joilla kuvataan erilaisia operaatioita järjestelmässä. Tyypillisesti yksi API-endpoint liittyy aina tasan yhteen toimenpiteeseen, mutta joissain monimutkaisemmissa tapauksissa voidaan katsoa useamman toimenpiteen käyttöoikeuksia, esim. jos halutaan piilottaa paluudatasta osa tiedoista joiltain käyttäjiltä, tai jos endpoint aggregoi useampaa erityyppistä dataa eri käyttöoikeuksilla.
+
+Toimenpiteet ovat joko *kohdistettuja* (`ScopedAction`) tai *kohdistamattomia* (`UnscopedAction`). Kun tarkistetaan kohdistetun toimenpiteen käyttöoikeuksia, tiedossa on käyttäjän lisäksi aina kohteesta joku tunniste kuten ID. Kohdistamattomissa toimenpiteissä tiedossa on vain käyttäjä.
+
+Toimenpiteet on jaettu lähdekoodissa useaan enum-luokkaan jotka voidaan ryhmitellä kolmeen ryhmään:
+
+- `Action.Global.X`. Kohdistamattomat toimenpiteet, jossa `X` on yksi toimenpide. Esim. `Action.Global.REPORTS_PAGE`, eli "saako käyttäjä nähdä raportit-sivua"
+- `Action.X.Y`. Kohdistetut toimenpiteet muille kuin kuntalaisille, jossa `X` on toimenpiteen kohteen tyyppi ja `Y` toimenpide. Esim. `Action.Unit.READ`, eli "saako käyttäjä lukea tietyn yksikön tietoja"
+- `Action.Citizen.X.Y`. Kohdistetut toimenpiteet kuntalaisille, jossa `X` on toimenpiteen kohteen tyyppi ja `Y` toimenpide. Esim. `Action.Citizen.Application.READ`, eli "saako käyttäjä lukea tietyn hakemuksen tietoja"
+
+Koska jokainen toimenpide liittyy tyypillisesti vain yhteen endpointtiin, ei ole aina suoraviivaista hahmottaa mitä käyttäjä saa konkreettisesti tehdä ja mitä ei. Esim. jos käyttäjällä ei ole oikeutta tehdä `Action.Unit.READ`-toimenpidettä, se ei tarkoita ettei käyttäjä voi nähdä yksikön tietoja missään päin järjestelmää, vaan sitä että tietyn "yksikön perustiedot"-endpointin käyttö on estetty.
