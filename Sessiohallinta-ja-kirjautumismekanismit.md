@@ -9,7 +9,7 @@ eVakassa on myös muutama järjestelmäintegraatioon tarkoitettu REST-endpoint, 
 eVaka käyttää mm. näitä avoimen lähdekoodin kirjastoja sessiohallintaan:
 
 - `express-session`: yleinen sessiomekanismi
-- `connect-redis`: Redis-tallenusmekanismi sessioille
+- `connect-redis`: Redis-tallennusmekanismi sessioille
 
 # Kirjautumismekanismit
 
@@ -47,7 +47,7 @@ AD-käyttäjiä ei tavallisesti provisioida etukäteen, vaan käyttäjä syntyy 
 
 ## Keycloak citizen SAML
 
-Kuntalaisten puolella voi olla käytössä SAML-integraatio Keycloak-järjestelmään, jonka kautta kuntalaiset voivat kirjautua "kevyesti" pelkällä käyttäjätunnuksella ja salasanalla. eVaka vaatii että Keycloak palauttaa käyttäjän henkilötunnuksen SAML-kirjautumisviestissä, koska käyttäjä tunnistetaan järjestelmän sisällä sen avulla. Keycloakin kautta kirjautuneet käyttäjäsessiot 
+Kuntalaisten puolella voi olla käytössä SAML-integraatio Keycloak-järjestelmään, jonka kautta kuntalaiset voivat kirjautua "kevyesti" pelkällä käyttäjätunnuksella ja salasanalla. eVaka vaatii että Keycloak palauttaa käyttäjän henkilötunnuksen SAML-kirjautumisviestissä, koska käyttäjä tunnistetaan järjestelmän sisällä sen avulla. Keycloakin kautta kirjautuneet käyttäjäsessiot merkitään kevytkirjautuneiksi (`CitizenAuthLevel.WEAK`), ja pääsevät käsiksi vain osaan järjestelmän toimintoja.
 
 eVaka ei tee oletuksia siitä miten Keycloak on konfiguroitu, mutta tavallisesti käyttäjät voivat rekisteröityä Keycloakin kautta Suomi.fi-tunnistautumisen avulla jolloin henkilötunnus tallentuu Keycloakin tietokantaan, ja Keycloak voi välittää sen eVakalle kirjautumisten yhteydessä.
 
