@@ -2,7 +2,6 @@
 
 - [[eVaka|Home]]
 - [[Yleinen arkkitehtuuridokumentaatio|Yleinen-arkkitehtuuridokumentaatio]]
-- [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
 - [[VTJ-integraatio|VTJ-integraatio]]
 - [[Varda-integraatio|Varda-integraatio]]
   - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
@@ -16,3 +15,6 @@
   - [[Varaukset, läsnäolot ja poissaolot|Varaukset, läsnäolot ja poissaolot]]
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
+- Tarkempi tekninen dokumentaatio:
+  - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
+  - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
