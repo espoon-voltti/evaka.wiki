@@ -11,6 +11,14 @@ eVaka käyttää mm. näitä avoimen lähdekoodin kirjastoja sessiohallintaan:
 - `express-session`: yleinen sessiomekanismi
 - `connect-redis`: Redis-tallennusmekanismi sessioille
 
+Alla olevassa taulukossa on listattu eri käyttäjätyypit ja niiden sessiokeksit. Tällä hetkellä *kunnan mobiililaitteet käyttävät samaa sessiokeksiä kuin työntekijät*, joten yhdessä selaimessa ei voi olla samaan aikaan näissä kahdessa käyttöliittymässä kirjautuneena.
+
+| Käyttäjätyyppi | Julkinen polku, jossa sovellus on | Sessiokeksi | Julkinen polku, jossa API:t ovat
+| - | - | - | - |
+| Kuntalaiset | `/` | `evaka.eugw.session` | `/api/application/` |
+| Työntekijät | `/employee/` | `evaka.employee.session` | `/api/internal/` |
+| Kunnan mobiililaitteet | `/employee/mobile/` | `evaka.employee.session` | `/api/internal/` |
+
 # Kirjautumismekanismit
 
 eVaka käyttää kirjautumiseen ydinjärjestelmän ulkopuolisia palveluita SAML-integraatioiden kautta. Koko eVaka voidaan jakaa kahteen osaan ja molemmissa osissa on kaksi SAML-integraatiota:
@@ -80,3 +88,11 @@ eVakan api-gateway sisältää muutaman standardimuotoisen SAML-endpointin jotka
 
 1. passport-saml lukee SAML-viestin (`LogoutResponse` *tai* `LogoutRequest`), validoi sen, ja kutsuu eVakan yleistä logoutVerify-callbackia
 2. Jos kyse oli IDP-lähtöisestä uloskirjautumisesta (`LogoutRequest`), passport-saml luo SAML-viestin ja ohjaa käyttäjän selaimen IDP:n puolelle. Jos kyse oli SP-lähtöisestä uloskirjautumisesta (`LogoutResponse`), passport-saml kutsuu yleistä logoutHandler-routen callbackia, joka ohjaa käyttäjän selaimen takaisin sovelluksen alkusivulle
+
+## Kehityskäyttöön tarkoitetut "mock"-kirjautumismekanismit
+
+Paikallisessa kehitysympäristössä ja automaattitesteissä on käytössä "mock"-kirjautumismekanismit oikeiden Suomi.fi- ja AD-kirjautumismekanismien sijaan. Mock-toteutukset eivät toimi SAML-tekniikalla, vaan toteutus on yksinkertaisin mahdollinen toteutus jossa voi valita käyttäjän, ja josta syntyy oikeankaltainen käyttäjäsessio.
+
+Suomi.fi mock listaa valittavaksi kehitysympäristön mock VTJ:ssä olevat kuntalaiset. Jos valitaan käyttäjä joka löytyy mock VTJ:stä mutta ei tietokannasta, tilanne vastaa uuden Suomi.fi-käyttäjän ensimmäistä kirjautumista. Jos valitaan jo tietokannassa oleva käyttäjä, tilanne vastaa jo tunnetun käyttäjän kirjautumista.
+
+AD mock listaa valittavaksi tietokannasta löytyvät työntekijät ja mahdollistaa myös täysin uuden käyttäjän luonnin, jolla voidaan simuloida uuden AD-käyttäjän ensimmäistä kirjautumista. Jos valitaan jo tietokannassa oleva käyttäjä, tilanne vastaa jo tunnetun käyttäjän kirjautumista.
