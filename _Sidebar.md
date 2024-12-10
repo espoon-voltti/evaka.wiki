@@ -15,6 +15,7 @@
   - [[Varaukset, läsnäolot ja poissaolot|Varaukset, läsnäolot ja poissaolot]]
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
+- [[Asianhallintaprosessit, metatiedot ja arkistointi]]
 - Tarkempi tekninen dokumentaatio:
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
