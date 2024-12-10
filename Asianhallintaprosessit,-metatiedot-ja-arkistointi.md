@@ -26,7 +26,7 @@ Näiden tilojen välillä liikutaan järjestyksessä ja pääsääntöisesti vai
 Kuvataan eri prosesseihin liittyvä logiikka.
 
 ### Hakemukset
-Tilaan `INITIAL` mennään kun hakemus lähetetään. Tilaan `PREPARATION` mennään kun hakemus siirretään odottamaan sijoitusta eli on otettu käsittelyyn. Tilaan `DECIDING` mennään kun hakemuksesta tehdään sijoituksen jälkeen päätös. Tilaan `COMPLETED` mennään kun paikka otetaan vastaan tai hylätään, kuntalainen peruu hakemuksen tai hakemus poistetaan käsittelystä. Jos käsittelystä poistettu hakemus palautetaan käsittelyyn, perutaan poikkeuksellisesti myös asianhallinnallinen tilasiirtymä.
+Tilaan `INITIAL` mennään kun hakemus lähetetään. Tilaan `PREPARATION` mennään kun hakemus siirretään odottamaan sijoitusta eli on otettu käsittelyyn. Tilaan `DECIDING` mennään kun hakemuksesta tehdään sijoituksen jälkeen päätös. Tilaan `COMPLETED` mennään kun paikka otetaan vastaan tai hylätään, kuntalainen peruu hakemuksen tai hakemus poistetaan käsittelystä. Jos käsittelystä poistettu hakemus palautetaan käsittelyyn, perutaan myös asianhallinnallinen tilasiirtymä `COMPLETED` tilaan.
 
 ### Maksu- ja arvopäätökset
 Tilaan `INITIAL` mennään kun päätösluonnos syntyy. Teknisesti tämä kirjaus tehdään takautuvasti vasta kun luonnos hyväksytään. Tilaan `DECIDING` mennään kun päätösluonnos hyväksytään. Tilaan `COMPLETED` mennään kun päätös on lähetetty suomi.fi kautta tai merkitty käsin postitetuksi.
@@ -35,7 +35,7 @@ Tilaan `INITIAL` mennään kun päätösluonnos syntyy. Teknisesti tämä kirjau
 Tilaan `INITIAL` mennään kun päätösluonnos luodaan. Tilaan `PREPARATION` mennään kun valmistelija siirtää päätöksen käsittelijälle. Tilaan `DECIDING` mennään kun käsittelijä hyväksyy/hylkää päätöksen. Tilaan `COMPLETED` mennään kun päätöksestä on luotu pdf ja se on laitettu lähtemään kuntalaiselle.
 
 ### Pedagogiset asiakirjat
-Tilaan `INITIAL` mennään kun asiakirja luodaan. Tilaan `COMPLETED` mennään kun asiakirja siirtyy valmis-tilaan. 
+Tilaan `INITIAL` mennään kun asiakirja luodaan. Tilaan `COMPLETED` mennään kun asiakirja siirtyy valmis-tilaan. Jos valmis-tilassa oleva asiakirja palautetaan aiempaan tilaan, perutaan myös asianhallinnallinen tilasiirtymä `COMPLETED` tilaan.
 
 # Arkistointi
 todo
