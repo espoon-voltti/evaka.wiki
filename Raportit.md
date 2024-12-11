@@ -134,6 +134,12 @@ TODO: Poistetaan raportti
 
 ## Palveluseteliyksiköt
 
+Palveluseteliyksiköt-raportti listaa palveluseteliyksiköille maksettavia palveluseteleiden arvoja kuukausittain. Raportilla on 2 tasoa: koontinäkymä listaa yksiköiden yhteenlaskettuja summia, ja yksikkökohtainen raportti näyttää tarkempia lapsikohtaisia tietoja.
+
+Raportti pitää kirjaa takautuvista muutoksista, joista raportille muodostuu aiempiin kuukausiin kohdistuvia korjauksia.
+
+Feature flagilla `voucherValueSeparation` raportille lisätään 2 saraketta: Perusosa ja korotusosa. Perusosa on palvelusetelin arvo ennen tuen tarpeen palvelusetelikertoimen huomioimista, ja korotusosa on se summa jonka tuen tarpeen palvelusetelikerroin lisää. Omavastuu ja mahdolliset huojennukset/korotukset "jyvitetään" molemmille osille palvelusetelikertoimen suhteessa.
+
 ## Päiväkohtaiset lapsen tulo- ja lähtöajat
 
 ## Lapsikohtaiset läsnäoloajat
