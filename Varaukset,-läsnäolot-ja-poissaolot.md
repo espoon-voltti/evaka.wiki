@@ -37,6 +37,17 @@ Ennen kyselyn aukeamista kuntalaiset eivät voi tehdä loma-ajalle mitään merk
 
 Mikäli lapsi ei ole ollut varhaiskasvatuksessa kyselyaikana, tai jos lapsen sijoituksessa on katkos kesken loma-ajan, kuntalainen voi tehdä lapselle merkintöjä ilman rajoituksia.
 
+### Loma-aikakyselyt
+
+Evaka tukee erityyppisiä loma-aikakyselyitä. Kyselytyypeistä voi olla käytössä vain yksi.
+
+* Esimääritellyt vaihtoehdot (oletus)
+* Avoin kysely (feature flagin takana)
+
+Oletuskyselyssä pääkäyttäjä määrittää vaihtoehdot, joista kuntalainen voi valita lapselleen maksuttoman poissaolon.
+
+Avoimessa kyselyssä pääkäyttäjä määrittää valittavana olevan aikavälin ja poissaolon pituuden raja-arvon. Kuntalainen voi valita yhden tai useamman vapaavalintaisen poissaolovälin lapselleen. Mikäli valinnan pituus ylittää pääkäyttäjän kyselyyn määrittämän raja-arvon, muodostuu vastauksesta maksuton poissaolo. Muussa tapauksessa vastauksesta muodostuu tavallinen poissaolo.
+
 ## Poissaolojen syntyminen päivän läsnäoloajasta
 
 Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko merkitä poissaolo ja kumpaan kategoriaan vai molempiin. Alla kuvataan logiikka kullekin sijoitustyypille, milloin kumpaankin kategoriaan tulee poissaolo.
