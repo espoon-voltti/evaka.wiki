@@ -17,7 +17,7 @@
     - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
   - [[Koski|Koski-integraatio]]
   - [[Jamix-ruokatilaus|Jamix-ruokatilausintegraatio]]
-  - [[Suomi.fi-viestit|Suomi.fi Viestit ‐integraatio]]
+  - [[Suomi.fi Viestit|Suomi.fi Viestit ‐integraatio]]
 - Tarkempi tekninen dokumentaatio:
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
