@@ -35,11 +35,10 @@ Näiden lisäksi internal-puolella on mobiililaitteille oma paritusmekanismi, jo
 
 eVaka käyttää mm. näitä avoimen lähdekoodin kirjastoja SAML-kirjautumiseen:
 
-- `passport`: yleinen viitekehys kirjautumiselle
-- `passport-saml`: SAML-viestien luku ja kirjoitus, integraatio passportin kanssa
-- `zod`: SAML-kirjautumisviestien käyttäjätietojen tarkempi luku ja validaatio. `passport-saml` lukee käyttäjä-"profiilin" kentät XML:stä tavalliseen JS-objektiin, joka sitten syötetään tälle kirjastolle
+- `node-saml`: SAML-viestien luku ja kirjoitus
+- `zod`: SAML-kirjautumisviestien käyttäjätietojen tarkempi luku ja validaatio. `node-saml` lukee käyttäjä-"profiilin" kentät XML:stä tavalliseen JS-objektiin, joka sitten syötetään tälle kirjastolle
 
-Jokaiselle SAML-integraatiolle luodaan oma `passport-saml` konfiguraatio-objekti, joka sisältää enimmäkseen kaikille integraatioille yhteisiä kenttiä, mutta myös integraatiokohtaisia kenttiä (esim. IDP:n osoite, sertifikaatit, joskus tarkempia SAML-protokollan konfiguraatioita) joista iso osa luetaan ympäristömuuttujista.
+Jokaiselle SAML-integraatiolle luodaan oma `node-saml` konfiguraatio-objekti, joka sisältää enimmäkseen kaikille integraatioille yhteisiä kenttiä, mutta myös integraatiokohtaisia kenttiä (esim. IDP:n osoite, sertifikaatit, joskus tarkempia SAML-protokollan konfiguraatioita) joista iso osa luetaan ympäristömuuttujista.
 
 ## Suomi.fi SAML
 
@@ -71,23 +70,22 @@ eVakan api-gateway sisältää muutaman standardimuotoisen SAML-endpointin jotka
 
 `/prefix/login` GET:
 
-1. passport-saml luo SAML-viestin (`AuthnRequest`) ja ohjaa käyttäjän selaimen IDP:n puolelle. eVakan redikseen tallentuu tieto käynnistetystä SAML-pyynnöstä, jota käytetään myöhemmin paluuendpointissa ns. InResponseTo-validaatioon
+1. node-saml luo SAML-viestin (`AuthnRequest`) ja käyttäjän selain ohjataan IDP:n puolelle. eVakan redikseen tallentuu tieto käynnistetystä SAML-pyynnöstä, jota käytetään myöhemmin paluuendpointissa ns. InResponseTo-validaatioon
 
 `/prefix/login/callback` POST (ns. SAML "POST binding"):
 
-1. passport-saml lukee SAML-viestin (`AuthnResponse`), validoi sen, ja kutsuu eVakan yleistä loginVerify-callbackia
-2. loginVerify-callback lukee käyttäjän tiedot SAML-vastauksesta ja kutsuu yksittäisen kirjautumistavan login-funktiota
-3. login-funktio tarkistaa ja/tai luo käyttäjän evaka-service:n kautta. Jos evaka-service palauttaa virheen, kirjautuminen keskeytyy
-4. kontrolli palaa passport-samlille joka kutsuu yleistä loginHandler-routen callbackia, joka ohjaa käyttäjän selaimen sovellukseen
+1. node-saml lukee SAML-viestin (`AuthnResponse`), validoi sen, ja palauttaa SAML "profilen", joka pitää sisällään SAML-viestin assertiosta luetut käyttäjätiedot
+2. yksittäisen kirjautumistavan authenticate-funktio lukee SAML profilesta halutut kentät, sekä validoi ja/tai luo käyttäjän kutsumalla evaka-serviceä
+3. käyttäjän selain ohjataan sovellukseen joko virhesivulle tai alunperin pyydetylle sivulle, riippuen kirjautumisen onnistumisesta
 
 `/prefix/logout` GET:
 
-1. passport-saml luo SAML-viestin (`LogoutRequest`) ja ohjaa käyttäjän selaimen IDP:n puolelle. eVakan redikseen tallentuu tieto käynnistetystä SAML-pyynnöstä, jota käytetään myöhemmin paluuendpointissa ns. InResponseTo-validaatioon
+1. node-saml luo SAML-viestin (`LogoutRequest`) ja käyttäjän selain ohjataan IDP:n puolelle. eVakan redikseen tallentuu tieto käynnistetystä SAML-pyynnöstä, jota käytetään myöhemmin paluuendpointissa ns. InResponseTo-validaatioon
 
 `/prefix/logout/callback` GET/POST (ns. SAML "redirect binding" ja "POST binding"):
 
-1. passport-saml lukee SAML-viestin (`LogoutResponse` *tai* `LogoutRequest`), validoi sen, ja kutsuu eVakan yleistä logoutVerify-callbackia
-2. Jos kyse oli IDP-lähtöisestä uloskirjautumisesta (`LogoutRequest`), passport-saml luo SAML-viestin ja ohjaa käyttäjän selaimen IDP:n puolelle. Jos kyse oli SP-lähtöisestä uloskirjautumisesta (`LogoutResponse`), passport-saml kutsuu yleistä logoutHandler-routen callbackia, joka ohjaa käyttäjän selaimen takaisin sovelluksen alkusivulle
+1. node-saml lukee SAML-viestin (`LogoutResponse` *tai* `LogoutRequest`), validoi sen, ja palauttaa IDP-lähtöisessä uloskirjautumisessa (`LogoutRequest`) SAML "profilen", joka pitää sisällään SAML-viestistä luetut SAML-session tunnistetiedot
+2. Jos kyse oli IDP-lähtöisestä uloskirjautumisesta (`LogoutRequest`), session tunnistetietojen perusteella poistetaan rediksestä käyttäjän sessio, ja käyttäjän selain ohjataan takaisin IDP:n puolelle. Jos kyse oli SP-lähtöisestä uloskirjautumisesta (`LogoutResponse`), käyttäjäsessio poistetaan, ja käyttäjän selain ohjataan takaisin sovelluksen alkusivulle
 
 ## Kehityskäyttöön tarkoitetut "mock"-kirjautumismekanismit
 
