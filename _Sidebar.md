@@ -2,11 +2,6 @@
 
 - [[eVaka|Home]]
 - [[Yleinen arkkitehtuuridokumentaatio|Yleinen-arkkitehtuuridokumentaatio]]
-- [[VTJ-integraatio|VTJ-integraatio]]
-- [[Varda-integraatio|Varda-integraatio]]
-  - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
-- [[Koski-integraatio|Koski-integraatio]]
-- [[Jamix-ruokatilausintegraatio|Jamix-ruokatilausintegraatio]]
 - [[Prosessikaaviot|Prosessikaaviot]]
 - Henkilökunnan eVaka:
   - [[Lapsen sivu|Lapsen sivu]]
@@ -16,6 +11,13 @@
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
 - [[Asianhallintaprosessit, metatiedot ja arkistointi]]
+- Integraatiot:
+  - [[VTJ|VTJ-integraatio]]
+  - [[Varda|Varda-integraatio]]
+    - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
+  - [[Koski|Koski-integraatio]]
+  - [[Jamix-ruokatilaus|Jamix-ruokatilausintegraatio]]
+  - [[Suomi.fi-viestit|Suomi.fi Viestit ‐integraatio]]
 - Tarkempi tekninen dokumentaatio:
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
