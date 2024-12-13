@@ -11,6 +11,7 @@
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
 - [[Asianhallintaprosessit, metatiedot ja arkistointi]]
+- [[Päätökset]]
 - Integraatiot:
   - [[VTJ|VTJ-integraatio]]
   - [[Varda|Varda-integraatio]]
