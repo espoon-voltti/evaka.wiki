@@ -4,6 +4,7 @@
 - [[Yleinen arkkitehtuuridokumentaatio|Yleinen-arkkitehtuuridokumentaatio]]
 - [[Prosessikaaviot|Prosessikaaviot]]
 - Henkilökunnan eVaka:
+  - [[Hakemukset]]
   - [[Lapsen sivu|Lapsen sivu]]
   - [[Talous|Talous]]
   - [[Raportit|Raportit]]
