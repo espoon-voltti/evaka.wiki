@@ -20,6 +20,7 @@
   - [[Koski|Koski-integraatio]]
   - [[Jamix-ruokatilaus|Jamix-ruokatilausintegraatio]]
   - [[Suomi.fi Viestit|Suomi.fi Viestit ‐integraatio]]
+  - [[Titania työaikaintegraatio|Titania-työaikaintegraatio]]
 - Tarkempi tekninen dokumentaatio:
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
