@@ -42,18 +42,6 @@ Globaalit roolit koskevat vain työntekijäkäyttäjiä (`AuthenticatedUser.Empl
 
 Yksikkökohtaiset roolit koskevat vain työntekijäkäyttäjiä (`AuthenticatedUser.Employee`), ja ne on tallennettu tietokantaan `daycare_acl`-tauluun jossa yksi rivi kuvaa yhden käyttäjän yhtä roolia yhdessä yksikössä. Käyttäjällä voi olla myös `daycare_group_acl`-taulussa rivejä, ja siellä yksi rivi kuvaa luvitusta yhden käyttäjän ja yhden ryhmän välillä, ja ryhmäluvituksen rooli periytyy `daycare_acl`-taulun rivistä.
 
-## Vanhat käytöstä poistetut roolit
-
-Nämä roolit ovat vanhoja ja sama tieto käyttäjästä mallinnetaan nykyään käyttäjätyypin avulla roolin sijaan:
-
-- `MOBILE`: vanha paritetun mobiililaitteen rooli, nykyään `AuthenticatedUser.MobileDevice`
-- `END_USER`: vanha vahvasti kirjautununeen kuntalaisen rooli, nykyään `AuthenticatedUser.Citizen`, jolla `authLevel=CitizenAuthLevel.STRONG`
-- `CITIZEN_WEAK`: vahva kevyestä kirjautuneen kuntalaisen rooli, nykyään `AuthenticatedUser.Citizen`, jolla `authLevel=CitizenAuthLevel.WEAK`
-
-Muut vanhat roolit:
-
-- `GROUP_STAFF`: vanha ryhmän henkilökunnan rooli, joka mallinnetaan nykyään antamalla yksikkötasolla `STAFF`-rooli ja lisäämäällä vielä erillinen luvitus ryhmään
-
 # Käyttöoikeussäännöt
 
 ## Toimenpiteet (`Action`)
