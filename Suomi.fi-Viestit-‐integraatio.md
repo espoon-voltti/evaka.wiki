@@ -26,6 +26,7 @@ Jos jokin AWS-oikeus puuttuu, salasanan lukeminen ja/tai rotatointi epäonnistuu
 
 REST-rajapinta konfiguroidaan evaka-serviceen seuraavilla muuttujilla, jotka voidaan konfiguroida ympäristömuuttujina (`ISOT_KIRJAIMET_JA_PISTEET_ALAVIIVOINA`, esim. `EVAKA_INTEGRATION_SFI_REST_ADDRESS`), tai yaml-konfiguraation kautta:
 
+- `evaka.integration.sfi.enabled=true`
 - `evaka.integration.sfi.rest_enabled=true`
 - `evaka.integration.sfi.rest_address`: joko `https://api.messages.suomi.fi` (Suomi.fi tuotantoympäristö) `https://api.messages-qa.suomi.fi` (Suomi.fi testiympäristö)
 - `evaka.integration.sfi.rest_username`: DVV:n kertoma REST-rajapinnan palvelutunnus/käyttäjätunnus
