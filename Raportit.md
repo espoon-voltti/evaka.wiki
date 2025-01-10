@@ -183,6 +183,10 @@ TODO: kaavan dokumentointi
 
 ## Sijoitusten hahmotteluraportti
 
+## Tampereen alueen seutuselvitys
+
+Tampereen seutuselvitys on Tampereen seudulla vuosittain tehtävä raportointi noin 20:stä eri tilastointikohteesta. Toteutettu raportti mahdollistaa vastaavien tietojen keräämisen eVakan kautta kuntien pääkäyttäjille. Raportti on tarpeellinen etenkin kunnissa, joissa järjestelmällisen BI-raportoinnin toteutus on vielä kesken. Raportin toteutus tutkii tietoja seudun kuntien konfiguraatioyksityiskohtia hyväksikäyttäen, joten raportin data on käyttökelpoista ainoastaan Tampereella ja seutukunnissa.
+
 ## Varda-virheet
 
 ## Kommentteja
