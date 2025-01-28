@@ -21,7 +21,7 @@ Esimerkki bastion-dumppauksesta:
 -- taulun pitää olla olemassa, joten kopioi tämä migraatio-SQL numero 1:stä
 CREATE TABLE keycloak_employee_migration (...)
 -- taulun luku employees.csv -tiedostosta
-\copy keycloak_employee_migration FROM 'employee.csv' (FORMAT CSV, HEADER TRUE)
+\copy keycloak_employee_migration FROM 'employees.csv' (FORMAT CSV, HEADER TRUE)
 ```
 
 ### 3. Aja [SQL-kysely 2](#migraatio-sql-osa-2) *eVakan kannassa*
