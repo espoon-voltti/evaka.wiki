@@ -49,9 +49,11 @@ Ongelmia voi korjata tekemällä tarvittavia muutoksia Keycloakin / eVakan tieto
 
 ## Vaihe 2: varsinainen migraatio eVakaan
 
-Jos `keycloak_employee_migration` -taulu näyttää järkevältä, ja ongelmalliset rivit voidaan jättää siirtämättä, aja [SQL-kyselyssä 3](#migraatio-sql-osa-3), joka siirtää kyseisestä taulusta ongelmattomat datat eVakaan.
+Jos `keycloak_employee_migration` -taulu näyttää järkevältä, ja mahdolliset ongelmarivit voidaan jättää siirtämättä, aja [SQL-kysely 3](#migraatio-sql-osa-3), joka siirtää kyseisestä taulusta ongelmattomat datat eVakaan.
 
-## Migraatio-SQL:t
+Tämän kyselyn voi ajaa turvallisesti monta kertaa, ja koko migraationkin (kysely 1, siirto, kysely 2, kysely 3) voi ajaa uudestaan jos esim. hetuja käydään vielä lisäämässä Keycloakin puolelle jälkikäteen.
+
+## Liite: migraatio-SQL:t
 
 ### Migraatio-SQL osa 1
 
