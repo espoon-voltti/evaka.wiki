@@ -41,6 +41,7 @@ Mahdolliset ongelmat:
 
 - *user disabled*: Käyttäjä on estetty Keycloakin päässä
 - *no ssn*: Keycloakista ei löytynyt hetua käyttäjälle. Jos tämä tulee suurimmalle osalle käyttäjistä, tarkista hetu-attribuutin nimi [SQL-kyselyssä 1](#migraatio-sql-osa-1)!
+- *duplicate ssn*: Sama hetu löytyy monta kertaa Keycloakista
 - *no match in evaka*: Vastaavaa käyttäjää ei löydy eVakasta, eli käyttäjä ei ole koskaan kirjautunut sinne Keycloakin kautta
 - *ssn already in use*: Hetu on jo toisella työntekijällä
 - *already has a different ssn*: Käyttäjälle on jo asetettu hetu, ja se on eri kuin Keycloakissa
