@@ -40,13 +40,13 @@ eVaka käyttää mm. näitä avoimen lähdekoodin kirjastoja SAML-kirjautumiseen
 
 Jokaiselle SAML-integraatiolle luodaan oma `node-saml` konfiguraatio-objekti, joka sisältää enimmäkseen kaikille integraatioille yhteisiä kenttiä, mutta myös integraatiokohtaisia kenttiä (esim. IDP:n osoite, sertifikaatit, joskus tarkempia SAML-protokollan konfiguraatioita) joista iso osa luetaan ympäristömuuttujista.
 
-## Suomi.fi SAML
+## Kuntalaisten Suomi.fi SAML
 
 eVaka tukee vahvaa Suomi.fi-kirjautumista kuntalaisen puolella, ja tunnistaa käyttäjät henkilötunnuksen perusteella. Kirjautuminen ilman henkilötunnusta ei ole mahdollista, eikä eVaka tue Suomi.fi:n tunnistautumistapoja joissa henkilötunnusta ei palauteta sovellukselle.
 
 Suomi.fi-käyttäjä syntyy eVakan tietokantaan ensimmäisen kirjautumisen yhteydessä, jos järjestelmän tekemä VTJ-haku löytää henkilötiedot Suomi.fi:n palauttamalla henkilötunnuksella. Jos henkilötietoja ei löydy tai haun aikana tapahtuu virhe, kirjautuminen keskeytyy eikä uutta käyttäjää synny.
 
-## AD SAML
+## Työntekijöiden AD SAML
 
 eVaka tukee AD:n kautta tapahtuvaa kirjautumista työntekijöiden puolella, ja tunnistaa käyttäjät joko AD:n sisäisen pysyvän tunnisteen tai henkilönumeron perusteella. eVaka ei itse tarkista tai vaadi mitään tiettyjä AD-rooleja vaan hyväksyy minkä tahansa käyttäjän joka pääsee AD SAML -kirjautumisesta läpi. Jos kaikkia mahdollisia AD-käyttäjiä ei haluta päästää sisään järjestelmään, AD:ssa tulee olla oma roolitarkistus jolla rajataan pääsyä sovellukseen.
 
@@ -60,9 +60,21 @@ eVaka ei tee oletuksia siitä miten Keycloak on konfiguroitu, mutta tavallisesti
 
 ## Keycloak employee SAML
 
+**Tämä on poistumassa**
+
 Työntekijöiden puolella voi olla käytössä SAML-integraatio Keycloak-järjestelmään, joka on tarkoitettu palveluntuottajakäyttäjille joilla ei ole AD-tunnuksia.
 
 eVaka ei tee oletuksia siitä miten Keycloak on konfiguroitu tai miten käyttäjät luodaan sinne. Kaksivaiheinen tunnistautuminen ja/tai Suomi.fi-tunnistautuminen ovat suositeltavia, koska Keycloak-käyttäjät ovat työntekijäpuolella suoraan rinnastettavissa AD-käyttäjiin ja käyttöoikeudet riippuvat käytännössä vain luvituksista.
+
+Tämä kirjautumismekanismi on korvaantumassa Suomi.fi-kirjautumisella.
+
+## Työntekijöiden Suomi.fi SAML
+
+**Tämä on tulossa**
+
+Työntekijä voi kirjautua vahvasti eVakaan Suomi.fi:n kautta esim. pankkitunnuksilla tai mobiilivarmenteella, jos hänelle on asetettu henkilötunnus järjestelmässä. Kuka tahansa voi käynnistää Suomi.fi-kirjautumisen painamalla nappia eVakan työntekijäpuolen kirjautumissivulla, mutta kirjautuminen onnistuu vain jos järjestelmästä löytyy aktiivinen työntekijäkäyttäjä jolla on sama henkilötunnus. Tämä toiminnallisuus on tarkoitettu pääsääntöisesti palveluntuottajille, joilla ei ole AD-tunnuksia.
+
+Teknisesti käytetään samaa Suomi.fi SAML-integraatiota kuin kuntalaisille, mutta kirjautumisessa välitetään `RelayState`-parametri, jonka perusteella päätellään tehdäänkö kirjautuminen kuntalaisten vai työntekijöiden puolelle. `RelayState` on eVakassa polku johon käyttäjä on tarkoitus ohjata kirjautumisen jälkeen, ja `/employee`-prefix ohjaa aina työntekijöiden puolelle ja perustaa työntekijäpuolen session jos kirjautuminen onnistuu.
 
 ## SAML-endpointit eVakan api-gatewayssa
 
