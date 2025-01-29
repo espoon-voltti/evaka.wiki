@@ -292,7 +292,7 @@ Tämä ajetaan **eVakan kannassa**, ja tämä päivittää lopulliset ongelmatto
 
 ```sql
 INSERT INTO citizen_user AS cu (id, username, username_updated_at, password, password_updated_at)
-SELECT p.id, trim(kcm.username), now(), kcm.password, now()
+SELECT p.id, kcm.username, now(), kcm.password, now()
 FROM keycloak_citizen_migration kcm
 JOIN person p
 ON p.social_security_number = kcm.ssn
