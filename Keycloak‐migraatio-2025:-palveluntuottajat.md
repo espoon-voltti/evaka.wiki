@@ -53,6 +53,8 @@ Jos `keycloak_employee_migration` -taulu näyttää järkevältä, ja mahdollise
 
 Tämän kyselyn voi ajaa turvallisesti monta kertaa, ja koko migraationkin (kysely 1, siirto, kysely 2, kysely 3) voi ajaa uudestaan jos esim. hetuja käydään vielä lisäämässä Keycloakin puolelle jälkikäteen.
 
+Kun migraatio on tehty, feature flag `employeeSfiLogin` voidaan kytkeä päälle. Tämän jälkeen Suomi.fi-kirjautuminen *korvaa Keycloak-kirjautumisen* käyttöliittymässä.
+
 ## Liite: migraatio-SQL:t
 
 ### Migraatio-SQL osa 1
