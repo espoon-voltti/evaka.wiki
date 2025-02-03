@@ -30,6 +30,7 @@
  - Lukea arkaluontoisiksi merkittyjä viestejä
  - Tarkastella lapsen pedagogisia asiakirjoja ja dokumentteja
  - Ehdottaa uutta palveluntarvetta
+ - Irtisanoa paikan, mikäli toiminnallisuus on päällä ko. yksikössä
 
 
  
