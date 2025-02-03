@@ -1,12 +1,18 @@
 ## Suomi.fi- kirjautuminen
  * Suomi.fi- kirjautumiseen vaaditaan vahva tunnistautuminen, eikä se onnistu esim. hetuttomilta käyttäjiltä
  * Suomi.fi tunnistautumista käyttäen huoltaja voi käyttää kaikki evakan toiminnallisuuksia mobiilissa ja deskarilla
- * Mikäli huoltajalla ei ole hetua, huoltajuus lapseen ei ole ydistynyt DVV:lla tai huoltajalla ei ole mahdollisuutta käyttää Suomi.fi- kirjautumista, ei huoltaja voi käyttää evakaa
+ * Mikäli huoltajalla ei ole hetua, huoltajuus lapseen ei ole yhdistynyt DVV:lla tai huoltajalla ei ole mahdollisuutta käyttää Suomi.fi- kirjautumista, ei huoltaja voi käyttää evakaa
 
 ## Kevytkirjautumistunnukset
- * Tunnistauduttuaan vahvasti Suomi-fi- kirjautumista käyttäen huoltaja voi luoda itselleen kevytkirjautumistunnukset
+ * Tunnistauduttuaan vahvasti Suomi.fi- kirjautumista käyttäen huoltaja voi luoda itselleen kevytkirjautumistunnukset
  * Käyttäjänimenä toimii sähköpostiosoite ja salasanan voi määritellä itse
- 
+ * Salasanavaatimukset:
+ - Pituus vähintään 15 merkkiä
+ - Vähintään 1 pieni kirjain
+ - Vähintään 1 iso kirjain
+ - Vähintään 1 numero
+ - Vähintään 1 erikoismerkki
+
 ## Kevytkirjautumistunnuksilla käytössä olevat toiminnallisuudet
  * Kevyesti kirjautuneena huoltaja voi:
  - Nähdä kalenterin ja lisätä läsnä- ja poissaoloja
@@ -18,6 +24,12 @@
 
 ## Vahvan tunnistautumisen takana olevat toiminnallisuudet
  * Vahvasti tunnistautuneena huoltaja voi:
+ - Muokata omia tietojaan
+ - Tarkastella päätöksiä
+ - Ilmoittaa tulotietonsa
+ - Lukea arkaluontoisiksi merkittyjä viestejä
+ - Tarkastella lapsen pedagogisia asiakirjoja ja dokumentteja
+ - Ehdottaa uutta palveluntarvetta
 
 
  
