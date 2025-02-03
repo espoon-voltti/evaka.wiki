@@ -9,6 +9,7 @@
   - [[Talous|Talous]]
   - [[Raportit|Raportit]]
   - [[Varaukset, läsnäolot ja poissaolot|Varaukset, läsnäolot ja poissaolot]]
+- Huoltajan evaka
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
 - [[Asianhallintaprosessit, metatiedot ja arkistointi]]
