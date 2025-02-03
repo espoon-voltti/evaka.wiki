@@ -10,8 +10,8 @@
   - [[Raportit|Raportit]]
   - [[Varaukset, läsnäolot ja poissaolot|Varaukset, läsnäolot ja poissaolot]]
 - Huoltajan evaka:
-  - Huoltajan kirjautuminen
-  - Huoltajan mobiili
+  - [[Huoltajan kirjautuminen]]
+  - [[Huoltajan mobiili]]
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
 - [[Asianhallintaprosessit, metatiedot ja arkistointi]]
