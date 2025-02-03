@@ -1,5 +1,5 @@
 ## Läsnä- ja poissaolot
-* Lapset näkyvät mobiilissa yksiköittäin ja sen alla ryhmittäin
+* Lapset näkyvät mobiilissa yksiköittäin ja yksikön alla ryhmittäin
 * Tilat läsnä- ja poissaoloissa ovat: tulossa, läsnä, lähtenyt ja poissa.
 * Voit tarkastella kuluvaa päivää tai seuraavia päiviä.
 * Lapsesta näkyy etusivulla: kuva, ikä vuosina, ryhmätieto sekä mahdollinen päivän muistiinpano.
