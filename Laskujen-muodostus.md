@@ -16,6 +16,6 @@ Oikaisulaskujen muodostus on oletuksena pois päältä. Sen voi konfiguroida pä
 
 Muutoksia, jotka aiheuttavat oikaisulaskun, ovat kaikki laskuun vaikuttavat muutokset, eli uudet maksupäätökset, takautuvat muutokset päiväkirjamerkinnöissä ja muutokset hyvitys-korotusriveihin. Oikaisulasku muodostetaan aina, jos tällä hetkellä voimassa olevilla tiedoilla laskun loppusumma eroaa alkuperäisen laskun loppusummasta.
 
-Oikaisulaskuja ei lähetetä laskutusjärjestelmään integraation kautta, vaan oikaisulaskut tulee käsitellä käsin. Suositeltavaa on hyvittää väärä lasku reskontrassa ja luoda kokonaan uusi lasku, mutta oikaisulaskut voi käsitellä myös luomalla asiakkaalla hyvitys/korotusrivejä, jolloin summan muutos otetaan huomioon seuraavissa laskuissa.
-
 Oikaisulaskut muodostetaan oikaisuluonnos-tilassa. Oikaisulasku merkitään käsitellyksi valitsemalla oikaisun syy, kirjoittamalla mahdollinen muistiinpano, lisäämällä oikaisuun liittyvät liitteet (jos niitä on), ja painamalla merkitse siirretyksi -painiketta. Tämän jälkeen oikaisulasku se siirtyy siirretty-tilaan, ja alkuperäinen lasku siirtyy oikaistu-tilaan. Jos laskutusperusteisiin tulee tulevaisuudessa uusia muutoksia, myös siirretylle oikaisulaskulle voi muodostua uusi oikaisulasku saman prosessin mukaan.
+
+Oikaisulaskuja ei lähetetä laskutusjärjestelmään integraation kautta, vaan oikaisulaskut tulee käsitellä käsin. Suositeltavaa on hyvittää väärä lasku reskontrassa ja luoda kokonaan uusi lasku, mutta oikaisulaskut voi käsitellä myös luomalla asiakkaalla hyvitys/korotusrivejä, jolloin summan muutos otetaan huomioon seuraavissa laskuissa.
