@@ -7,3 +7,13 @@ Osakuun laskutus perustuu päivähintaan. Päivähinta lasketaan jakamalla asiak
 Päivähintoja peritään lapselta niin monta kuin kuukaudelle jää yksikön toimintapäiviä aloitus-/lopetuspäivä huomioonottaen. Jos yksikkö tarjoaa vuorohoitoa ja lapsen palveluntarpeessa on valittuna vuorohoito, peritään päivähintaa jokaiselta yksikön vuorohoidon toimintapäivältä, kuitenkin enintään 5 per viikko sekä enintään kuukauden arkipäivien määrä.
 
 Esimerkiksi jos kuun viimeinen päivä on sunnuntai ja lapsi aloittaa päiväyksikössä kuun viimeisen viikon tiistaina, häneltä peritään 4 päivähintaa (ti, ke, to, pe). Jos lapsi on vuoroyksikössä ja palveluntarpeessa on vuorohoito, häneltä peritään 5 päivähintaa (ti-la).
+
+## Oikaisulaskut
+
+Jos laskutusperusteisiin tulee muutoksia laskun lähettämisen jälkeen, muodostetaan oikaisulaskuja. Oletuksena oikaisulaskut muodostetaan joka yö, mutta päämiehen sivulla laskut-osiossa on myös painike, josta oikaisulaskujen muodostamisen voi suorittaa kyseiselle päämiehelle. Oikaisulaskuja muodostetaan enintään 12 kuukautta taaksepäin.
+
+Muutoksia, jotka aiheuttavat oikaisulaskun, ovat kaikki laskuun vaikuttavat muutokset, eli uudet maksupäätökset, takautuvat muutokset päiväkirjamerkinnöissä ja muutokset hyvitys-korotusriveihin. Oikaisulasku muodostetaan aina, jos tällä hetkellä voimassa olevilla tiedoilla laskun loppusumma eroaa alkuperäisen laskun loppusummasta.
+
+Oikaisulaskut muodostetaan oikaisuluonnos-tilassa. Kun oikaisulaskun merkitsee käsitellyksi, se siirtyy siirretty-tilaan, ja alkuperäinen lasku siirtyy oikaistu-tilaan. Jos laskutusperusteisiin tulee tulevaisuudessa uusia muutoksia, myös siirretylle oikaisulaskulle voi muodostua uusi oikaisulasku saman prosessin mukaan.
+
+Oikaisulaskuja ei lähetetä laskutusjärjestelmään integraation kautta, vaan oikaisulaskut tulee käsitellä käsin. Suositeltavaa on hyvittää väärä lasku reskontrassa ja luoda kokonaan uusi lasku, mutta oikaisulaskut voi käsitellä myös luomalla asiakkaalla hyvitys/korotusrivejä, jolloin summan muutos otetaan huomioon seuraavissa laskuissa.
