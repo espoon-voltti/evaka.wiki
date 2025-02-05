@@ -9,7 +9,7 @@
   - [[Talous|Talous]]
   - [[Raportit|Raportit]]
   - [[Varaukset, läsnäolot ja poissaolot|Varaukset, läsnäolot ja poissaolot]]
- -[[Mobiili (ryhmän henkilökunta)]]
+  - [[Mobiili (ryhmän henkilökunta)]]
 - Huoltajan evaka:
   - [[Huoltajan kirjautuminen]]
   - [[Huoltajan mobiili]]
