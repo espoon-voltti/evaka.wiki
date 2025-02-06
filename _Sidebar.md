@@ -13,6 +13,8 @@
 - Huoltajan evaka:
   - [[Huoltajan kirjautuminen]]
   - [[Huoltajan mobiili]]
+  - [[Huoltajan toiminnot kevytkirjautuneena]]
+  - [[Huoltajan toiminnot vahvantunnistautumisen takana]]
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
 - [[Asianhallintaprosessit, metatiedot ja arkistointi]]
