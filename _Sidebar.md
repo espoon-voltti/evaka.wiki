@@ -13,7 +13,7 @@
 - Huoltajan evaka:
   - [[Huoltajan kirjautuminen]]
   - [[Huoltajan toiminnot kevytkirjautuneena]]
-  - [[Huoltajan toiminnot vahvantunnistautumisen takana]]
+  - [[Huoltajan toiminnot vahvan tunnistautumisen takana]]
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
 - [[Asianhallintaprosessit, metatiedot ja arkistointi]]
