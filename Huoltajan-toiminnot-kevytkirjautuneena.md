@@ -1,5 +1,5 @@
 ## Viestit
- * Kevytkirjautuneena voi lukea tiedotteita sekä lukea ja lähettää viestejä:# 
+ * Kevytkirjautuneena voi lukea tiedotteita sekä lukea ja lähettää viestejä: 
 - lapsen ryhmän henkilökunnalle
 - yksikön johtajille
 - vastata varhaiskasvatuksen erityisopettajan viesteihin (pl. arkaluonteisiksi merkityt viestit, jotka vaativat vahvan tunnistautumisen)
