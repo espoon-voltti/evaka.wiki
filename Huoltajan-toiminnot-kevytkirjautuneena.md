@@ -6,8 +6,8 @@
 - lukea palveluohjauksen viestejä
 
 ## Lapset
- * Lapsen tietojen alla voi tarkastella lapsen palveluntarvetta
+ * Lapsen tietojen alla voi tarkastella lapsen palveluntarvetta.
  * (kuntakohtaisesti tarkastella palveluntarpeen muutoshakemusta ja lapsen päivittäistä varhaiskasvatusaikaa)
 
 ## Omat tiedot
- * Omissa tiedoissa voi tarkastaa omat yhteystiedot ja muokata viesteistä tulevia sähköpostiasetuksia
+ * Omissa tiedoissa voi tarkastaa omat yhteystiedot ja muokata viesteistä tulevia sähköpostiasetuksia.
