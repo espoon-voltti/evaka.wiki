@@ -1,9 +1,15 @@
+## Kalenteri
+ - Huoltaja voi ilmoittaa lapsen läsnä- ja poissaoloja (ilmoittaminen aukeaa huoltajalle 2 vkoa ennen sijoituksen alkamista)
+ - Tarkastella kalenteritapahtumia
+ - Varata/ peruuttaa keskusteluajan
+
 ## Viestit
  * Kevytkirjautuneena voi lukea tiedotteita sekä lukea ja lähettää viestejä: 
-- lapsen ryhmän henkilökunnalle
+- lapsen ryhmän henkilökunnalle (jos lapsi on ryhmitetty, huoltaja voi lähettää ryhmälle viestiä 2 vkoa ennen sijoituksen alkamista).
 - yksikön johtajille
 - vastata varhaiskasvatuksen erityisopettajan viesteihin (pl. arkaluonteisiksi merkityt viestit, jotka vaativat vahvan tunnistautumisen)
 - lukea palveluohjauksen viestejä
+- viestiä lähettävä huoltaja voi lisätä viestin vastaanottajaksi myös lapsen toisen huoltajan
 
 ## Lapset
  * Lapsen tietojen alla voi tarkastella lapsen palveluntarvetta.
