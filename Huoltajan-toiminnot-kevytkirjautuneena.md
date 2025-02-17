@@ -1,7 +1,7 @@
 ## Kalenteri
  - Huoltaja voi ilmoittaa lapsen läsnä- ja poissaoloja (ilmoittaminen aukeaa huoltajalle 2 vkoa ennen sijoituksen alkamista)
  - Tarkastella kalenteritapahtumia
- - Varata/ peruuttaa keskusteluajan
+ - [Varata/peruuttaa keskusteluajan](https://github.com/espoon-voltti/evaka/wiki/Keskusteluaikavaraukset-%28huoltajat%29)
 
 ## Viestit
  * Kevytkirjautuneena voi lukea tiedotteita sekä lukea ja lähettää viestejä: 
