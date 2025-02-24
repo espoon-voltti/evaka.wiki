@@ -26,7 +26,8 @@
 - Lapsella ei ole henkilötunnusta
 - Molemmilla sekä huoltajalla että lapsella on henkilötunnus, mutta DVV ei ole vielä vahvistanut lapsen huoltajuutta
 - Huoltajalla ei ole suomalaisia pankkitunnuksia
-Kyseisissä tapauksissa tulee yllämainitut asiat hoitaa evakan ulkopuolella kunnassa sovittujen prosessien mukaan.
+
+- Kyseisissä tapauksissa tulee yllämainitut asiat hoitaa evakan ulkopuolella kunnassa sovittujen prosessien mukaan.
 
 
 
