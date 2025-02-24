@@ -1,0 +1,1 @@
+- Kevytkirjautumisen takana olevien toiminnallisuuksien lisäksi vahvasti tunnistautuneena huoltajalle aukeaa lisää toiminnallisuuksia.
