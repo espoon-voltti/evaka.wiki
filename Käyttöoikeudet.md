@@ -1,4 +1,5 @@
 **HUOM!**
+
 Alla kuvattavat oletuskäyttöoikeudet ovat vain suuntaa antavia. Niiden oikeellisuudesta tai ajantasaisuudesta ei anneta takuita. Monissa tapauksissa käyttöoikeuslogiikka on monimutkaista eikä sitä voi esittää roolipohjaisessa taulukkomuodossa. Kuntien vastuulla on kustomoida itselleen sopivat käyttöoikeussäännöt.
 
 ------------
