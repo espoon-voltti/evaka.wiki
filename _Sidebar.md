@@ -11,6 +11,7 @@
   - [[Varaukset, läsnäolot ja poissaolot|Varaukset, läsnäolot ja poissaolot]]
   - [[Mobiili (ryhmän henkilökunta)]]
   - [[Keskusteluaikavaraukset (työntekijät)]]
+  - [[Käyttöoikeudet]]
 - Huoltajan evaka:
   - [[Huoltajan kirjautuminen]]
   - [[Huoltajan toiminnot kevytkirjautuneena]]
