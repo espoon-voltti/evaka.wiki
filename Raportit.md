@@ -118,9 +118,6 @@ Valintalista antaa ne alueet, joilla lapsia on aloittamassa. Vaatii tehtyjä pä
 
 - Palveluohjaus, Talous
 
-Kysymys: Tässä ei aluetta eikä päiväkotia
-
-Ei ole ollut tarvetta vielä niin paljon että olisi priorisoitunut.
 
 ## Läsnäolot
 
