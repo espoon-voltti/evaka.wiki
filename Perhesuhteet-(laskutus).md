@@ -18,4 +18,15 @@ Hakemukselle merkitty puoliso merkitään hakemuksen tekijän puolisoksi riippum
 
 # Automaatio VTJ-tiedon pohjalta
 
-TODO
+Kun henkilö/huoltajuustietoja päivitetään VTJ:stä, yritetään sen pohjalta luoda perhesuhteita. 
+
+Ensin selvitetään perheen päämies. Lähtökohtaisesti se on huoltaja, jonka tietoja päivitetään. Jos kuitenkin hänellä on tällä hetkellä evakassa jääkaappipuoliso, joka asuu samassa osoitteessa ja joka on jo tällä hetkellä jonkin perheen päämies, käsitellään tätä puolisoa perheen päämiehenä.
+
+Seuraavaksi kerätään kaikki näiden henkilöiden huollettavat,
+* jotka eivät ole hetuttomia
+* jotka ovat alle 18v
+* jotka asuvat samassa osoitteessa perheen päämiehen kanssa
+* joilla ei ole sijaishuoltajaa
+* joiden päämiehenä ei ennestään ole kyseinen päämies
+
+Näille lapsille yritetään lisätä päämieheksi edellä määritelty perheen päämies 18-vuotis syntymäpäivään asti. Alkupäväksi tulee lapsen syntymäpäivä mikäli lapsi on alle 3kk vanha, muuten päivotyshetki. Mikäli lapsella on jo samalla aikavälillä joku muu päämies, jää tämä suhde konflikti-tilaan luonnokseksi.
