@@ -33,6 +33,10 @@ Seuraavaksi kerätään kaikki näiden henkilöiden huollettavat,
 * joilla ei ole sijaishuoltajaa
 * joiden päämiehenä ei ennestään ole kyseinen päämies
 
-Näille lapsille yritetään lisätä päämieheksi edellä määritelty perheen päämies 18-vuotis syntymäpäivään asti. Alkupäväksi tulee lapsen syntymäpäivä mikäli lapsi on alle 3kk vanha, muuten päivityshetki. Mikäli lapsella on jo samalla aikavälillä joku muu päämies, jää tämä suhde konflikti-tilaan luonnokseksi.
+Näille lapsille yritetään lisätä päämieheksi edellä määritelty perheen päämies 18-vuotissyntymäpäivään asti. Alkupäväksi tulee lapsen syntymäpäivä mikäli lapsi on alle 3kk vanha, muuten päivityshetki. Mikäli lapsella on jo samalla aikavälillä joku muu päämies, jää tämä suhde konflikti-tilaan luonnokseksi.
 
 Jääkaappipuolisosuhteita ei luoda VTJ-tietojen pohjalta.
+
+# Konfliktit
+
+Jos perhesuhteen luominen epäonnistuu päällekkäisyyden vuoksi, jää se konflikti-tilaan luonnokseksi. Tässä tilassa olevat näkee kootusti Perhekonfliktit-raportilta. Näissä tapauksissa on selvitettävä kumpi tiedoista on oikein. Mikäli alkuperäinen tieto on oikein, voi konfliktissa olevan rivin poistaa. Muutoin täytää muokata alkuperäisen tiedon aikaväliä niin, ettei päällekkäisyyttä enää ole, ja lopuksi klikata konfliktirivistä yritä uudeellen -nappia
