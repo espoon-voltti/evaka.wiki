@@ -39,4 +39,4 @@ Jääkaappipuolisosuhteita ei luoda VTJ-tietojen pohjalta.
 
 # Konfliktit
 
-Jos perhesuhteen luominen epäonnistuu päällekkäisyyden vuoksi, jää se konflikti-tilaan luonnokseksi. Tässä tilassa olevat näkee kootusti Perhekonfliktit-raportilta. Näissä tapauksissa on selvitettävä kumpi tiedoista on oikein. Mikäli alkuperäinen tieto on oikein, voi konfliktissa olevan rivin poistaa. Muutoin täytää muokata alkuperäisen tiedon aikaväliä niin, ettei päällekkäisyyttä enää ole, ja lopuksi klikata konfliktirivistä yritä uudeellen -nappia
+Jos perhesuhteen luominen epäonnistuu päällekkäisyyden vuoksi, jää se konflikti-tilaan luonnokseksi eikä vaikuta maksuihin. Tässä tilassa olevat näkee kootusti Perhekonfliktit-raportilta. Näissä tapauksissa on selvitettävä kumpi tiedoista on oikein. Mikäli alkuperäinen tieto on oikein, voi konfliktissa olevan rivin poistaa. Muutoin täytää muokata alkuperäisen tiedon aikaväliä niin, ettei päällekkäisyyttä enää ole, ja lopuksi klikata konfliktirivistä yritä uudeellen -nappia
