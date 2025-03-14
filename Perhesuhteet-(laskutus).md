@@ -1,10 +1,14 @@
-# Päämiehisyys / jääkaappilapset
+# Päämiehisyys, jääkaappipuoliso, jääkaappilapset
 
-TODO
+Laki varhaiskasvatuksen asiakasmaksuista 2 § määrittelee, että perheellä tarkoitetaan "yhteistaloudessa avioliitossa tai avioliitonomaisissa olosuhteissa eläviä henkilöitä sekä molempien samassa taloudessa eläviä alaikäisiä lapsia".
 
-# Jääkaappipuoliso
+Näiden henkilöiden tulot vaikuttavat varhaiskasvatusmaksuihin, ja näistä lapsista voi saada sisarusalennusta.
 
-TODO
+Jääkaappiterminologia tulee mallista, jossa perheeksi lasketaan samasta jääkaapista syövät henkilöt, vaikkakaan tämä ei ole tarkka yhteistalouden määritelmä.
+
+Evakassa jääkaappiperheellä on historiallisista syistä yksi ensisijainen päämies, vaikkakin molemmat ovat yhteisvastuussa maksuista. Perheen jääkaappilapsille tämä henkilö merkitään päämieheksi. Lisäksi perheen aikuisten välille lisätään jääkaappipuolisosuhde.
+
+On mahdollista laittaa osalle perheen lapsista päämieheksi toinen aikuinen ja osalle puoliso. Tämä voi olla haluttua jossain uusioperhetapauksissa, mutta evakan käyttäytyminen kaikissa tapauksissa on tällöin hankala määritellä tarkasti, joten sitä suositellaan lähtökohtaisesti välttämään.
 
 # Automaatio hakemuksen pohjalta
 
@@ -29,4 +33,6 @@ Seuraavaksi kerätään kaikki näiden henkilöiden huollettavat,
 * joilla ei ole sijaishuoltajaa
 * joiden päämiehenä ei ennestään ole kyseinen päämies
 
-Näille lapsille yritetään lisätä päämieheksi edellä määritelty perheen päämies 18-vuotis syntymäpäivään asti. Alkupäväksi tulee lapsen syntymäpäivä mikäli lapsi on alle 3kk vanha, muuten päivotyshetki. Mikäli lapsella on jo samalla aikavälillä joku muu päämies, jää tämä suhde konflikti-tilaan luonnokseksi.
+Näille lapsille yritetään lisätä päämieheksi edellä määritelty perheen päämies 18-vuotis syntymäpäivään asti. Alkupäväksi tulee lapsen syntymäpäivä mikäli lapsi on alle 3kk vanha, muuten päivityshetki. Mikäli lapsella on jo samalla aikavälillä joku muu päämies, jää tämä suhde konflikti-tilaan luonnokseksi.
+
+Jääkaappipuolisosuhteita ei luoda VTJ-tietojen pohjalta.
