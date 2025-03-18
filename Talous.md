@@ -288,3 +288,11 @@ Henkilön Vanhentuvista tulotiedoista lähetetään tulotietomuistutus jos kaikk
  - Henkilöllä ei ole ole olemassa käsittelemätöntä tuloselvitystä joka on joko kuukautta uudempi tai sen päättymispäivä ulottuu tulotietojen vanhenemispäivän yli
 
 Tulotietomuistutuksia lähetetään kolme: yksi neljä viikkoa ennen tulotiedon päättymispäivää, toinen kaksi viikkoa ennen, ja kolmas päättymispäivän jälkeisenä päivänä. Kolmas viesti on ilmoitus siitä että koska tulotietoja ei päivitetty, on tulotiedot merkitty puutteellisiksi ja maksu on merkitty korkeimpaa maksuluokkaan.
+
+# Muistiinpanot ja viestintä
+
+Talous voi lisätä muistiinpanoja ja lähettää viestejä kuntalaiselle aikuisen tiedot näkymässä. 
+
+Muistiinpanoja voi lisätä, muokata ja poistaa ja ne näkyvät ainoastaan työntekijän käyttöliittymässä. Uusia viestejä voi lähettää, olemassa oleviin viestiketjuihin voi vastata ja viestiketjun voi arkistoida. Lähetettävät viestit merkitään arkaluoneisiksi, joten kuntalaisen täytyy tunnistautua vahvasti nähdäkseen ja vastatakseen viesteihin. 
+
+Sekä viestiketjut että muistiinpanot listataan yhteen listaan uusin ensimmäisenä. Viestiketjuistatä näytetään oletuksena vain uusin viesti, mutta ketju on laajennettavissa näyttämään kaikki ketjun viestit. Lisäksi viestit näkyvät viestit välilehdellä.
