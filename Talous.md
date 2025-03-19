@@ -11,9 +11,7 @@
 - sisaralennukset
 - tilapäisen varhaiskasvatuksen maksut
 
-Päivittyi ennen kerran kahdessa vuodessa, nykyään jo puolen vuoden välein.
-
-Talouden roolilla voi muuttaa.
+Maksuasetuksia voi muuttaa talouden ja adminin roolilla.
 
 ### Yksikön tiedot
 
@@ -57,12 +55,12 @@ Kehittäjät muuttavat näitä asetuksia.
 ## Perhe
 
 - Perhetiedot (saadaan pääasiassa automaattisesti VTJ:ltä): puoliso, kotiosoite, lapset, MUTTA erityisesti tietoa samassa osoitteessa olevasta "ei-huoltajasta" ei saada
-- Perhetietoja muuttaa talous, päiväkoti ja palveluohjauskin
+- Perhetietoja muuttavat talous, päiväkoti ja palveluohjaus
 
 ## Perheen tulotiedot
 
 - Kuntalainen toimittaa kaikkien perheen jäsenten tuloselvitykset, jotka käsitellään ja tulotiedot syötetään eVakaan käsin
-- Euroopan kemikaaliviraston (ECHA) korotus
+- Euroopan kemikaaliviraston (ECHA) korotus, käytössä vain Espoossa
 
 ## Sijoitus
 
@@ -96,7 +94,7 @@ TODO: kuva Maksupäätökset -sivulta selitettynä
 
 Uusi maksupäätösluonnos syntyy automaattisesti, jos
 
-- H)uoltajat: huoltaja tai puoliso on muuttunut
+- H)uoltajat: huoltaja- tai puolisotieto on muuttunut
 - L)apset: lapset ovat muuttuneet
 - M)aksumuutos: lapsikohtainen alennus on muuttunut
 - MA)ksuasetusmuutos: maksuasetuksia on muutettu
@@ -112,7 +110,7 @@ Uusi maksupäätösluonnos syntyy automaattisesti, jos
 
 [<img src="images/nollapaatos.png" width="800"/>](images/nollapaatos.png)
 
-- Kun päämiehellä ei enää generoidu laskuja (lapset eivät ole enää maksullisessa hoidossa tai hänen maksupäätöksensä halutaan mitätöidä), generoituu hänelle viimeiseksi erityinen "nollapäätös", eli maksupäätös, jonka summa on nolla. Se näkyy eVakassa luonnoksena, mutta kun se "lähetetään", se vain päättää voimassa olevan maksupäätöksen ja häviää näkyvistä (eikä asiakkalle lähetetä mitään).
+- Kun päämiehellä ei enää generoidu laskuja (lapset eivät ole enää maksullisessa varhaiskasvatuksessa tai hänen maksupäätöksensä halutaan mitätöidä), generoituu hänelle viimeiseksi erityinen "nollapäätös", eli maksupäätös, jonka summa on nolla. Nollapäätös näkyy eVakassa luonnoksena, mutta kun se "lähetetään", se vain päättää voimassa olevan maksupäätöksen ja häviää näkyvistä (eikä asiakkaalle lähetetä mitään).
 
 #### Luo takautuvia maksupäätösluonnoksia
 
