@@ -26,15 +26,14 @@ Kun uuden lomakkeen luo, voi valita:
 - voit valita mitä sijoitusmuotoja lomake koskee
 - kaikille lomakkeille, joista tarvitaan metatiedot tulee lisäksi lisätä tehtäväluokka, salassa pidettävyys sekä tarvittaessa lakipykälät, joihin lomake tai sen säilytysaika/julkisuusluokka perustuu.
 - Kaikille pysyvästi arkistoitaville lomakkeille (vasu, leops, hojks) tulee laittaa päättymispäivämääräksi 31.7., jotta siirto sähköiseen arkistoon onnistuu.
-- Päättymispäivämäärän jälkeen lomakkeita ei voi enää täyttää, mutta niitä voi vielä lukea. Kaikki avatut lomakkeet siirtyvät automaattisesti valmis- ja julkaistu huoltajalle- tilaan.
-
-Samaa lomaketta ei voi olla auki useampaa kappaletta. Jos lomake on valmis-tilassa, voi saman lomakkeen luoda
+- Päättymispäivämäärän jälkeen kaikki avatut lomakkeet siirtyvät automaattisesti valmis- ja julkaistu huoltajalle- tilaan. Tällöin lomakkeita ei voi enää täyttää, mutta niitä voi vielä lukea. 
+-Samaa lomaketta ei voi olla auki useampaa kappaletta. Jos lomake on valmis-tilassa, voi saman lomakkeen luoda
 uudestaan. 
 
 ### Päivittäinen varhaiskasvatusaika (ei käytössä kaikissa kunnissa)
 
 Jos lapsen sijoitustyyppi vaatii läsnäolovarauksia, mutta varausta ei ole tehty, näytetään eri näkymissä henkilökunnalle
-sen sijaan päivittäinen varhaiskasvatusaika. Päivittäisen varhaiskasvatusajan voi luoda käyttäen samaa aikaa joka
+sen sijaan päivittäinen varhaiskasvatusaika. Päivittäisen varhaiskasvatusajan voi asettaa käyttäen samaa aikaa joka
 päivälle (säännöllinen varhaiskasvatusaika) tai viikonpäivittäin vaihtuvia aikoja (epäsäännöllinen varhaiskasvatusaika).
 Lapselle voi myös merkitä vaihtelevan varhaiskasvatusajan, joka tarkoittaa että ajat eivät ole tiedossa etukäteen
 lainkaan.
