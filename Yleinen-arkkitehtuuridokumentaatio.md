@@ -10,7 +10,7 @@ hallita koko varhaiskasvatuksen elinkaari aina varhaiskasvatukseen
 hakeutumisesta operatiiviseen toimintaan ja tietojen lakisääteiseen
 säilyttämiseen asti.
 
-eVaka on selainpohjainen järjestelmä, johon kirjaudutaan roolista riippuen erilaisilla tunnistautumisjärjestelmillä. Kuntalainen kirjautuu järjestelmään hyödyntäen vahvaa tunnistautumista. Kunnan työntekijä voi toimia järjestelmässä eri rooleissa, hän kirjautuu järjestelmään tavallisesti hyödyntäen kunnan omaa käyttäjänhallintajärjestelmää.
+eVaka on selainpohjainen järjestelmä, johon kirjaudutaan roolista riippuen erilaisilla tunnistautumisjärjestelmillä. Kuntalainen kirjautuu järjestelmään hyödyntäen vahvaa tunnistautumista. Kunnan työntekijä voi toimia järjestelmässä eri rooleissa, hän kirjautuu järjestelmään tavallisesti hyödyntäen kunnan omaa käyttäjänhallintajärjestelmää. Kunnan ulkopuoliset työntekijät, kuten palveluseteliyksiköiden johtajat kirjautuvat eVakaan Suomi.fi- tunnistautumisella.
 
 ![eVakan kontekstikaavio](images/evaka-context.png)
 
