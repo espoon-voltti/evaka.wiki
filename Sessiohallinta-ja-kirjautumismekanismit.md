@@ -21,10 +21,11 @@ Alla olevassa taulukossa on listattu eri käyttäjätyypit ja niiden sessiokeksi
 
 # Kirjautumismekanismit
 
-eVaka käyttää kirjautumiseen ydinjärjestelmän ulkopuolisia palveluita SAML-integraatioiden kautta. Koko eVaka voidaan jakaa kahteen osaan ja molemmissa osissa on seuraavat SAML-integraatiot:
+eVaka käyttää vahvan tunnistautumisen kirjautumiseen ydinjärjestelmän ulkopuolisia palveluita SAML-integraatioiden kautta. Kuntalaisen kevytkirjautuminen on toteutettu eVakaan sisäisesti. Koko eVaka voidaan jakaa kahteen osaan ja osissa on seuraavat kirjautumistavat:
 
 Kuntalaisen puoli (koodin puolella ns. "citizen", "enduser", tai "customer"):
 - Suomi.fi SAML
+- Käyttäjätunnus/salasana -kevytkirjautuminen
 
 Työntekijöiden puoli (koodin puolella ns. "internal" tai "employee"):
 - AD SAML
@@ -44,6 +45,10 @@ Jokaiselle SAML-integraatiolle luodaan oma `node-saml` konfiguraatio-objekti, jo
 eVaka tukee vahvaa Suomi.fi-kirjautumista kuntalaisen puolella, ja tunnistaa käyttäjät henkilötunnuksen perusteella. Kirjautuminen ilman henkilötunnusta ei ole mahdollista, eikä eVaka tue Suomi.fi:n tunnistautumistapoja joissa henkilötunnusta ei palauteta sovellukselle.
 
 Suomi.fi-käyttäjä syntyy eVakan tietokantaan ensimmäisen kirjautumisen yhteydessä, jos järjestelmän tekemä VTJ-haku löytää henkilötiedot Suomi.fi:n palauttamalla henkilötunnuksella. Jos henkilötietoja ei löydy tai haun aikana tapahtuu virhe, kirjautuminen keskeytyy eikä uutta käyttäjää synny.
+
+## Kuntalaisen käyttäjätunnus/salasana -kevytkirjautuminen
+
+Kuntalaiset voivat kirjautua pelkällä käyttäjätunnuksella ja salasanalla. Tällä tavalla kirjautuneet käyttäjäsessiot merkitään kevytkirjautuneiksi (`CitizenAuthLevel.WEAK`), ja pääsevät käsiksi vain osaan järjestelmän toimintoja.
 
 ## Työntekijöiden AD SAML
 
