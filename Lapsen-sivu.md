@@ -1,6 +1,6 @@
 ## Lapsen sivu (henkilökunta)
 
-Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen nimellä.
+Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen nimellä. Lapsen sivun näkyvyydet määrittyvät käyttäjän roolin mukaan.
 
 ### Pedagogiset asiakirjat
 
