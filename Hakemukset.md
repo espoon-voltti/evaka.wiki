@@ -22,3 +22,8 @@
 * Kun päätös on tehty, lähtee siitä heti viesti Suomi.fi- palveluun. Suomi.fi- palvelusta päätös menee asiakkaalle joko postitse tai sähköisenä tiedonantona, riippuen siitä, onko asiakas ottanut sähköiset viestit käyttöön vai ei. Huoltaja saa myös sähköpostin uudesta päätöksestä.
 * Jos päätös tehdään hetuttomalle huoltajalle, tulee päätös merkitä myös postitetuksi, ennen kuin paikka voidaan ottaa vastaan.
 * Huoltaja voi ottaa paikan vastaan/hylätä sen järjestelmässä tai tulostamalla päätöksen liitteenä tulevan lomakkeen ja postittamalla sen. Silloin yksikön johtaja voi merkitä paikan vastaanotetuksi kuntalaisen puolesta.
+
+Tietosuojahuomioita:
+- Huoltaja/sijaishuoltaja näkee vain lyhyet tiedot toisen huoltajan tekemästä hakemuksesta
+- Huoltaja ei näe toisen huoltajan henkilökohtaisia tietoja järjestelmässä
+- Tieto turvakiellosta nousee suoraan DVV- tiedoista ja se näkyy asiakkaan kohdalla erillisenä ilmoituksena
