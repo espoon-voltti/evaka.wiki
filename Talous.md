@@ -11,7 +11,7 @@
 - sisaralennukset
 - tilapäisen varhaiskasvatuksen maksut
 
-Maksuasetuksia voi muuttaa talouden ja adminin roolilla.
+Taloustiedot näkee vain talouden ja adminin rooleilla. Maksuasetuksia voi muuttaa talouden ja adminin roolilla.
 
 ### Yksikön tiedot
 
@@ -20,7 +20,7 @@ Maksuasetuksia voi muuttaa talouden ja adminin roolilla.
 - kustannuspaikka
 - talouspäätösten käsittelijä (tulee maksupäätökselle, saisi olla pakollinen, nyt jos ei ole annettu, senhetkinen käyttäjä tulee päätöksen käsittelijäksi)
 
-Vai pääkäyttäjä voi muuttaa.
+Vain pääkäyttäjä voi muuttaa.
 
 ## Tietokannassa
 
@@ -54,7 +54,7 @@ Kehittäjät muuttavat näitä asetuksia.
 
 ## Perhe
 
-- Perhetiedot (saadaan pääasiassa automaattisesti VTJ:ltä): puoliso, kotiosoite, lapset, MUTTA erityisesti tietoa samassa osoitteessa olevasta "ei-huoltajasta" ei saada
+- Perhetiedot (saadaan pääasiassa automaattisesti DVV:ltä): puoliso, kotiosoite, lapset, MUTTA erityisesti tietoa samassa osoitteessa olevasta "ei-huoltajasta" ei saada
 - Perhetietoja muuttavat talous, päiväkoti ja palveluohjaus
 
 ## Perheen tulotiedot
