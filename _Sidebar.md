@@ -1,7 +1,7 @@
 ## Sisällysluettelo
 
 - [[eVaka|Home]]
-- [[Yleinen arkkitehtuuridokumentaatio|Yleinen-arkkitehtuuridokumentaatio]]
+- [[Arkkitehtuuri|Arkkitehtuuri]]
 - [[Prosessikaaviot|Prosessikaaviot]]
 - Henkilökunnan eVaka:
   - [[Hakemukset]]
