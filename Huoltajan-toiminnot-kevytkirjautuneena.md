@@ -1,3 +1,12 @@
+## Kirjautumisvaatimukset ja kirjautumisaika
+- Käyttäjätunnus on sähköpostiosoite, joka tulee vahvistaa ensimmäisellä kirjautumiskerralla
+- pituus vähintään 15 merkkiä
+- vähintään 1 pieni kirjain
+- vähintään 1 iso kirjain
+- vähintään 1 numero
+- vähintään 1 erikoismerkki
+- kevytkirjautuminen automaattikatkaistaan 32 minuutin jälkeen
+
 ## Kalenteri
  - Huoltaja voi ilmoittaa lapsen läsnä- ja poissaoloja (ilmoittaminen aukeaa huoltajalle 2 vkoa ennen sijoituksen alkamista)
  - Tarkastella kalenteritapahtumia
@@ -10,6 +19,7 @@
 - vastata varhaiskasvatuksen erityisopettajan viesteihin (pl. arkaluonteisiksi merkityt viestit, jotka vaativat vahvan tunnistautumisen)
 - lukea palveluohjauksen viestejä
 - viestiä lähettävä huoltaja voi lisätä viestin vastaanottajaksi myös lapsen toisen huoltajan
+- viesteistä tulee huoltajalle sähköposti-ilmoitus, ilmoituksessa ei saa tietosuojasyistä lukea viestin otsikkoa (pl. tiedotteet)
 
 ## Lapset
  * Lapsen tietojen alla voi tarkastella lapsen palveluntarvetta.
