@@ -1,14 +1,14 @@
 ## Läsnä- ja poissaolot
 * Lapset näkyvät mobiilissa yksikön alla ryhmittäin.
 * Ryhmien kohdalla näet myös reaaliaikaisen käyttöasteen.
-* Tilat läsnä- ja poissaoloissa ovat: tulossa, läsnä, lähtenyt ja poissa.
+* Tilat läsnä- ja poissaoloissa ovat: tulossa, läsnä, lähtenyt ja poissa. Tietosuojasyistä mobiilissa ei näytetä lapsen poissaolon syynä sairautta.
 * Voit tarkastella kuluvaa päivää tai seuraavia päiviä.
 * Voit kirjata lapsia sisään/ulos yksittäin tai useampi kerrallaan.
 
 ## Lapsen tiedot
 * Lapsesta näkyy etusivulla: kuva, ikä vuosina, ryhmätieto sekä mahdolliset päivän muistiinpanot.
 * Klikkaamalla lapsen nimeä voit lisätä/muokata lapsen kuvaa, kirjoittaa uuden viestin, lisätä muistiinpanoja sekä tarkastella/lisätä tulevia varauksia ja poissaoloja sekä merkitä läsnä- tai poissaolon kuluvalle päivälle.
-* Lapsen tietoja pääset tarkastelemaan vain henkilökohtaista pin- koodin käyttäen. 
+* Lapsen tietoja pääset tarkastelemaan tietosuojasyistä vain henkilökohtaista pin- koodin käyttäen. 
 * Lapsen tiedoissa on lapsen syntymäaika, sijoitusmuoto sekä yhteystiedot. Lisätiedoissa ovat allergia-, ruokavalio- ja lääkitystiedot.
 
 ## Muistiinpanot
