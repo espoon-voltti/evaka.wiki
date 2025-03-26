@@ -1,3 +1,5 @@
+## Kirjautumisaika
+- Järjestelmä aikakatkaisee huoltajan kirjautumisen (sekä vahvalla että kevyellä tunnistautumisella) tietoturvasyistä 32 minuutin jälkeen
 ## Suomi.fi- kirjautuminen
  * Suomi.fi- kirjautumiseen vaaditaan vahva tunnistautuminen, eikä se onnistu esim. hetuttomilta käyttäjiltä
  * Suomi.fi tunnistautumista käyttäen huoltaja voi käyttää kaikki evakan toiminnallisuuksia mobiilissa ja deskarilla
