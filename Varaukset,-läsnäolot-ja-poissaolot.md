@@ -23,7 +23,7 @@ Kaikki poissaolotyypit eivät ole käytössä kaikissa kunnissa.
 
 ## Kuntalaisen tekemät merkinnät
 
-Kuntalainen voi merkitä lapselle varauksia ja poissaoloja. Kunkin viikon varauskalenteri lukkiutuu konfiguroitavissa olevana ajanhetkenä (esim. edellisen viikon maanantaina klo 18:00), jonka jälkeen kuntalainen ei voi enää tehdä varauksia kyseisen viikon päiville. 
+Kuntalainen voi merkitä lapselle varauksia ja poissaoloja. Kunkin viikon varauskalenteri lukkiutuu konfiguroitavissa olevana ajanhetkenä (esim. edellisen viikon maanantaina klo 18:00), jonka jälkeen kuntalainen ei voi enää tehdä varauksia kyseisen viikon päiville. Tässä poikkeuksena kevät, jolloin kellojen siirtoa edeltävänä maanantaina kalenteri lukkiutuu jo klo 17.
 
 Poissaoloa merkitessä kuntalainen voi valita poissaolotyypin rajatuista vaihtoehdoista. Oletuksena valittavat tyypit ovat muu poissaolo ja sairaus, mutta konfiguraatiolla voi mahdollistaa suunnitellun poissaolon merkitsemisen vuorohoitoyksikön lapsille. Jos lapsen palveluntarpeessa on sopimuspäivät, lukkiutumattomalle ajalle merkittyjen muu poissaolo -merkintöjen tyypiksi vaihdetaan automaattisesti suunniteltu poissaolo.
 
@@ -39,7 +39,7 @@ Mikäli lapsi ei ole ollut varhaiskasvatuksessa kyselyaikana, tai jos lapsen sij
 
 ### Loma-aikakyselyt
 
-Evaka tukee erityyppisiä loma-aikakyselyitä. Kyselytyypeistä voi olla käytössä vain yksi.
+evaka tukee erityyppisiä loma-aikakyselyitä. Kyselytyypeistä voi olla käytössä vain yksi.
 
 * Esimääritellyt vaihtoehdot (oletus)
 * Avoin kysely (feature flagin takana)
