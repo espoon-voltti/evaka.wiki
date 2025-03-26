@@ -20,6 +20,7 @@
 - lukea palveluohjauksen viestejä
 - viestiä lähettävä huoltaja voi lisätä viestin vastaanottajaksi myös lapsen toisen huoltajan
 - viesteistä tulee huoltajalle sähköposti-ilmoitus, ilmoituksessa ei saa tietosuojasyistä lukea viestin otsikkoa (pl. tiedotteet)
+- Huoltaja ei saa lisätä viesteihin liitteitä tietosuojasyistä pl. vuoroyksikön huoltajat, jotka voivat lisätä viestiin työvuorolistansa
 
 ## Lapset
  * Lapsen tietojen alla voi tarkastella lapsen palveluntarvetta.
