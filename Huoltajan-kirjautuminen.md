@@ -15,6 +15,8 @@
  - Vähintään 1 numero
  - Vähintään 1 erikoismerkki
 
+Salasanavaatimukset voidaan konfiguroida kuntakohtaisesti
+
 ## Kevytkirjautumistunnuksilla käytössä olevat toiminnallisuudet
  * Kevyesti kirjautuneena huoltaja voi:
  - Nähdä kalenterin ja lisätä läsnä- ja poissaoloja
