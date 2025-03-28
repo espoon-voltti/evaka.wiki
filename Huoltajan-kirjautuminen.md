@@ -7,7 +7,7 @@
 
 ## Kevytkirjautumistunnukset
  * Tunnistauduttuaan vahvasti Suomi.fi- kirjautumista käyttäen huoltaja voi luoda itselleen kevytkirjautumistunnukset
- * Käyttäjänimenä toimii sähköpostiosoite ja salasanan voi määritellä itse
+ * Käyttäjänimenä toimii sähköpostiosoite ja salasanan voi määritellä itse ja salasanavaatimukset voidaan konfiguroida kuntakohtaisesti
  * Salasanavaatimukset:
  - Pituus vähintään 15 merkkiä
  - Vähintään 1 pieni kirjain
@@ -15,7 +15,6 @@
  - Vähintään 1 numero
  - Vähintään 1 erikoismerkki
 
-Salasanavaatimukset voidaan konfiguroida kuntakohtaisesti
 
 ## Kevytkirjautumistunnuksilla käytössä olevat toiminnallisuudet
  * Kevyesti kirjautuneena huoltaja voi:
