@@ -25,7 +25,7 @@ Kaikki poissaolotyypit eivät ole käytössä kaikissa kunnissa.
 
 Kuntalainen voi merkitä lapselle varauksia ja poissaoloja. Kunkin viikon varauskalenteri lukkiutuu konfiguroitavissa olevana ajanhetkenä (esim. edellisen viikon maanantaina klo 18:00), jonka jälkeen kuntalainen ei voi enää tehdä varauksia kyseisen viikon päiville. Tässä poikkeuksena kevät, jolloin kellojen siirtoa edeltävänä maanantaina kalenteri lukkiutuu jo klo 17.
 
-Poissaoloa merkitessä kuntalainen voi valita poissaolotyypin rajatuista vaihtoehdoista. Oletuksena valittavat tyypit ovat muu poissaolo ja sairaus, mutta konfiguraatiolla voi mahdollistaa suunnitellun poissaolon merkitsemisen vuorohoitoyksikön lapsille. Jos lapsen palveluntarpeessa on sopimuspäivät, lukkiutumattomalle ajalle merkittyjen muu poissaolo -merkintöjen tyypiksi vaihdetaan automaattisesti suunniteltu poissaolo.
+Poissaoloa merkitessä kuntalainen voi valita poissaolotyypin rajatuista vaihtoehdoista. Oletuksena valittavat tyypit ovat muu poissaolo ja sairaus, mutta konfiguraatiolla voi mahdollistaa suunnitellun poissaolon merkitsemisen vuorohoitoyksikön lapsille. Jos lapsen palveluntarpeessa on sopimuspäivät tai -tunnit lukkiutumattomalle ajalle merkittyjen muu poissaolo -merkintöjen tyypiksi vaihdetaan automaattisesti suunniteltu poissaolo.
 
 Poissaoloja voi merkitä myös lukkiutuneelle ajalle, mutta ei menneisyyteen (pl henkilökunnan merkitsemät). Kun kuntalaisen merkitsee poissaolon lukitulle ajalle, säilyy myös mahdollinen varaus. Ei-lukitun ajan osalta varaus poistuu. Kuntalainen ei voi poistaa lukkiutuneen ajan poissaolomerkintöjä. Kuntalainen ei voi poistaa tai muuttaa henkilökunnan tekemää poissaolomerkintää.
 
