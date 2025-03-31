@@ -86,7 +86,7 @@ Maksupäätös voidaan tehdä, kun on olemassa
 - sijoitus
 - yksikkö, johon on sijoitettu, on eVakasta laskutettava
 
-Maksupäätökset tehdään, vaikka päiväkodin johtaja ei olisi kirjannut palveluntarvetta eVakaan. Tällöin käytetään oletuspalveluntarvetta.
+Maksupäätökset tehdään, vaikka päiväkodin johtaja ei olisi kirjannut palveluntarvetta eVakaan. Tällöin käytetään oletuspalveluntarvetta, jonka voi määrittää kuntakohtaisesti.
 
 TODO: kuva Maksupäätökset -sivulta selitettynä
 
