@@ -10,5 +10,5 @@ Huoltaja voi varata minkä tahansa vapaan keskusteluajan, mutta kuitenkin vain y
 
 Aikojen peruminen tapahtuu painamalla varatun keskusteluajan yhteydessä näytettävää `Peru`-painiketta ja hyväksymällä varmistusdialogi.
 
-Kustakin varaus- tai perumistapahtumasta lähetetään huoltajalle vahvistussähköposti. Huoltaja voi halutessaan myös kytkeä pois päältä kaikki keskusteluaikoihin liittyvät sähköpostit huoltajan viestivalikosta.
+Kustakin varaus- tai perumistapahtumasta lähetetään huoltajalle vahvistussähköposti. Huoltaja voi halutessaan myös kytkeä pois päältä kaikki keskusteluaikoihin liittyvät sähköpostit huoltajan viestivalikosta. Keskusteluaikohin liittyvät ilmoitukset lähetetään kaikille aktiivisille huoltajille/sijaisvanhemmille eli perhetietojen yksityiskohdat eivät vaikuta keskusteluaikojen viestintään.
 
