@@ -1,0 +1,45 @@
+# Yleiskuvaus
+Ruokatilausintegraatio tekee läsnäolovarauksiin perustuvat ruokatilaukset käyttäen Nekku-rajapintaa. Tilaus tehdään maanantaina aamuyöstä aina kahden viikon päähän. Tilattavia ruokia ovat: aamupala, lounas, välipala, päivällinen ja iltapala.
+
+
+# Tilauksen tekeminen Nekkuun
+eVakaan asetetaan ryhmälle Nekku asiakasnumero. eVaka tekee tilauksen automaattisesti maanantaista kahden viikon päähän. Tilaukset tehdään ryhmittäin ja asiakasnumeroittain perustuen lasten läsnäolotietoihin. Tarkempi päättely kohdassa Läsnäolojen päättely.
+
+# Tilauksen tarkentaminen Nekkuun
+eVaka tarkentaa tilausta joka päivä seuraavalle päivälle ryhmäkohtaisesti. Tällöin keittiö tietää, että mitä ruokia sulatetaan seuraavalle päivälle. Tarkennukset eVaka muodostaa klo 9:30 mennessä joka aamu.
+
+# Läsnäolojen päättely
+## Varhaiskasvatus sijoitus
+Lapselle tehdään ruokatilaus jos tämä on läsnäolovarausten perusteella paikalla ruokailuaikaan. Jos lapsella ei ole eVakassa läsnäolovarausta tai poissaolomerkintää, tälle tilataan vakioruoat: aamupala, lounas ja välipala.
+
+## Esiopetus tai valmistava opetus
+Lapselle tilataan päiväkodin esiopetusaikana tarjottavat ruoat.
+
+# Ruokailijaraportti
+//TODO
+
+# Asetukset
+* Ryhmäkohtainen Nekku asiakasnumero
+* Päiväkodin ruokailuajat
+* Päiväkodin aukiolopäivät
+* Päiväkodin esiopetusaika
+* Esiopetuksen toimintakaudet
+* Lapsen ruokavalio (Seka/Kasvis/Vegaani)
+* Lapsen erityisruokavalio
+
+# Nekkusta eVakaan synkronoitavat tiedot
+eVaka hakee nämä tiedot 10 minuutin välein Nekku rajapinnasta.
+* Erityisruokavaliot
+* Asiakastiedot
+* Tuotteet
+
+# Feature-flagit
+Asettamalla front-end feature flag `nekkuIntegration` `false`ksi voidaan piilottaa henkilökuntanäkymästä kaikki ruokatilauksiin liittyvät osiot; esim. päiväkodin ruokailuajat, ruokalijaraportti ja lapsen ruokavalio.
+# Ympäristömuuttujat / Spring propertyt
+- `evaka.job.send_nekku_order.enabled = true`
+- `evaka.job.sync_nekku_customers.enabled = true`
+- `evaka.job.sync_nekku_products.enabled = true`
+- `evaka.job.sync_nekku_special_diets.enabled = true`
+- `evaka.integration.nekku.enabled = true`
+- `evaka.integration.nekku.url`: Nekku-rajapinnan URL "...wp-json/wc-ceepos-nekku/v1/ asti"`
+- `evaka.integration.nekku.apikey`: API Key
