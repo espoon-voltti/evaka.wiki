@@ -15,8 +15,10 @@ Lapselle tehdään ruokatilaus jos tämä on läsnäolovarausten perusteella pai
 ## Esiopetus tai valmistava opetus
 Lapselle tilataan päiväkodin esiopetusaikana tarjottavat ruoat.
 
-# Ruokailijaraportti
-//TODO
+# Tilausraportti
+Tilausraportilla näkyy tiedot tehdyistä tilauksista Nekkuun. Tämä vastaa eVakan tekemiä Nekku-tilauksia.
+* Viikkotilaus tehdään 2vk päähän
+* Päivittäistä tilausta tarkennetaan edellisenä päivänä
 
 # Asetukset
 * Ryhmäkohtainen Nekku asiakasnumero
