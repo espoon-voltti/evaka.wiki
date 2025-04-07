@@ -32,3 +32,7 @@ Työvuorot haetaan kerran yössä ajanjaksolle kuluvasta päivästä alkaen kuus
 ## Läsnäololeimausten lähetys
 
 Läsnäololeimaukset lähetetään kerran yössä ajanjaksolle kuluvasta päivästä kuusi viikkoa taaksepäin. Kerralla lähetetään kaikki leimaukset, ei pelkästään uusia tai muuttuneita. API prosessoi leimaukset asynkronisesti, ja palauttaa 202-vastauksen kunhan leimaukset ovat syntaktisesti oikein. eVakaan asti ei tule tietoa, jos Linkityn pään myöhemmässä prosessoinnissa tulee vastaan virhetilanteita.
+
+# Seuranta
+
+Linkity-integraation toimintaa voi seurata normaaleista evaka-servicen sovelluslokeista.
