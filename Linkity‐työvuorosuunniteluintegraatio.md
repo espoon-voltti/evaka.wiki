@@ -20,3 +20,15 @@ Ajastettujen ajojen asetuksia voi säätää samoin kuin muita eVaka-ajastuksia,
 - `espoo.job.send_staff_attendances_to_linkity.enabled`
 - `espoo.job.send_staff_attendances_to_linkity.cron`
 - `espoo.job.send_staff_attendances_to_linkity.retry_count`
+
+# Linkity-rajapinta
+
+[Rajapinnan dokumentaatio](https://linkity-dev-agent.frendsapp.com/api/docs/index.html?urls.primaryName=Linkity%20eVaka%20API)
+
+## Työvuorojen haku
+
+Työvuorot haetaan kerran yössä ajanjaksolle kuluvasta päivästä alkaen kuusi viikkoa eteenpäin. API palauttaa vastauksen synkronisesti, joten yksittäisen kutsun palauttaman tietomäärän ja Linkityn kuorman pitämiseksi kohtuullisena, yhdellä kutsulla haetaan kerrallaan viikon mittaisen jakson vuorot. Teknisesti `PlanStaffAttendancePlanJobs`-ajon vastuulla on käynnistää nämä viikkokohtaiset kuusi hakuajoa. API palauttaa aina kaikki pyydetyn aikavälin vuorot, joten eVakassa jo olemassa olevat vuorot voidaan korvata kokonaisuudessaan uusilla vuoroilla.
+
+## Läsnäololeimausten lähetys
+
+Läsnäololeimaukset lähetetään kerran yössä ajanjaksolle kuluvasta päivästä kuusi viikkoa taaksepäin. Kerralla lähetetään kaikki leimaukset, ei pelkästään uusia tai muuttuneita. API prosessoi leimaukset asynkronisesti, ja palauttaa 202-vastauksen kunhan leimaukset ovat syntaktisesti oikein. eVakaan asti ei tule tietoa, jos Linkityn pään myöhemmässä prosessoinnissa tulee vastaan virhetilanteita.
