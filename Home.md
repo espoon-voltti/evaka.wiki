@@ -13,7 +13,7 @@ eVaka on moderneilla teknologioilla toteutettu avoimeen lähdekoodiin perustuva 
 
 Tälle sivustolle kootaan eVakan dokumentaatio ja arkkitehtuurikuvaukset.
 
-**Taustaa eVakan kehityspolusta **
+**Taustaa eVakan kehityspolusta**
 
 Ensimmäinen versio eVakasta kehitettiin Espoossa ja se otettiin käyttöön alkuvuonna 2020. 4/2020 eVaka sai kehitykseensä rahoitusta* VM:n digikannustinjärjestelmästä ja kehittämistä ohjaamaan tuli Espoon lisäksi myös Tampere (3,4 miljoonaa euroa). eVakan lähdekoodi julkaistiin syksyllä 2020 ja se on ollut julkisena siitä eteenpäin. 
 
@@ -21,7 +21,7 @@ Vuodesta 2022 alkaen eVakan ytimen kehittämistä ovat yhdessä ohjanneet ja rah
 
 Espoon, Oulun, Tampereen ja Turun kaupungit (4pack-kaupungit) laativat parhaillaan yhteistyösopimusta eVakan ytimen kehittämisestä ja ylläpidosta seuraavien viiden vuoden ajaksi. Edellä mainittujen kuntien lisäksi eVakaa ovat viimeisen vuoden aikana ottamassa (tai ottaneet) käyttöön myös useat muut kunnat. 
 
-**Toiminnallisuuksien kehittyminen **
+**Toiminnallisuuksien kehittyminen**
 
 Keskeisiä eVakaan eri vaiheissa kehitettyjä toiminnallisuuksia on lueteltu alla. Aiemmissa vaiheissa kehitettyjä toiminallisuuksia on luonnollisesti myös parannettu ja jatkokehitetty  saadun käyttäjäpalautteen perusteella myöhempien kehitysvaiheiden aikana.  
 
