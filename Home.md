@@ -7,8 +7,7 @@ SPDX-License-Identifier: LGPL-2.1-or-later
 <img src="images/evaka-logo.png" alt="eVaka" />
 </p>
 
-
-**Yleistä **
+**Yleistä**
 
 eVaka on moderneilla teknologioilla toteutettu avoimeen lähdekoodiin perustuva varhaiskasvatuksen ja esiopetuksen toiminnanohjaus- ja asiakastietojärjestelmä.
 
