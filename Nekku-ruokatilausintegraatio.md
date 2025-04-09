@@ -8,6 +8,13 @@ eVakaan asetetaan ryhmälle Nekku asiakasnumero. eVaka tekee tilauksen automaatt
 # Tilauksen tarkentaminen Nekkuun
 eVaka tarkentaa tilausta joka päivä seuraavalle päivälle ryhmäkohtaisesti. Tällöin keittiö tietää, että mitä ruokia sulatetaan seuraavalle päivälle. Tarkennukset eVaka muodostaa klo 9:30 mennessä joka aamu.
 
+# Erityisruokavalioiden tilaaminen
+Koska Nekku rakentuu verkkokauppa-alustan päälle, siinä ei ole mitään yksikäsitteistä rajapintaa erityisruokavalioiden tilaamiseen. Sen sijaan se osaa kuvata eVakalle erityisruokavalioihin liittyvät kentät ja vaihtoehdot, jotka aterioiden tilaussivulla olisi niitä varten. Tämä data ei itsessään ole millään tavalla koneluettavaa, vaan sen perusteella kasataan käyttöliittymään dynaamisesti oikeanlaiset kentät Nekusta saatuine selitteineen. Niihin syötetyt arvot puolestaan tallennetaan muodossa, jossa Nekku haluaa ne tilauksen yhteydessä ottaa vastaan.
+
+Erityisruokavalioiden tilauskenttien tiedot koostuvat kolmesta tasosta: erityisruokavalioista, niihin liittyvistä tilauslomakkeen kentistä ja kenttien mahdollisista arvoista. Tilauslomakkeen kentät voivat olla joko vapaatekstikenttiä, joihin ei liity mahdollisia arvoja, tai sitten joukkoja checkboxeja, joiden mahdolliset arvot on lueteltu.
+
+Kun tilausta tehdään, erikoisruokavaliota varten valitaan jokin tuote, johon liitetään lista optioita jotka määrittelevät ruokavalion tarkemmin. Optiot koostuvat tilauslomakkeen kentän ID:stä ja merkkijonomuotoisesta arvosta. Vapaatekstikenttään syötetty teksti muodostaa itsessään yhden optiorivin, mutta checkbox-ryhmien tapauksessa jokaisesta valitusta checkboxista tulee erillinen ID-arvo -rivi. Jos samasta ryhmästä on valittu useita checkboxeja, kullakin siitä syntyvällä optiorivillä on sama kentän ID.
+
 # Läsnäolojen päättely
 ## Varhaiskasvatus sijoitus
 Lapselle tehdään ruokatilaus jos tämä on läsnäolovarausten perusteella paikalla ruokailuaikaan. Jos lapsella ei ole eVakassa läsnäolovarausta tai poissaolomerkintää, tälle tilataan vakioruoat: aamupala, lounas ja välipala.
