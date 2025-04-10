@@ -30,6 +30,7 @@
   - [[Suomi.fi Viestit|Suomi.fi Viestit ‐integraatio]]
   - [[Titania työaikaintegraatio|Titania-työaikaintegraatio]]
   - [[Linkity‐työvuorosuunniteluintegraatio|Linkity‐työvuorosuunniteluintegraatio]]
+  - [[Nekku ruokatilausintegraatio|Nekku ruokatilausintegraatio]]
 - Tarkempi tekninen dokumentaatio:
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
