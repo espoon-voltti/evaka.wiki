@@ -74,7 +74,7 @@ Varda-integraatio eVakassa on osa [`evaka-service`](https://github.com/espoon-vo
 
 Tiedot päivitetään eVakasta Vardaan ajastetusti.
 
-Ajastus on toteutettu evakan [`ScheduledJob`](https://github.com/espoon-voltti/evaka/blob/master/service/src/main/kotlin/fi/espoo/evaka/shared/job/ScheduledJobs.kt) - ajastuspalveluilla _VardaUpdate_ ja _VardaReset_.
+Ajastus on toteutettu evakan [`ScheduledJob`](https://github.com/espoon-voltti/evaka/blob/master/service/src/main/kotlin/fi/espoo/evaka/shared/job/ScheduledJobs.kt) - ajastuspalvelulla _VardaUpdateService_
 
 ### Tunnistautuminen ja palomuuri
 
