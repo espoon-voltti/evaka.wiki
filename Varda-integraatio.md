@@ -68,7 +68,7 @@ toimipisteiden tiedot Varda-tietovarantoon.
 
 ## Integraation tekninen kuvaus
 
-![Varda-integraation kuvaus](images/varda-integration.png)
+![Varda-integraation kuvaus](images/varda_v4.drawio.png)
 
 Varda-integraatio eVakassa on osa [`evaka-service`](https://github.com/espoon-voltti/evaka/tree/master/service):ä, johon on toteutettu eVakan liiketoimintalogiikka.
 
