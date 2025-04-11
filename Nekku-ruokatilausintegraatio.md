@@ -39,6 +39,7 @@ Tilausraportilla näkyy tiedot tehdyistä tilauksista Nekkuun. Tämä vastaa eVa
 * Esiopetuksen toimintakaudet
 * Lapsen ruokavalio (Seka/Kasvis/Vegaani)
 * Lapsen erityisruokavalio
+* Lapsen "Syö aamupalaa"- tieto
 
 # Nekkusta eVakaan synkronoitavat tiedot
 eVaka hakee nämä tiedot 10 minuutin välein Nekku rajapinnasta.
@@ -47,12 +48,14 @@ eVaka hakee nämä tiedot 10 minuutin välein Nekku rajapinnasta.
 * Tuotteet
 
 # Feature-flagit
-Asettamalla front-end feature flag `nekkuIntegration` `false`ksi voidaan piilottaa henkilökuntanäkymästä kaikki ruokatilauksiin liittyvät osiot; esim. päiväkodin ruokailuajat, ruokalijaraportti ja lapsen ruokavalio.
+Asettamalla front-end feature flag `nekkuIntegration` `true`ksi voidaan näyttää henkilökuntanäkymästä kaikki ruokatilauksiin liittyvät osiot; esim. päiväkodin ruokailuajat, ryhmän Nekku asiakasnumero, tilausraportti ja lapsen sivun ruokavalio ja "Syö aamupalaa"-tieto.
+
 # Ympäristömuuttujat / Spring propertyt
-- `evaka.job.send_nekku_order.enabled = true`
-- `evaka.job.sync_nekku_customers.enabled = true`
-- `evaka.job.sync_nekku_products.enabled = true`
-- `evaka.job.sync_nekku_special_diets.enabled = true`
-- `evaka.integration.nekku.enabled = true`
+- `evaka.job.send_nekku_order.enabled = true` Tilataan Nekku tilaus 1 viikoksi kerrallaan.
+- `evaka.job.send_nekku_daily_order.enabled = true` Tilataan tarkennustilaus edellisenä päivänä
+- `evaka.job.sync_nekku_customers.enabled = true` Synkataan Nekku asiakkaat eVakaan
+- `evaka.job.sync_nekku_products.enabled = true` Synkataan Nekku tuotteet eVakaan
+- `evaka.job.sync_nekku_special_diets.enabled = true` Synkataan Nekku erityisruokavaliot eVakaan
+- `evaka.integration.nekku.enabled = true` Mahdollistetaan Nekku integraatio
 - `evaka.integration.nekku.url`: Nekku-rajapinnan URL "...wp-json/wc-ceepos-nekku/v1/ asti"`
 - `evaka.integration.nekku.apikey`: API Key
