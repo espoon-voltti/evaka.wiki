@@ -7,7 +7,7 @@ Raportit osiosta löytyvä ruokailijaraportti näyttää päivä- ja yksikkökoh
 
 
 # Tilauksen tekeminen Jamixiin
-Kutakin Jamix asiakasnumeroa kohden haetaan tehdään yksi tilaus per päivä. Ennen tilausten lähetystä eVaka hakee Jamix rajapinnasta asiakaslistauksen jotta se voi muuttaa ryhmään tallennetun asiakasnumero customerID-tunnisteeksi.
+Kutakin Jamix asiakasnumeroa kohden haetaan tehdään yksi tilaus per päivä. Tilaukset tehdään kerran viikossa koko seuraavaksi viikoksi. Vakioasetus on tiistaisin klo 02:25. `ScheduledJob.SendJamixOrders` hakee tilausten async jobien ajastusta varten Jamix rajapinnasta asiakaslistauksen `GET https://fi.jamix.cloud/japi/pirnet/customers` jotta se voi muuttaa ryhmään tallennetun asiakasnumeron customerID-tunnisteeksi. `AsyncJob.SendJamixOrder` ottaa parametriksi tämän haetun Jamix asiakastunnisteen, eVaka tietokantaan tallennetun asiakasnumeron ja päivämäärän. Async job kutsuu `POST https://fi.jamix.cloud/japi/pirnet/mealorders`. On mahdollista, että tilauksen luonti ei onnistu ensimmäisellä yrityksellä, joten async jobissa on `retryCount = 3` ja `retryInterval = Duration.ofHours(1)`
 
 # Läsnäolojen päättely
 ## Varhaiskasvatus sijoitus
@@ -25,9 +25,11 @@ Lapselle tilataan päiväkodin esiopetusaikana tarjottavat ruoat.
 * Lapsen erityisruokavalio ja ruoan rakenne
 
 # Jamixista eVakaan synkronoitavat tiedot
-eVaka hakee nämä tiedot 10 minuutin välein Jamix rajapinnasta.
+`ScheduledJob.SyncJamixDiets` hakee 10 minuutin välein Jamix rajapinnasta:
 * Ruokavalio lista
 * Ruoan rakenne lista
+
+Jos jokin käytössä oleva, eli lapselle valittu, ruokavalio poistetaan eVakasta, ruokavaliosyknronoinnin päätteeksi plänättävä `AsyncJob.SendSpecialDietNullificationWarningEmail` lähettää k.o. yksikön johtajalle sähköpostiviesti joka varoittaa erityisruokavaliotiedon nollaantumisesta.
 
 # Feature-flagit
 Asettamalla front-end feature flag `jamixIntegration` `false`ksi voidaan piilottaa henkilökuntanäkymästä kaikki ruokatilauksiin liittyvät osiot; esim. päiväkodin ruokailuajat, ruokalijaraportti ja lapsen ruokavalio.
