@@ -11,7 +11,7 @@ Aromin vastaanottava pää lukee lähetetyt läsnäolotiedot sisään järjestel
 
 #### Vastuuyksikkökoodi
 
-Aromi-ruokapalvelun piirissä toimivat eVakan ryhmät merkitään Aromista toimitetuilla vastuuyksikkökoodeilla. Tämä mahdollistaa tarkemman ruoan toimituspaikan jäsentelyn Aromin puolella eVakan ryhmän lapsille. Vastuuyksikkökoodi toimii myös läsnäoloennusteen poiminnan peruskriteerinä. Ennustetta laadittaessa mukaan valitaan kaikki lapset joilla on ryhmä- tai varasijoitus johonkin ryhmään, jolle on asetettu vastuuyksikkökoodi. Merkinnät tehdään pääkäyttäjäyhteistyönä manuaalisesti eVakan käyttöliittymän kautta ja niillä voidaan myös hallita tietojen lähettämisen laajuutta esimerkiksi pilottikäyttöönottoa varten.
+Aromi-ruokapalvelun piirissä toimivat eVakan ryhmät merkitään Aromista toimitetuilla vastuuyksikkökoodeilla. Tämä mahdollistaa tarkemman ruoan toimituspaikan jäsentelyn Aromin puolella eVakan ryhmän lapsille. Vastuuyksikkökoodi toimii myös läsnäoloennusteen poiminnan peruskriteerinä. Ennustetta laadittaessa mukaan valitaan kaikki lapset joilla on ryhmä- tai varasijoitus johonkin ryhmään, jolle on asetettu vastuuyksikkökoodi. Koodien syöttäminen tehdään pääkäyttäjäyhteistyönä manuaalisesti eVakan käyttöliittymän kautta.
 
 #### Erikoisruokavaliolasten yhdistäminen eVaka tunnuksella
 
@@ -23,7 +23,7 @@ Koska erikoisruokavaliotietoja ei käsitellä eVakan puolella, tulee erikoisruok
 
 CSV-tiedoston rivi vastaa lapsen päiväkohtaista läsnäolojaksoa jossakin vastuuyksikkökoodilla merkityssä ryhmässä. CSV-tiedostolla toimitetaan ainoastaan läsnäolorivejä ja poissaolo tarkoittaa vain rivin puuttumista aineistosta. Kaikki järjestelmän läsnäolot toimitetaan samassa CSV-tiedostossa.
 
-Vastaanottava pää lukee CSV-tiedoston läpi ja päivittää Aromin paikallaolojaksoja löytämiensä rivien mukaan. Tämä tarkoittaa siis sitä, että muutosten välittymiseksi tulee muutosta koskevalle päivälle olla vähintään yksi rivi. Aromin päivitysten eheys vaatii, että jokaisen aineiston sisältämän päivän tilannekuva on ilmoitettu kokonaisena.Aromin minkään päivän paikallaolotietoja ei siis esimerkiksi voi kokonaan poistaa eVaka-integraation välityksellä. Tyhjä aineisto tuottaa lähetyspään virheen jo ennen CSV-tiedoston muodostamista.
+Vastaanottava pää lukee CSV-tiedoston läpi ja päivittää Aromin paikallaolojaksoja löytämiensä rivien mukaan. Tämä tarkoittaa siis sitä, että muutosten välittymiseksi tulee muutosta koskevalle päivälle olla vähintään yksi rivi. Aromin päivitysten eheys vaatii, että jokaisen aineiston sisältämän päivän tilannekuva on ilmoitettu kokonaisena. Aromin minkään päivän paikallaolotietoja ei siis esimerkiksi voi kokonaan poistaa eVaka-integraation välityksellä. Tyhjä aineisto tuottaa lähetyspään virheen jo ennen CSV-tiedoston muodostamista.
 
 CSV-tiedoston formaatti:
 - merkistö: `ISO_8859_1`
@@ -44,26 +44,26 @@ CSV:n kentät ja mahdolliset kiinteät arvot:
   - hetu-formaatti: `ddMMyy` + vuosisatamerkki
 - ikä
   - formaatissa `yyy,mm` etunollilla
-- ruokailijatunnus = eVakan uuid
+- ruokailijatunnus = lapsen UUID eVakassa
 - projekti, ei käytössä
 - tyhjää, ei käytössä
 - tyhjää, ei käytössä
 - informaatio lähettävästä järjestelmästä, tyhjää, ei käytössä
 - päiväkotiryhmä = eVakan ryhmän nimi
 - toimituspisteen nimi = eVakan ryhmän nimi
-- Hoidosta lähdön kellonaika
+- hoidosta lähdön kellonaika
   - formaatissa `HH:mm`
 
 
 #### Läsnäoloennusteen muodostaminen
 
-eVakan ajastettu ajo `sendAromiOrders` käynnistää läsnäolotietojen keräämisen CSV-tiedoston muodostamista varten. Läsnäolojen kerääminen tehdään aina jollekin ulkoapäin ilmoitetulle ajanjaksolle. Oletuksena ajastetun ajon ajanjakso on `[(keräyspäivä + 3), (keräyspäivä + 21)]`, mutta kuitenkin niin, että jakson alkupäivä on aikaisintaan `22.4.2025`. Mikäli tällä logiikalla ei saada pääteltyä ehjää keräysjaksoa, heitetään poikkeus. 
+eVakan ajastettu ajo `sendAromiOrders` käynnistää läsnäolotietojen keräämisen CSV-tiedoston muodostamista varten. Läsnäolojen kerääminen tehdään aina jollekin ulkoapäin ilmoitetulle ajanjaksolle. Oletuksena ajastetun ajon ajanjakso on `[(keräyspäivä + 3), (keräyspäivä + 21)]`, mutta kuitenkin niin, että jakson alkupäivä on aikaisintaan `22.4.2025`. Mikäli tällä logiikalla ei saada pääteltyä ehjää keräysjaksoa, ajo keskeytetään. 
 
 Läsnäolotietoja kerätään käyttäen samoja perusteita, kuin eVakan muissakin läsnäoloa ennustavissa raporteissa ja integraatioissa, mutta koodipohja ja keräyslogiikka on irrallaan muusta toiminnallisuudesta. Kerääminen tarkistaa jokaisen jakson päivän vastuuyksikkökoodillisten ryhmien paikallaolevat lapset ja muodostaa kunkin lapsen päivittäisestä läsnäolojaksosta uuden rivin CSV-tiedostoon.
 
-Rivi syntyy ensisijaisesti eVakasta löytyvästä varauksesta sen keston mukaisesti, mutta myös toissijaisesti oletettavan läsnäolon tapauksessa koko päivän mitalle. Lapsi oletetaan läsnäolevaksi, mikäli sijoitusyksikkö järjestää kyseisenä päivänä lapsen palveluntarpeen mukaista toimintaa, eikä lapsi ole merkitty poissaolevaksi. Epäjatkuvan varauksen tilanteessa muodostetaan kullekin jakson osalle oma rivinsä.
+Rivi syntyy ensisijaisesti eVakasta löytyvästä varauksesta sen keston mukaisesti, mutta myös toissijaisesti oletettavan läsnäolon tapauksessa koko päivän mitalle. Lapsi oletetaan läsnäolevaksi, mikäli (vara)sijoitusyksikkö järjestää kyseisenä päivänä lapsen palveluntarpeen mukaista toimintaa, eikä lapsi ole merkitty poissaolevaksi. Epäjatkuvan varauksen tilanteessa muodostetaan kullekin jakson osalle oma rivinsä.
 
-Vastaanottava pää ei käsittele tyhjiä aineistoja, joten mikäli eVakan ennusteeseen ei synny yhtään riviä, keskeytetään operaatio ennen CSV:n muodostusta.
+Vastaanottava pää ei käsittele tyhjiä aineistoja, joten mikäli eVakan ennusteeseen ei synny yhtään riviä, keskeytetään ajo ennen CSV:n muodostusta.
 
 #### Tiedonsiirto
 
