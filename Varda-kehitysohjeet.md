@@ -39,6 +39,4 @@ Yleisimmät virheet:
 
 ## Lapsen tietojen vieminen vardaa uudelleen
 
-Jos lapsen tiedot halutaan jostain syystä viedä vardaan koko historian ajalta uudestaan, se onnistuu nollaamalla `varda_child` -taulun `state` -kenttä.
-
-
+Jos lapsen tiedot halutaan jostain syystä viedä vardaan koko historian ajalta uudestaan, se onnistuu poistamalla kyseisen lapsen rivi `varda_state` -taulusta
