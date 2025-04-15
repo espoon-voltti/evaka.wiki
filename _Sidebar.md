@@ -27,6 +27,7 @@
     - [[Varda-kehitysohjeet|Varda-kehitysohjeet]]
   - [[Koski|Koski-integraatio]]
   - [[Jamix-ruokatilaus|Jamix-ruokatilausintegraatio]]
+  - [[Aromi-ruokatilaus|Aromi-ruokatilausintegraatio]]
   - [[Suomi.fi Viestit|Suomi.fi Viestit ‐integraatio]]
   - [[Titania työaikaintegraatio|Titania-työaikaintegraatio]]
   - [[Linkity‐työvuorosuunniteluintegraatio|Linkity‐työvuorosuunniteluintegraatio]]
