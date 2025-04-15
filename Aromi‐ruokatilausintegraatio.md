@@ -79,7 +79,7 @@ Päivittäisiä toimituksia hallinnoiva ajastettu ajo `sendAromiOrders` toimii o
 
 Ympäristömuuttujat / Spring propertyt:
 - `evaka.integration.aromi.enabled` - ajastetun toiminnallisuuden kytkin
-- `evaka.integration.aromi.file_pattern` - CSV-tiedoston nimeämismalli kohteessa (esim. "'upload/EVAKA'ddMMyyyy'.csv'")
+- `evaka.integration.aromi.file_pattern` - CSV-tiedoston nimeämismalli kohteessa (esim. `"'upload/EVAKA'ddMMyyyy'.csv'"`)
 - `evaka.integration.aromi.sftp.host` - SFTP host
 - `evaka.integration.aromi.sftp.host_keys` - SFTP hostin julkiset avaimet
 - `evaka.integration.aromi.sftp.username` - SFTP käyttäjänimi
