@@ -28,33 +28,10 @@ Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen ni
 - Tässä näkyy, mikäli perhe on tehnyt palveluntarpeen muutoshakemuksen
 - Jos hakemus hyväksytään, johtaja muuttaa palveluntarpeen asiakkaan tietoihin
 
-### Pedagogiset asiakirjat
-
-#### Lapsen pedagogiset lomakkeet
-
-Lapsen pedagogisia lomakkeita ovat mm.:
-
-- Lapsen varhaiskasvatussuunnitelma
-- Lapsen esiopetuksen oppimissuunnitelma
-- Pedagoginen arvio
-- Pedagoginen selvitys
-- Henkilökohtaisen oppimisen ja kasvun suunnitelma (HOJKS)
-- Muu lomake (kuntakohtaisesti käytettävä lomake, jonka sisällön voi itse valita)
-
-Pääkäyttäjä luo lomakepohjat.
-
-Lomakkeen tilat ovat luonnos (ei näy huoltajalle), julkaise huoltajalle (luonnos/muutokset näkyvät huoltajalle) ja julkaise valmis- tilassa (tila, jonka jälkeen ei voi enää kirjata ja asiakirja on julkaistu huoltajalle).
-
-Kun uuden lomakkeen luo, voi valita:
-- suomenkieliseen yksikköön sijoitetulle lapselle suomenkielisen lomakepohjan
-- ruotsinkieliseen yksikköön sijoitetulle lapselle ruotsinkielisen lomakepohjan
-- lapsille, joilla ei ole sijoitusta, minkä tahansa lomakepohjan
-- voit valita mitä sijoitusmuotoja lomake koskee
-- kaikille lomakkeille, joista tarvitaan metatiedot tulee lisäksi lisätä tehtäväluokka, salassa pidettävyys sekä tarvittaessa lakipykälät, joihin lomake tai sen säilytysaika/julkisuusluokka perustuu.
-- Kaikille pysyvästi arkistoitaville lomakkeille (vasu, leops, hojks) tulee laittaa päättymispäivämääräksi 31.7., jotta siirto sähköiseen arkistoon onnistuu.
-- Päättymispäivämäärän jälkeen kaikki avatut lomakkeet siirtyvät automaattisesti valmis- ja julkaistu huoltajalle- tilaan. Tällöin lomakkeita ei voi enää täyttää, mutta niitä voi vielä lukea. 
--Samaa lomaketta ei voi olla auki useampaa kappaletta. Jos lomake on valmis-tilassa, voi saman lomakkeen luoda
-uudestaan. 
+### Varasijoitukset
+- Tällä sivulla voi varasijoittaa lapsen toiseen yksikköön
+- Varasijoitettu lapsi lasketaan varasijoitusyksikön käyttöasteeseen, muttei täyttöasteeseen
+- Varasijoitetun lapsen Koski- ja Vardatiedot menevät lapsen varsinaisesta yksiköstä, samoin laskutus
 
 ### Päivittäinen varhaiskasvatusaika (ei käytössä kaikissa kunnissa)
 
@@ -73,3 +50,38 @@ poistetaan tai muutetaan, jos lapselle luodaan myöhemmin uusi erilainen päivit
 Jos varauksia muutetaan, näytetään lapsen huoltajalle kehotus tarkistaa varaukset, kun hän seuraavan kerran käyttää eVakan kalenteria.
 
 Päivittäinen varhaiskasvatusaika tulee tarkistaa, kun lapsen sijoitus muuttuu uuteen yksikköön. Ajat eivät poistu, vaikka sijoitusyksikkö vaihtuu.
+
+### Lapsen asiakirjat
+
+Lapsen asiakirjoja ovat mm.:
+
+- Lapsen varhaiskasvatussuunnitelma
+- Lapsen esiopetuksen oppimissuunnitelma
+- Pedagoginen arvio
+- Pedagoginen selvitys
+- Henkilökohtaisen oppimisen ja kasvun suunnitelma (HOJKS)
+- Muu lomake (kuntakohtaisesti käytettävä lomake, jonka sisällön voi itse valita)
+
+Pääkäyttäjä luo lomakepohjat.
+
+Lomakkeen tilat ovat luonnos (ei näy huoltajalle), julkaise huoltajalle (luonnos/muutokset näkyvät huoltajalle) ja julkaise valmis- tilassa (tila, jonka jälkeen ei voi enää kirjata ja asiakirja on julkaistu huoltajalle).
+
+Kun uuden lomakkeen luo, voi valita:
+- suomenkieliseen yksikköön sijoitetulle lapselle suomenkielisen lomakepohjan
+- ruotsinkieliseen yksikköön sijoitetulle lapselle ruotsinkielisen lomakepohjan
+- englannin kielisen lomakepohjan kenelle vain (suositellaan käytettäväksi vain kuntalaisen täytettävissä lomakkeissa)
+- lapsille, joilla ei ole sijoitusta, minkä tahansa lomakepohjan
+- voit valita mitä sijoitusmuotoja lomake koskee
+- kaikille lomakkeille, joista tarvitaan metatiedot tulee lisäksi lisätä tehtäväluokka, salassa pidettävyys sekä tarvittaessa lakipykälät, joihin lomake tai sen säilytysaika/julkisuusluokka perustuu.
+- Kaikille pysyvästi arkistoitaville lomakkeille (vasu, leops, hojks) tulee laittaa päättymispäivämääräksi 31.7., jotta siirto sähköiseen arkistoon onnistuu.
+- Lomakkeen päättymispäivämäärän jälkeen kaikki avatut lomakkeet siirtyvät automaattisesti valmis- ja julkaistu huoltajalle- tilaan. Tällöin lomakkeita ei voi enää täyttää, mutta niitä voi vielä lukea. 
+-Samaa lomaketta ei voi olla auki useampaa kappaletta. Jos lomake on valmis-tilassa, voi saman lomakkeen luoda
+uudestaan. 
+
+### Pedagoginen dokumentointi
+- Tässä voit lisätä lapselle pedagogista dokumentointia. Pedagogisella dokumentoinnilla tarkoitetaan dokumentaatiota, jolla kuvataan lapsen oppimisen prosessia. Tarkoitus ei siis ole käyttää tätä osiota arjen kuvaamiseen.
+- Dokumentit lisätietoineen näkyy myös huoltajille.
+
+### Tuen tarve ja tukitoimet
+
+
