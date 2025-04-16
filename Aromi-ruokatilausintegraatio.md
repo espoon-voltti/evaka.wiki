@@ -11,7 +11,7 @@ Aromin vastaanottava pää lukee lähetetyt läsnäolotiedot sisään järjestel
 
 #### Vastuuyksikkökoodi
 
-Aromi-ruokapalvelun piirissä toimivat eVakan ryhmät merkitään Aromista toimitetuilla vastuuyksikkökoodeilla. Tämä mahdollistaa tarkemman ruoan toimituspaikan jäsentelyn Aromin puolella eVakan ryhmän lapsille. Vastuuyksikkökoodi toimii myös läsnäoloennusteen poiminnan peruskriteerinä. Ennustetta laadittaessa mukaan valitaan kaikki lapset joilla on ryhmä- tai varasijoitus johonkin ryhmään, jolle on asetettu vastuuyksikkökoodi. Koodien syöttäminen tehdään pääkäyttäjäyhteistyönä manuaalisesti eVakan käyttöliittymän kautta.
+Aromi-ruokapalvelun piirissä toimivat eVakan ryhmät merkitään Aromista toimitetuilla vastuuyksikkökoodeilla. Tämä mahdollistaa tarkemman ruoan toimituspaikan jäsentelyn Aromin puolella eVakan ryhmän lapsille. Vastuuyksikkökoodi toimii myös läsnäoloennusteen poiminnan peruskriteerinä. Ennustetta laadittaessa tarkastellaan kaikkia lapsia, joilla on ryhmä- tai varasijoitus johonkin ryhmään, jolle on asetettu vastuuyksikkökoodi. Koodien syöttäminen tehdään pääkäyttäjäyhteistyönä manuaalisesti eVakan käyttöliittymän kautta.
 
 #### Erikoisruokavaliolasten yhdistäminen eVaka tunnuksella
 
@@ -21,9 +21,9 @@ Koska erikoisruokavaliotietoja ei käsitellä eVakan puolella, tulee erikoisruok
 
 #### CSV-tiedosto
 
-CSV-tiedoston rivi vastaa lapsen päiväkohtaista läsnäolojaksoa jossakin vastuuyksikkökoodilla merkityssä ryhmässä. CSV-tiedostolla toimitetaan ainoastaan läsnäolorivejä ja poissaolo tarkoittaa vain rivin puuttumista aineistosta. Kaikki järjestelmän läsnäolot toimitetaan samassa CSV-tiedostossa.
+CSV-tiedoston rivi vastaa lapsen päiväkohtaista läsnäolojaksoa jossakin vastuuyksikkökoodilla merkityssä ryhmässä. CSV-tiedostolla toimitetaan ainoastaan läsnäolorivejä ja poissaolo tarkoittaa vain rivin puuttumista aineistosta. Kaikki järjestelmän läsnäolot toimitetaan samassa CSV-tiedostossa. Mikäli läsnäolotietojen keräys ei tuota yhtään osumaa, ajo keskeytetään, eikä CSV-tiedostoa luoda.
 
-Vastaanottava pää lukee CSV-tiedoston läpi ja päivittää Aromin paikallaolojaksoja löytämiensä rivien mukaan. Tämä tarkoittaa siis sitä, että muutosten välittymiseksi tulee muutosta koskevalle päivälle olla vähintään yksi rivi. Aromin päivitysten eheys vaatii, että jokaisen aineiston sisältämän päivän tilannekuva on ilmoitettu kokonaisena. Aromin minkään päivän paikallaolotietoja ei siis esimerkiksi voi kokonaan poistaa eVaka-integraation välityksellä. Tyhjä aineisto tuottaa lähetyspään virheen jo ennen CSV-tiedoston muodostamista.
+Vastaanottava pää lukee CSV-tiedoston läpi ja päivittää Aromin paikallaolojaksoja löytämiensä rivien mukaan. Tämä tarkoittaa siis sitä, että muutosten välittymiseksi tulee muutosta koskevalle päivälle olla vähintään yksi rivi. Aromin päivitysten eheys siis vaatii, että jokaisen aineiston sisältämän päivän tilannekuva on ilmoitettu kokonaisena. Aromin minkään päivän paikallaolotietoja ei näin ollen esimerkiksi voi kokonaan poistaa eVaka-integraation välityksellä. Lähetetty tyhjä aineisto tuottaa virheen myös vastaanottopäässä.
 
 CSV-tiedoston formaatti:
 - merkistö: `ISO_8859_1`
@@ -65,6 +65,8 @@ Rivi syntyy ensisijaisesti eVakasta löytyvästä varauksesta sen keston mukaise
 
 Vastaanottava pää ei käsittele tyhjiä aineistoja, joten mikäli eVakan ennusteeseen ei synny yhtään riviä, keskeytetään ajo ennen CSV:n muodostusta.
 
+Läsnäolotietojen keruun toiminnan testaamiseksi, eVakan `Lapsikohtaiset läsnäoloajat` -raporttiin on pääkäyttäjäroolille lisätty mahdollisuus ladata myös Aromi-integraation keräämä raportin päivämäärävalinnan mukainen CSV-tiedosto. Raportin lataus on näkyvillä mikäli `aromiIntegration` feature flag on aktiivinen.
+
 #### Tiedonsiirto
 
 Rajapinnan tiedonsiirto toimii SFTP-yhteyden kautta. eVaka muodostaa kerätyistä lasten läsnäolotiedoista yhden CSV-tiedoston ja toimittaa sen ympäristöasetuksissa määriteltyyn SFTP-osoitteeseen ajastetun ajon aikana. Perustilanteessa kukin CSV-tiedoston rivi vastaa yhden lapsen läsnäoloa yhtenä päivänä, mutta eVakan epäjatkuvia varauksia voidaan myös ilmoittaa kahtena erillisenä rivinä, jolloin Aromiin muodostuu kahdesta jaksosta koostuva paikallolotieto.
@@ -76,6 +78,9 @@ Muodostunut tiedosto nimetään asetuksiin kirjatun nimeämiskäytänteen mukais
 Päivittäisiä toimituksia hallinnoiva ajastettu ajo `sendAromiOrders` toimii oletuksena ajastuksella `JobSchedule.daily(LocalTime.of(0, 15))`  
 
 ### Asetukset
+
+Käyttöliittymän feature flagit:
+- `aromiIntegration` - kontrolloi vastuuyksikkökoodien näkyvyyttä ryhmille ja `Lapsikohtaiset läsnäoloajat` -raportin Aromi-CSV:n testausmahdollisuutta
 
 Ympäristömuuttujat / Spring propertyt:
 - `evaka.integration.aromi.enabled` - ajastetun toiminnallisuuden kytkin
