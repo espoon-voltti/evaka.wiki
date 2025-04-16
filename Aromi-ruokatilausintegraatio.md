@@ -80,7 +80,10 @@ Päivittäisiä toimituksia hallinnoiva ajastettu ajo `sendAromiOrders` toimii o
 ### Asetukset
 
 Käyttöliittymän feature flagit:
-- `aromiIntegration` - kontrolloi vastuuyksikkökoodien näkyvyyttä ryhmille ja `Lapsikohtaiset läsnäoloajat` -raportin Aromi-CSV:n testausmahdollisuutta
+- `aromiIntegration` - kontrolloi:
+  - vastuuyksikkökoodien näkyvyyttä ryhmille
+  - vastuuyksikkökoodin näkymistä raakaraportilla
+  - `Lapsikohtaiset läsnäoloajat` -raportin Aromi-CSV:n testausmahdollisuutta
 
 Ympäristömuuttujat / Spring propertyt:
 - `evaka.integration.aromi.enabled` - ajastetun toiminnallisuuden kytkin
