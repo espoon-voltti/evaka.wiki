@@ -101,8 +101,21 @@ Tänne voi lisätä muita kuntakohtaisia tietoja tilastointia varten.
 - Päätökset tuesta varhaiskasvatuksessa:
 Tässä tehdään hallintopäätös lapsen tuesta varhaiskasvatuksessa. 
 
+-Tuen hallintopäätöksellä on huomioitava:
+Jos tehdään uusi päätös, ja on olemassa jo toinen päätös joka alkaa tämän päätöksen alkamispäivän jälkeen, asetetaan nyt tehtävän päätöksen päättymispäivä seuraavasti:
+    * Jos uudessa päätöksessä ei ole päättymispäivää, se asetetaan päättymään päivä ennen tulevan päätöksen alkua
+    * Jos uudessa päätöksessä on päättymispäivä, asetetaan päättymispäivä min(uuden päätöksen päättymispäivä, tulevaisuuden päivän päättymispäivä)
+    * Jos lapsen yksikkö vaihtuu tai sijoitus päättyy, tuen päätöspäivämäärät lapsen tiedoissa ja huoltajan näkymässä päätetään.
+
+
 - Päätökset tuesta esiopetuksessa:
 Tässä tehdään hallintopäätös lapsen tuesta esiopetuksessa.
+
+-Tuen hallintopäätöksellä on huomioitava:
+Jos tehdään uusi päätös, ja on olemassa jo toinen päätös joka alkaa tämän päätöksen alkamispäivän jälkeen, asetetaan nyt tehtävän päätöksen päättymispäivä seuraavasti:
+    * Jos uudessa päätöksessä ei ole päättymispäivää, se asetetaan päättymään päivä ennen tulevan päätöksen alkua
+    * Jos uudessa päätöksessä on päättymispäivä, asetetaan päättymispäivä min(uuden päätöksen päättymispäivä, tulevaisuuden päivän päättymispäivä)
+    * Jos lapsen yksikkö vaihtuu tai sijoitus päättyy, tuen päätöspäivämäärät lapsen tiedoissa ja huoltajan näkymässä päätetään.
 
 -Palvelusetelikerroin:
 Tässä asetetaan palvelusetelikerroin. Kerroin korottaa lapsen palvelusetelin määrää kerrottuna kertoimella. Tämä kerroin ei vaikuta lapsen ryhmän ryhmäkoon väljentämiseen, vaan se tulee erikseen merkitä tuen kertoimeen.
