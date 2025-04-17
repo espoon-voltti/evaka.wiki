@@ -83,5 +83,38 @@ uudestaan.
 - Dokumentit lisätietoineen näkyy myös huoltajille.
 
 ### Tuen tarve ja tukitoimet
+- Tuen kerroin:
+Tuen kerrointa käytetään silloin, kun lapsella on rakenteellisena tukitoimena ryhmäkoon väljennys.
+
+- Tuen tason varhaiskasvatuksessa:
+Tähän merkitään, mikä tuen taso lapselle on merkitty varhaiskasvatuksen tuen päätöksellä ja mille ajalle.
+
+-Tuen taso esiopetuksessa:
+Tähän merkitään, mikä tuen taso lapselle on merkitty esiopetuksen tuen päätöksellä ja mille ajalle. Erityisen tuen kentistä menee tieto myös Koskeen.
+
+-Tukitoimet ja toimenpiteet:
+Tähän merkitään mitä tukitoimia ja toimenpiteitä lapselle on myönnetty ja mille ajalle tilastointia varten.
+
+- Muut toimet:
+Tänne voi lisätä muita kuntakohtaisia tietoja tilastointia varten.
+
+- Päätökset tuesta varhaiskasvatuksessa:
+Tässä tehdään hallintopäätös lapsen tuesta varhaiskasvatuksessa. 
+
+- Päätökset tuesta esiopetuksessa:
+Tässä tehdään hallintopäätös lapsen tuesta esiopetuksessa.
+
+-Palvelusetelikerroin:
+Tässä asetetaan palvelusetelikerroin. Kerroin korottaa lapsen palvelusetelin määrää kerrottuna kertoimella. Tämä kerroin ei vaikuta lapsen ryhmän ryhmäkoon väljentämiseen, vaan se tulee erikseen merkitä tuen kertoimeen.
+
+### Hakemukset
+Täällä näkyy kaikki lapselle tehdyt kerho-, varhaiskasvatus- ja esiopetushakemukset.
+
+### Alennukset, vapautukset ja korotukset
+Tässä voi lisätä lapsen maksuun vaikuttavia alennuksia, vapautuksia tai korotuksia
+
+### Tulotiedot
+Tässä voi merkitä lapsen maksuun vaikuttavat lapsen tulotiedot.
+
 
 
