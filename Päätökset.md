@@ -1,4 +1,4 @@
-Virkailija tekee eVakassa virkamiespäätöksiä. Päätökset lähetetään pdf-muotoisina kuntalaiselle suomi.fi -viesteinä. Osille päätöksistä on myös kuntalaiselle käyttöliittymä.
+Virkailija tekee eVakassa virkamiespäätöksiä. Päätökset lähetetään pdf-muotoisina kuntalaiselle suomi.fi -viesteinä. Kaikille päätöksille on myös kuntalaiselle käyttöliittymä.
 
 * Tuen tarpeen päätös
   * Jos tehdään uusi päätös, ja on olemassa jo toinen päätös joka alkaa tämän päätöksen alkamispäivän jälkeen, asetetaan tehtävän päätöksen päättymispäivä seuraavasti:
