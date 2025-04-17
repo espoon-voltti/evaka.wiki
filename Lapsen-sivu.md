@@ -3,13 +3,13 @@
 Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen nimellä. Lapsen sivun näkyvyydet määrittyvät käyttäjän roolin mukaan.
 
 ### Lapsen tiedot
-- Nimi, hetu ja osoitetiedot tulevat VTJ:stä
-- Jos lapsella ei ole hetua, tulee lapsi luoda Vardaan ja lisätä lapsen sivulla Varda- oid
+- Nimi-, hetu- ja osoitetiedot tulevat VTJ:stä
+- Jos lapsella ei ole hetua, tulee lapsi luoda Vardaan ja lisätä lapsen sivulla Varda- oid sille merkittyyn kenttään
 
 ### Lisätiedot
 - Lapsen sivulla voi muokata lapsen lisätiedot- kohtaa
 - Lisätiedot näkyvät henkilökunnalle
-- Lisätietokentässä annetaan tiedot myös mahdolliseen ateriaintegraatioon
+- Lisätietokentässä annetaan tiedot myös mahdollista ateriaintegraatiota varten
 
 ### Perheen yhteystiedot ja varahakijat
 - Henkilökunta pystyy muokkaamaan huoltajan tiedoista lapsen ensisijaisen yhteyshenkilön järjestystä
@@ -21,7 +21,7 @@ Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen ni
 
 ### Sijoitukset ja palveluntarpeet
 - Sijoitukset ja palveluntarpeet osiossa hallinnoidaan lapsen sijoituksia ja palveluntarpeita
-- Sijoituksia saa muuttaa vain silloin, kun lapsen sijoitus muuttuu osapäiväisestä kokopäiväiseksi tai toisin päin tai lapsen sijoitus muuttuu esiopetus/valmistava opetus + liittyvä pelkäksi esiopetukseksi/valmistavaksi opetukseksi, mutta liittyvää varhaiskasvatusta ei saa lisätä pelkässä maksuttomassa esiopetuksessa olevalle ilman hakemusta. 
+- Sijoituksia saa muuttaa vain silloin, kun lapsen sijoitus muuttuu osapäiväisestä kokopäiväiseksi tai toisin päin tai lapsen sijoitus muuttuu esiopetus/valmistava opetus + liittyvä varhaiskasvatus pelkäksi esiopetukseksi/valmistavaksi opetukseksi. Liittyvää varhaiskasvatusta ei saa lisätä pelkässä maksuttomassa esiopetuksessa olevalle ilman hakemusta. 
 - Palveluntarve vaikuttaa perheen maksu- tai arvopäätökseen.
 
 ### Palveluntarpeen muutoshakemukset
