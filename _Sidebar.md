@@ -32,6 +32,7 @@
   - [[Titania työaikaintegraatio|Titania-työaikaintegraatio]]
   - [[Linkity‐työvuorosuunniteluintegraatio|Linkity‐työvuorosuunniteluintegraatio]]
   - [[Nekku ruokatilausintegraatio|Nekku ruokatilausintegraatio]]
+  - [[Särmä-arkisto-integraatio|Särmä-arkisto-integraatio]]
 - Tarkempi tekninen dokumentaatio:
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
