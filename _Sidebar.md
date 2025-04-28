@@ -21,6 +21,7 @@
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
 - [[Asianhallintaprosessit, metatiedot ja arkistointi]]
 - [[Päätökset]]
+- [[Lomakepohjat ja lapsen asiakirjat]]
 - Integraatiot:
   - [[VTJ|VTJ-integraatio]]
   - [[Varda|Varda-integraatio]]
