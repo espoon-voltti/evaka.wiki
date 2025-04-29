@@ -23,6 +23,7 @@ Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen ni
 - Sijoitukset ja palveluntarpeet osiossa hallinnoidaan lapsen sijoituksia ja palveluntarpeita
 - Sijoituksia saa muuttaa vain silloin, kun lapsen sijoitus muuttuu osapäiväisestä kokopäiväiseksi tai toisin päin tai lapsen sijoitus muuttuu esiopetus/valmistava opetus + liittyvä varhaiskasvatus pelkäksi esiopetukseksi/valmistavaksi opetukseksi. Liittyvää varhaiskasvatusta ei saa lisätä pelkässä maksuttomassa esiopetuksessa olevalle ilman hakemusta. 
 - Palveluntarve vaikuttaa perheen maksu- tai arvopäätökseen.
+- Mikäli kunnassa on käytössä sopimuspoissaolo (vihreä poissaolo), tulee palveluntarpeen olla asetettuna, jotta kyseinen poissaolomerkintä tulee oikein ryhmän päiväkirjalle.
 
 ### Palveluntarpeen muutoshakemukset
 - Tässä näkyy, mikäli perhe on tehnyt palveluntarpeen muutoshakemuksen
