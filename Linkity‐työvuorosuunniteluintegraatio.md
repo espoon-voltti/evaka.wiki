@@ -23,7 +23,11 @@ Ajastettujen ajojen asetuksia voi säätää samoin kuin muita eVaka-ajastuksia,
 
 # Linkity-rajapinta
 
+## Yleistä
+
 [Rajapinnan dokumentaatio](https://linkity-dev-agent.frendsapp.com/api/docs/index.html?urls.primaryName=Linkity%20eVaka%20API)
+
+Integraatiossa henkilöiden tunnistamiseen käytetään Sarastia ID:tä. eVakassa se on tallennettu työntekijän `employeeNumber`-kenttään. Jos eVakan työntekijälle ei ole määritelty Sarastia ID:tä, hänelle ei haeta työvuoroja ja eikä hänen leimauksiaan lähetetä.
 
 ## Työvuorojen haku
 
@@ -33,6 +37,10 @@ Työvuorot haetaan kerran yössä ajanjaksolle kuluvasta päivästä alkaen kuus
 
 Läsnäololeimaukset lähetetään kerran yössä ajanjaksolle kuluvasta päivästä kuusi viikkoa taaksepäin. Kerralla lähetetään kaikki leimaukset, ei pelkästään uusia tai muuttuneita. API prosessoi leimaukset asynkronisesti, ja palauttaa 202-vastauksen kunhan leimaukset ovat syntaktisesti oikein. eVakaan asti ei tule tietoa, jos Linkityn pään myöhemmässä prosessoinnissa tulee vastaan virhetilanteita.
 
-# Seuranta
+# Valvonta ja virhetilanteiden hallinta
 
-Linkity-integraation toimintaa voi seurata normaaleista evaka-servicen sovelluslokeista.
+Linkity-integraation toimintaa voi seurata normaaleista evaka-servicen sovelluslokeista. Tuotannon virhetilanteista tulee viesti #evaka-alerts Slack-kanavalle.
+
+Ajastettujen ajojen päätyessä virhetilanteeseen ne on konfiguroitu yrittämään ajoa uudestaan viiden minuutin välein niin kauan, kunnes ajo onnistuu, tai koittaa hetki 24 tunnin päässä, jolloin on ajon seuraava ajastus. Työvuorojen haun viikkokohtaisissa ajoissa tapahtuva virhetilanne koskee vain kyseisen viikon ajoa, ja onnistuneiden viikkokohtaisten ajojen työvuorot luetaan sisään eVakaan.
+
+Linkityn tuen sähköposti: support@linkity.net
