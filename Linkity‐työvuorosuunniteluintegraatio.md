@@ -29,6 +29,8 @@ Ajastettujen ajojen asetuksia voi säätää samoin kuin muita eVaka-ajastuksia,
 
 Integraatiossa henkilöiden tunnistamiseen käytetään Sarastia ID:tä. eVakassa se on tallennettu työntekijän `employeeNumber`-kenttään. Jos eVakan työntekijälle ei ole määritelty Sarastia ID:tä, hänelle ei haeta työvuoroja ja eikä hänen leimauksiaan lähetetä.
 
+Työntekijän pitää olla luvitettuna yksikköön, jossa *Työvuoro­suunnittelu­integraatio*-niminen toimintojen avaus on kytkettynä.
+
 ## Työvuorojen haku
 
 Työvuorot haetaan kerran yössä ajanjaksolle kuluvasta päivästä alkaen kuusi viikkoa eteenpäin. API palauttaa vastauksen synkronisesti, joten yksittäisen kutsun palauttaman tietomäärän ja Linkityn kuorman pitämiseksi kohtuullisena, yhdellä kutsulla haetaan kerrallaan viikon mittaisen jakson vuorot. Teknisesti `PlanStaffAttendancePlanJobs`-ajon vastuulla on käynnistää nämä viikkokohtaiset kuusi hakuajoa. API palauttaa aina kaikki pyydetyn aikavälin vuorot, joten eVakassa jo olemassa olevat vuorot voidaan korvata kokonaisuudessaan uusilla vuoroilla.
