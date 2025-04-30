@@ -27,9 +27,7 @@ Ajastettujen ajojen asetuksia voi säätää samoin kuin muita eVaka-ajastuksia,
 
 [Rajapinnan dokumentaatio](https://linkity-dev-agent.frendsapp.com/api/docs/index.html?urls.primaryName=Linkity%20eVaka%20API)
 
-Integraatiossa henkilöiden tunnistamiseen käytetään Sarastia ID:tä. eVakassa se on tallennettu työntekijän `employeeNumber`-kenttään. Jos eVakan työntekijälle ei ole määritelty Sarastia ID:tä, hänelle ei haeta työvuoroja ja eikä hänen leimauksiaan lähetetä.
-
-Työntekijän pitää olla luvitettuna yksikköön, jossa *Työvuoro­suunnittelu­integraatio*-niminen toimintojen avaus on kytkettynä.
+Integraatiossa henkilöiden tunnistamiseen käytetään Sarastia ID:tä. eVakassa se on tallennettu työntekijän `employeeNumber`-kenttään. Jos eVakan työntekijälle ei ole määritelty Sarastia ID:tä, hänelle ei haeta työvuoroja ja eikä hänen leimauksiaan lähetetä. Lisäksi työntekijän pitää olla luvitettuna yksikköön, jossa *Työvuoro­suunnittelu­integraatio*-niminen toimintojen avaus on kytkettynä.
 
 ## Työvuorojen haku
 
