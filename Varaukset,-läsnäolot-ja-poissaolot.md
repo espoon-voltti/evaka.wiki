@@ -107,7 +107,7 @@ Toisin kuin lapsilla, henkilökunnan läsnäolojen tietomallissa alku- ja loppua
 
 ## Henkilökunnan työvuorosuunnittelu
 
-Henkilökunnan työvuorosuunnitelmia hallitaan eVakan ulkopuolisessa järjestelmässä. Työvuorot siirtyvät eVakaan integraation välityksellä, joita on toteutettu kahteen järjestelmään: Titania ja Linkity.
+Henkilökunnan työvuorosuunnitelmia hallitaan eVakan ulkopuolisessa järjestelmässä. Työvuorot siirtyvät eVakaan integraation välityksellä, joita on toteutettu kahteen järjestelmään: [Titania](https://github.com/espoon-voltti/evaka/wiki/Titania-ty%C3%B6aikaintegraatio) ja [Linkity](https://github.com/espoon-voltti/evaka/wiki/Linkity%E2%80%90ty%C3%B6vuorosuunniteluintegraatio).
 
 Työvuorosuunnitelma (`staff_attendance_plan`) määrittää henkilön suunnitellun työvuoron alku- ja loppuajan sekä työvuoron tyypin. Työvuorotyyppi määrittää, onko kyseessä esimerkiksi normaali työvuoro, koulutus tai muu työ. Käytännössä kaikki tyypit eivät ole käytössä, vaikka ovatkin teknisesti mahdollisia.
 
@@ -171,7 +171,7 @@ Automaattisesti katkaistut läsnäolot merkitään automaattikatkaistuiksi, ja t
 
 Evakassa voidaan merkitä myös ulkopuolisen henkilöstön läsnäoloja (`staff_attendance_external`). Näitä voi kirjata yksikön henkilökunta, jolla on oikeudet ryhmään. Ulkopuoliselle henkilöstölle merkitään nimi, ryhmä sekä saapumis- ja lähtöaika, sekä tieto vaikuttaako henkilö mitoitukseen.
 
-Ulkopuolisen henkilöstön läsnäolot vaikuttavat ryhmän henkilöstömitoitukseen, jos heille on asetettu mitoitukseen vaikuttava kerroin (hasStaffOccupancyEffect = true). Käytännössä mitoitukseen vaikuttava kerroin on joko 0 tai 0.7, riippuen onko henkilöstö merkitty vaikuttamaan mitoitukseen. Myös ulkopuolisten henkilöiden läsnäolot katkaistaan automaattisesti 12 tunnin jälkeen, jos niille ei ole merkitty päättymisaikaa.
+Ulkopuolisen henkilöstön läsnäolot vaikuttavat ryhmän henkilöstömitoitukseen, jos heille on asetettu mitoitukseen vaikuttava kerroin (hasStaffOccupancyEffect = true). Käytännössä mitoitukseen vaikuttava kerroin on joko 0 tai 0,7, riippuen onko henkilöstö merkitty vaikuttamaan mitoitukseen. Myös ulkopuolisten henkilöiden läsnäolot katkaistaan automaattisesti 12 tunnin jälkeen, jos niille ei ole merkitty päättymisaikaa.
 
 # Vuorohoito, toimintapäivät, toiminta-ajat
 
