@@ -23,7 +23,7 @@ Kaikki poissaolotyypit eivät ole käytössä kaikissa kunnissa.
 
 ## Kuntalaisen tekemät merkinnät
 
-Kuntalainen voi merkitä lapselle varauksia ja poissaoloja. Kunkin viikon varauskalenteri lukkiutuu konfiguroitavissa olevana ajanhetkenä (esim. edellisen viikon maanantaina klo 18:00), jonka jälkeen kuntalainen ei voi enää tehdä varauksia kyseisen viikon päiville. Tässä poikkeuksena kevät, jolloin kellojen siirtoa edeltävänä maanantaina kalenteri lukkiutuu jo klo 17.
+Kuntalainen voi merkitä lapselle varauksia ja poissaoloja. Kunkin viikon varauskalenteri lukkiutuu konfiguroitavissa olevana ajanhetkenä (esim. edellisen viikon maanantaina klo 18:00), jonka jälkeen kuntalainen ei voi enää tehdä varauksia kyseisen viikon päiville. Tässä poikkeuksena kevät, jolloin kellojen siirtoa edeltävänä maanantaina kalenteri lukkiutuu jo klo 17. Uudet asiakkaat voivat merkitä läsnä-/poissaoloja kaksi viikkoa ennen kuin lapsen sijoitus alkaa.
 
 Poissaoloa merkitessä kuntalainen voi valita poissaolotyypin rajatuista vaihtoehdoista. Oletuksena valittavat tyypit ovat muu poissaolo ja sairaus, mutta konfiguraatiolla voi mahdollistaa suunnitellun poissaolon merkitsemisen vuorohoitoyksikön lapsille. Jos lapsen palveluntarpeessa on sopimuspäivät tai -tunnit, lukkiutumattomalle ajalle merkittyjen muu poissaolo -merkintöjen tyypiksi vaihdetaan automaattisesti suunniteltu poissaolo.
 
@@ -35,7 +35,7 @@ Pääkäyttäjä voi luoda eVakaan loma-aikoja, jotka rajoittavat kuntalaisten m
 
 Ennen kyselyn aukeamista kuntalaiset eivät voi tehdä loma-ajalle mitään merkintöjä. Kyselyn auettua kuntalaiset voivat luoda lapsille vain läsnä-merkintöjä ilman kellonaikoja sekä poissa-merkintöjä. Kyselyn sulkeuduttua kuntalainen voi muuttaa läsnä-merkintöjä merkinnöiksi joissa on tarkat saapumis- ja lähtemisajat. Läsnä-päiviä voi myös muuttaa poissaolopäiviksi, mutta poissaoloja ei voi enää muuttaa varauksiksi (henkilökunta voi muuttaa poissaolon varaukseksi).
 
-Mikäli lapsi ei ole ollut varhaiskasvatuksessa kyselyaikana, tai jos lapsen sijoituksessa on katkos kesken loma-ajan, kuntalainen voi tehdä lapselle merkintöjä ilman rajoituksia.
+Mikäli lapsi ei ole ollut varhaiskasvatuksessa kyselyaikana, tai jos lapsen sijoituksessa on katkos kesken loma-ajan, kuntalainen voi tehdä lapselle merkintöjä ilman rajoituksia. MUUTETTIINKO TÄTÄ?
 
 ### Loma-aikakyselyt
 
