@@ -1,10 +1,10 @@
-- Kevytkirjautumisen takana olevien toiminnallisuuksien lisäksi vahvasti tunnistautuneena huoltajalle aukeaa lisää toiminnallisuuksia, jotka ovat lueteltuna alla.
+- Kevytkirjautumisen takana olevien toiminnallisuuksien lisäksi vahvasti tunnistautuneena huoltajalle aukeaa lisää toiminnallisuuksia, jotka ovat lueteltuna alla. eVakaan voivat kirjautua vain huoltajat, jotka ovat DVV- tiedoissa lapsen huoltajia. Esim. vain tiedonsaantioikeuden saaneet huoltajat eivät pysty kirjautumaan eVakaan. Tässä poikkeuksena ovat sijaishuoltajat, joille voi antaa eVaka- oikeudet kunnassa sovittujen prosessien mukaisesti.
 
 ## Hakemukset
 - Hakemuksen jättäminen ja muokkaaminen vaatii vahvan tunnistautumisen
 
 ## Päätökset
-- Päätöksien tarkastelu vaatii vahvan tunnistautumisen
+- Päätösten tarkastelu vaatii vahvan tunnistautumisen
 
 ## Tulotiedot
 - Tulotietojen toimittaminen ja tarkastelu vaatii vahvan tunnistautumisen
