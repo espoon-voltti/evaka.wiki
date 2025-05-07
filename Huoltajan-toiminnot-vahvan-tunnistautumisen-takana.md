@@ -13,7 +13,7 @@
 - Vahvasti tunnistautuneena huoltaja  voi muokata omia yhteystietojaan, vaihtaa sähköpostiosoitteen, vaihtaa kevytkirjautumiseen liitetyn sähköpostiosoitteen sekä salasanansa
 
 ## Viestit
-- Arkaluonteisten viestien lukeminen ja niihin vastaaminen
+- Arkaluonteisten viestien lukeminen ja niihin vastaaminen (arkaluonteisia viestejä voi lähettää mm. asiakasmaksutiimi)
 
 ## Lapsen tiedot
 - Uuden palveluntarpeen ehdottaminen (jos toiminnallisuus on kunnassa käytössä)
