@@ -13,7 +13,13 @@
 
 ### Palveluntarpeet ja palveluseteliarvot
 
+eVakaan voi luoda olemassa oleville palveluntarpeille palvelusetelinarvot. Palvelutarpeissa on kuntakohtaisia eroja ja palveluseteliarvot määrittyvät kuntien omien prosessien mukaan. Palvelusetelien arvoihin lisätään seuraavat tiedot:
 
+- voimassaoloaika
+- perusarvo yli 3v ja alle 3v
+- mahdolliset kertoimet
+
+Kun palveluseteliarvot on asetettu ja tallennettu, eVaka luo uudet arvopäätösluonnokset seuraavana yönä.
 
 Taloustiedot näkee vain talouden ja adminin rooleilla. Maksuasetuksia voi muuttaa talouden ja adminin roolilla.
 
