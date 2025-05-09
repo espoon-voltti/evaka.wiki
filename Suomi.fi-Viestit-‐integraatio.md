@@ -71,7 +71,7 @@ Suomi.fi -viestit palvelu tarjoaa lähetetyn viestin tapahtumatiedot [/v2/events
 - `POSTI_RETURNED_TO_SENDER("Posti: returned to sender")`
 - `POSTI_UNRESOLVED("Posti: unresolved")`
 
-Lisäksi jokaisella kutsulla rajapinta palauttaa `continuationToken`-arvon. Kun tämä arvo annetaan seuraavalla kutsukerralla, palauttaa rajapinta ainoastaan edellisen kutsukerran jälkeen syntyneet tapahtumat.
+Lisäksi jokaisella kutsulla rajapinta palauttaa `continuationToken`-arvon. Kun tämä arvo annetaan seuraavalla kutsukerralla, palauttaa rajapinta ainoastaan edellisen kutsukerran jälkeen syntyneet tapahtumat. Ensimmäisellä kutsukerralla eVaka lähettää tyhjän tokenin jolloin rajapinnasta palautuu kaikki sieltä löytyvät tapahtumat. Dokumentaation mukaan näitä on tallessa joidenkin kuukausien ajalta.
 
 
 ### 5. Valmis
