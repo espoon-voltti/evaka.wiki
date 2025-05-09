@@ -42,7 +42,7 @@ Mikäli lapsi ei ole ollut varhaiskasvatuksessa kyselyaikana, tai jos lapsen sij
 evaka tukee erityyppisiä loma-aikakyselyitä. Kyselytyypeistä voi olla käytössä vain yksi.
 
 - Esimääritellyt vaihtoehdot (oletus)
-- Avoin kysely (feature flagin takana)
+- Avoin kysely (feature flagin takana). Avoimia kyselyitä on kahta erilaista mallia. 
 
 Oletuskyselyssä pääkäyttäjä määrittää vaihtoehdot, joista kuntalainen voi valita lapselleen maksuttoman poissaolon.
 
