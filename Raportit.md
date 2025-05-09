@@ -133,6 +133,14 @@ Feature flagilla `voucherValueSeparation` raportille lisätään 2 saraketta: Pe
 
 ## Lapsikohtaiset läsnäoloajat
 
+## Kuntalaisen lomakkeet
+Raportti mahdollistaa valitun ryhmän lasten kuntalaiselle lähetettävien lomakkeiden vastaustilanteen tarkistamisen lomakepohjakohtaisesti. Ryhmälle näytetään tarkasteluhetken tilanne mukaanlukien ryhmään varasijoitetut lapset. Lapsen lomakevastauksen tulee olla annettu nykyisen sijoituksen aikana, jotta se nostetaan esiin raportille.
+
+Käyttöoikeus:
+- pääkäyttäjä
+- valitun yksikön johtaja
+- valitun yksikön valittuun ryhmään oikeutettu työntekijä
+
 ## Kuusikkovertailu
 
 Kommentit:
