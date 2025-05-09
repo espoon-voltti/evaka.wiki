@@ -57,6 +57,23 @@ VALUES ('RunScheduledJob', 1, '5 minutes', '{"job": "RotateSfiMessagesPassword"}
 
 Jos konfiguraatiossa ja/tai AWS-käyttöoikeuksissa on virhe, tausta-ajo epäonnistuu ja ongelma tulee korjata virheen perusteella. Jos tausta-ajo menee läpi, SSM:ään pitäisi ilmestyä uusi versio parametrista (esim. versio 2), ja tälle versiolle pitäisi tulla `CURRENT` ja `PENDING` -labelit.
 
+### 5. Suomi.fi viestien tapahtuma-integraatio
+
+Suomi.fi -viestit palvelu tarjoaa lähetetyn viestin tapahtumatiedot [/v2/events](https://api.messages-qa.suomi.fi/api-docs#:~:text=/v2/-,events,-Retrieve%20events%20related) -rajapinnan kautta. Yhteen lähetettyyn viestiin voi liittyä yksi tai useampi tapahtuma. Listaus evakaan talletettavista tapahtumien arvoista, suluissa rajapinnan kautta tulevat arvot:
+
+- `ELECTRONIC_MESSAGE_CREATED("Electronic message created")`
+- `ELECTRONIC_MESSAGE_READ("Electronic message read")`
+- `ELECTRONIC_MESSAGE_FROM_END_USER("Electronic message from end user")`
+- `RECEIPT_CONFIRMED("Receipt confirmed")`
+- `PAPER_MAIL_CREATED("Paper mail created")`
+- `SENT_FOR_PRINTING_AND_ENVELOPING("Sent for printing and enveloping")`
+- `POSTI_RECEIPT_CONFIRMED("Posti: receipt confirmed")`
+- `POSTI_RETURNED_TO_SENDER("Posti: returned to sender")`
+- `POSTI_UNRESOLVED("Posti: unresolved")`
+
+Lisäksi jokaisella kutsulla rajapinta palauttaa `continuationToken`-arvon. Kun tämä arvo annetaan seuraavalla kutsukerralla, palauttaa rajapinta ainoastaan edellisen kutsukerran jälkeen syntyneet tapahtumat.
+
+
 ### 5. Valmis
 
 REST-rajapinta on nyt käytössä. Jos kyse on testiympäristöstä ja käyttöönoton testausvaiheesta, [DVV:n omista testausohjeista](https://kehittajille.suomi.fi/palvelut/viestit/kayttoonotto/tekninen-kayttoonotto/rest-testausohje) löytyy tarkemmat tiedot miten sähköinen kanava ja paperipostitus testataan. eVakan puolella lähetyksen saa helpoiten testattua tekemällä esim. paikkapäätös jollekin lapselle yksikköön.
