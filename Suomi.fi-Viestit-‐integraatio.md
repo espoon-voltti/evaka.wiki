@@ -59,7 +59,7 @@ Jos konfiguraatiossa ja/tai AWS-käyttöoikeuksissa on virhe, tausta-ajo epäonn
 
 ### 5. Suomi.fi viestien tapahtuma-integraatio
 
-Suomi.fi -viestit palvelu tarjoaa lähetetyn viestin tapahtumatiedot [/v2/events](https://api.messages-qa.suomi.fi/api-docs#:~:text=/v2/-,events,-Retrieve%20events%20related) -rajapinnan kautta. Yhteen lähetettyyn viestiin voi liittyä yksi tai useampi tapahtuma. Listaus evakaan talletettavista tapahtumien arvoista, suluissa rajapinnan kautta tulevat arvot:
+Suomi.fi -viestit palvelu tarjoaa lähetetyn viestin tapahtumatiedot [/v2/events](https://api.messages-qa.suomi.fi/api-docs#:~:text=/v2/-,events,-Retrieve%20events%20related) -rajapinnan kautta. Yhteen lähetettyyn viestiin voi liittyä yksi tai useampi tapahtuma, kuten tieto siitä lähetettiinkö viesti sähköisesti vai paperisena. Listaus evakaan talletettavista tapahtumien arvoista, suluissa rajapinnan kautta tulevat arvot:
 
 - `ELECTRONIC_MESSAGE_CREATED("Electronic message created")`
 - `ELECTRONIC_MESSAGE_READ("Electronic message read")`
@@ -73,6 +73,7 @@ Suomi.fi -viestit palvelu tarjoaa lähetetyn viestin tapahtumatiedot [/v2/events
 
 Lisäksi jokaisella kutsulla rajapinta palauttaa `continuationToken`-arvon. Kun tämä arvo annetaan seuraavalla kutsukerralla, palauttaa rajapinta ainoastaan edellisen kutsukerran jälkeen syntyneet tapahtumat. Ensimmäisellä kutsukerralla eVaka lähettää tyhjän tokenin jolloin rajapinnasta palautuu kaikki sieltä löytyvät tapahtumat. Dokumentaation mukaan näitä on tallessa joidenkin kuukausien ajalta.
 
+Tapahtumat talletetaan eVakan `sfi_message_event` -tauluun josta on viittaukset päätöksiin joihin liittyen suomi.fi -viesti lähetettiin. 
 
 ### 5. Valmis
 
