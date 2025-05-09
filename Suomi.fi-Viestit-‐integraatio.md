@@ -73,7 +73,9 @@ Suomi.fi -viestit palvelu tarjoaa lähetetyn viestin tapahtumatiedot [/v2/events
 
 Lisäksi jokaisella kutsulla rajapinta palauttaa `continuationToken`-arvon. Kun tämä arvo annetaan seuraavalla kutsukerralla, palauttaa rajapinta ainoastaan edellisen kutsukerran jälkeen syntyneet tapahtumat. Ensimmäisellä kutsukerralla eVaka lähettää tyhjän tokenin jolloin rajapinnasta palautuu kaikki sieltä löytyvät tapahtumat. Dokumentaation mukaan näitä on tallessa joidenkin kuukausien ajalta.
 
-Tapahtumat talletetaan eVakan `sfi_message_event` -tauluun josta on viittaukset päätöksiin joihin liittyen suomi.fi -viesti lähetettiin. 
+Tapahtumat talletetaan eVakan `sfi_message_event` -tauluun josta on viittaukset päätöksiin joihin liittyen suomi.fi -viesti lähetettiin.
+
+Tapahtumien haku tapahtuu ajastetusti joka yö. 
 
 ### 5. Valmis
 
