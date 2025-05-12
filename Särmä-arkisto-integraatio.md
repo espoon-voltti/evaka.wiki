@@ -1,6 +1,6 @@
 ## Yleiskuvaus
 
-eVaka-järjestelmä voidaan asettaa arkistoimaan lapsen asiakirjoja Espoon Särmä-arkistoon. Arkistointi tapahtuu asynkronisesti taustapalvelun kautta. Arkistoitavat asiakirjat ovat PDF-muodossa ja niiden mukana lähetetään metadata XML-muodossa.
+eVaka-järjestelmä voidaan asettaa arkistoimaan lapsen asiakirjoja Espoon Särmä-arkistoon. Ulkoiseen arkistoon siirrettäviä lapsen asiakirjoja ovat lomakepohjista täytetyt lomakkeet: Vasu (Varhaiskasvatussuunnitelma), Leops (Lapsen esiopetuksen oppimissuunnitelma) ja Hojks (Henkilökohtaisen opetuksen järjestämistä koskeva suunnitelma). Arkistoon vienti tapahtuu asynkronisesti taustapalvelun kautta. Arkistoitavat asiakirjat ovat PDF-muodossa ja niiden mukana lähetetään metadata XML-muodossa.
 
 ## Arkistointi käyttöliittymässä
 
@@ -48,26 +48,27 @@ Metatietojen päärakenne on seuraava:
     - CaseFile (prosessitiedot)
 
 Metatiedot sisältävät mm. seuraavat tiedot:
-- Asiakirjan yksilöivä tunniste
+- Asiakirjan yksilöivät tunnisteet: uniikki [tehtävänumero](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit%2C-metatiedot-ja-arkistointi) ja eVakan sisäinen asiakirjan UUID
 - Asiakirjan tyyppi ja kieli
 - Lapsen nimi, henkilötunnus ja syntymäaika
-- Asiakirjan salassapitosäännöt ja -aika
+- Asiakirjan salassapitosäännöt ja -aika: Poimitaan lomakepohjan tiedoista
 - Asiakirjan luontiaika ja -järjestelmä
-- Prosessitunnus ja -historia
+- Prosessitunnus: Poimitaan lomakepohjan tiedoista
+- Asiakirjan käsittelijät: Poimitaan [tilahistoriasta](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit%2C-metatiedot-ja-arkistointi) 
 
-Metadatan XML-muuntamiseen käytetään JAXB:n tarjoamia työkaluja. `marshalMetadata`-funktio käyttää JAXBContext-oliota muuttaakseen Java-objektit XML-muotoon. Tässä hyödynnetään sarmamodel-moduulissa generoituja luokkia, kuten `RecordMetadataInstance`, `StandardMetadataType`, `PolicyConfiguration`, jne.
+Metadatan XML-muuntamiseen käytetään JAXB työkaluja: `marshalMetadata`-funktio käyttää `JAXBContext`ia muuttamaan Java-objektit XML-muotoon. Tässä hyödynnetään sarmamodel-moduulissa generoituja luokkia, kuten `RecordMetadataInstance`, `StandardMetadataType`, `PolicyConfiguration`, jne.
 
 ## Arkistointiprosessi
 
-Kun valmis asiakirja merkitään arkistoitavaksi, järjestelmä luo asynkronisen tehtävän (`AsyncJob.ArchiveChildDocument`), joka hoitaa asiakirjan arkistoinnin Särmä-järjestelmään. Arkistointiprosessi sisältää seuraavat vaiheet:
+Kun valmis asiakirja merkitään ulkoiseen arkistoon vietäväksi, järjestelmä luo asynkronisen tehtävän (`AsyncJob.ArchiveChildDocument`), joka hoitaa asiakirjan arkistoinnin Särmä-järjestelmään. Arkistointiprosessi sisältää seuraavat vaiheet:
 
 1. Haetaan asiakirjan tiedot tietokannasta
 2. Tarkistetaan, että asiakirja on arkistoitavissa (template.archiveExternally = true)
 3. Haetaan asiakirjaan liittyvät metatiedot ja lapsen tiedot
-4. Haetaan asiakirjan PDF-tiedosto tiedostojärjestelmästä
+4. Haetaan asiakirjan PDF-tiedosto S3:sesta
 5. Muodostetaan XML-muotoinen metatieto
 6. Lähetetään asiakirja ja metatieto Särmä-järjestelmään
-7. Merkitään asiakirja arkistoiduksi tietokantaan, mikäli arkistointi onnistui
+7. Merkitään asiakirja arkistoiduksi asettamalla aikaleima tietokannan `child_document.archived_at` -kenttään, mikäli arkistointi onnistui
 
 ## Särmä API -kutsut
 
@@ -96,7 +97,7 @@ Asiakirjan arkistointiin käytetään HTTP POST-metodia, joka lähetetään mult
 
 ### Vastauksen käsittely
 
-Särmä API palauttaa vastauksen URL-encoded muodossa, joka sisältää mm. seuraavat kentät:
+Särmä API palauttaa vastauksen URL-encoded muodossa, joka sisältää kentät:
 - `status_code`: Tilakoodi (200 = onnistunut)
 - `status_message`: Tilailmoitus
 - `transaction_id`: Tapahtuman tunniste
@@ -134,8 +135,8 @@ Huomaa, että pelkän frontendin feature flagin asettaminen ei riitä, vaan myö
 Arkistointiprosessissa voi tapahtua virhetilanteita monessa eri vaiheessa:
 - Asiakirjaa ei löydy tietokannasta
 - Asiakirja ei ole arkistoitavissa
+- Asiakirjan metadatan muodostuksessa tapahtuu virhe
 - Särmä-järjestelmään ei saada yhteyttä
 - Särmä-järjestelmä palauttaa virheen
-- Asiakirjan metadatan muodostuksessa tapahtuu virhe
 
-Virhetilanteissa arkistointiprosessi keskeytyy ja virhe lokitetaan. Arkistointia voidaan yrittää myöhemmin uudelleen. Kun arkistointiprosessi myöhemmin automatisoidaan `ScheduledTask` pohjaiseksi, se voi käynnistää `AsyncJobit` niin, että niissä on määritelty `retryCount`-parametri, jolloin arkistoon viemistä koitetaan uudestaan.
+Virhetilanteissa arkistointiprosessi keskeytyy ja virhe lokitetaan. Arkistointia voidaan yrittää myöhemmin uudelleen. Kun arkistointiprosessi myöhemmin automatisoidaan `ScheduledTask` pohjaiseksi, se käynnistää `AsyncJobit` niin, että niissä on määritelty `retryCount`-parametri, jolloin arkistoon viemistä koitetaan uudestaan.
