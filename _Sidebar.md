@@ -8,7 +8,7 @@
   - [[Lapsen sivu|Lapsen sivu]]
   - [[Talous|Talous]]
   - [[Raportit|Raportit]]
-  - [[Lasten varaukset, läsnäolot ja poissaolot]]
+  - [[Lapsen varaukset, läsnäolot ja poissaolot]]
   - [[Henkilökunnan läsnäolot ja työvuorosuunnittelu]]
   - [[Mobiili (ryhmän henkilökunta)]]
   - [[Keskusteluaikavaraukset (työntekijät)]]
