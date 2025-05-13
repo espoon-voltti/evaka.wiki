@@ -22,6 +22,7 @@
 - [[Asianhallintaprosessit, metatiedot ja arkistointi]]
 - [[Päätökset]]
 - [[Lomakepohjat ja lapsen asiakirjat]]
+- [[Viestintä]]
 - Integraatiot:
   - [[VTJ|VTJ-integraatio]]
   - [[Varda|Varda-integraatio]]
