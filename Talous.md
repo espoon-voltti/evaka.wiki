@@ -13,6 +13,9 @@
 
 ### Palveluntarpeet ja palveluseteliarvot
 
+<img width="451" alt="Palveluntarpeet" src="https://github.com/user-attachments/assets/a0f525c9-d51d-4925-8a9a-e63a4393980e" />
+
+
 eVakaan voi luoda olemassa oleville palveluntarpeille palvelusetelinarvot. Palvelutarpeissa on kuntakohtaisia eroja ja palveluseteliarvot määrittyvät kuntien omien prosessien mukaan. Palvelusetelien arvoihin lisätään seuraavat tiedot:
 
 - voimassaoloaika
