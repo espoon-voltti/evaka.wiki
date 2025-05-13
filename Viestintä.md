@@ -6,7 +6,7 @@ Työntekijöillä on käytössään erilaisia viestintätilejä roolinsa mukaan,
 
 ## Viestintätilit
 
-eVakassa on seuraavat viestintätilityypit:
+eVakassa on erilaisia viestintätilityyppejä. Työntekijä voi käyttää viestintätilejä roolinsa ja kuntakohtaisesti säädettävien oikeuksien mukaan:
 
 - **Henkilökohtaiset tilit (PERSONAL)**: Yksittäisten työntekijöiden henkilökohtaiset tilit.
 - **Ryhmätilit (GROUP)**: Päiväkotiryhmien tilit, joita ryhmän henkilökunta käyttää yhdessä.
@@ -28,16 +28,6 @@ Lisäksi viesteihin voi lisätä seuraavia merkintöjä:
 - **Arkaluontoinen (sensitive)**: Viesti sisältää arkaluontoista tietoa, jolloin sen lukemiseen vaaditaan vahva tunnistautuminen.
 
 # Viestintä työntekijänä
-
-## Viestintätilin käyttöoikeudet
-
-Työntekijä voi käyttää seuraavia viestintätilejä roolinsa ja oikeuksiensa mukaan:
-
-- Henkilökohtainen tili: Yksikön johtajilla, erityisopettajilla ja varhaiskasvatussihteereillä on henkilökohtainen tili.
-- Ryhmätili: Ryhmän henkilökunta ja yksikön johtaja voivat käyttää ryhmän tiliä.
-- Kuntatili: Pääkäyttäjät ja viestintä-roolit voivat käyttää kuntatiliä.
-- Palveluohjaustili: Palveluohjaajat voivat käyttää palveluohjaustiliä.
-- Taloushallinnon tili: Taloushallintohenkilöstö voi käyttää taloushallinnon tiliä.
 
 ## Viestien selaaminen
 
@@ -118,9 +108,9 @@ Huoltajat voivat liittää viesteihin tiedostoja vain, jos heillä on vuorohoido
 
 Kun käyttäjä saa uuden viestin eVakaan, järjestelmä lähettää siitä sähköposti-ilmoituksen. Ilmoituksessa ei näytetä viestin sisältöä, vaan kehotetaan kirjautumaan eVakaan lukemaan viesti. Näin varmistetaan, että viestit huomataan.
 
-# Mobile-sovelluksen erityispiirteet
+# Mobiilisovelluksen erityispiirteet
 
-Mobile-sovelluksessa viestintätoiminnot ovat rajoitetumpia. Sovelluksessa voi:
+Mobiilisovelluksessa viestintätoiminnot ovat rajoitetumpia. Sovelluksessa voi:
 
 - Selata viestejä.
 - Vastata viesteihin.
@@ -133,7 +123,7 @@ Sovelluksessa ei voi:
 
 # Push-notifikaatiot
 
-eVaka lähettää push-notifikaatioita uusista viesteistä mobile-sovellukseen, jos käyttäjä on ottanut ne käyttöön. Notifikaatioissa ei näytetä viestin sisältöä, vaan ilmoitetaan uudesta viestistä.
+eVaka lähettää push-notifikaatioita uusista viesteistä mobiilisovellukseen, jos käyttäjä on ottanut ne käyttöön. Notifikaatioissa ei näytetä viestin sisältöä, vaan ilmoitetaan uudesta viestistä.
 
 # Tekniset yksityiskohdat
 
