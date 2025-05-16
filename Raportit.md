@@ -24,7 +24,7 @@ Jos on monistunut kuntalainen, niin lasku muodostuu vain toiselle.
 
 ### Kenen käytössä/vastuulla huolehtia tämä raportti?
 
-Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääkäyttäjän vastuulla Espoossa. Tampereella pääkäyttäjä (käyttöönoton yhteydessä). Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa.
+Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääkäyttäjän vastuulla Espoossa. Tampereella pääkäyttäjä (käyttöönoton yhteydessä). Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa. Turussa raportti on pääkäyttäjien vastuulla ja kontaktoidaan tarvittaessa yksikön johtajaa asiasta.
 
 ## Puuttuvat päämiehet
 
@@ -34,25 +34,26 @@ Esim. jos päämies kuolee, lapsi nousee tälle listalle. Efficasta on voinut tu
 
 ### Kenen käytössä/vastuulla huolehtia tämä raportti?
 
-Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääkäyttäjän vastuulla Espoossa. Tampereella pääkäyttäjä tekee yhteistyötä eri tahojen kanssa. Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa.
+Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääkäyttäjän vastuulla Espoossa. Tampereella pääkäyttäjä tekee yhteistyötä eri tahojen kanssa. Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa. Turussa pääkäyttäjät tekevät yhteistyötä eri tahojen kanssa.
 
 ## Puuttuvat palvelutarpeet
 
 - Talous, Palveluohjaus, Yksikön johtaja, Hallinto
 
-Yksiköiden johtajan vastuulla. Espoossa Talous käyttää tätä ja pääkäyttäjät muistuttavat yksiköitä.
+Yksiköiden johtajan vastuulla. Espoossa Talous käyttää tätä ja pääkäyttäjät muistuttavat yksiköitä. Turussa yksiköiden johtajat käyttävät ja pääkäyttäjät muistuttavat tarvittaessa.
 
 ## Puoliso eri osoitteessa
 
-- Palveluohjaus, Talous
+- Palveluohjaus, Talous, Pääkäyttäjä
 
 Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä.
+Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista.
 
 ## Lapsi eri osoitteessa
 
 - Palveluohjaus, Talous
 
-Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä.
+Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä. Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista.
 
 ## Saapuneet hakemukset
 
@@ -109,6 +110,8 @@ Valintalista antaa ne alueet, joilla lapsia on aloittamassa. Vaatii tehtyjä pä
 ## Varhaiskasvatuksessa lopettavat lapset
 
 - Palveluohjaus, Talous
+
+Raportti listaa lapset, joiden sijoitusmuoto päättyy (pvm, yksikkö, alue) ja näyttää mahdolliset varhaiskasvatuksessa jatkavat lapset (pvm, yksikkö).
 
 ## Läsnäolot
 
