@@ -64,3 +64,4 @@ Asettamalla front-end feature flag `nekkuIntegration` `true`ksi voidaan näyttä
 - `evaka.integration.nekku.enabled = true` Mahdollistetaan Nekku integraatio
 - `evaka.integration.nekku.url`: Nekku-rajapinnan URL "...wp-json/wc-ceepos-nekku/v1/ asti"`
 - `evaka.integration.nekku.apikey`: API Key
+- `nekkuMealDeductionFactor`: FeatureConfigiin lisäys, jos halutaan vähentää automaattisesti esim. (nekkuMealDeductionFactor = 0.9) 10% ei erityisruokavalion tilauksista 
