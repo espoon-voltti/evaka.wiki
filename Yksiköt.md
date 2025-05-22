@@ -8,5 +8,26 @@ Kalenterista voidaa tarkastella myös viikko- tai kuukausitasolla ryhmien ja las
 
 ## Ryhmät
 
-Ryhmät-välilehdellä
+Ryhmät-välilehdellä voidaan tarkastella ja muokata ryhmiä sekä niissä olevia lapsia.
+
+Kun lapsi sijoitetaan yksikköön, tulee hänet myös ryhmittää haluttuun ryhmään. Ryhmittämättömät lapset näkyvät "Ryhmää odottavat lapset" listassa.
+
+Toimipisteen ryhmiä ja niiden tietoja voidaan tarkastella halutulla päivämäärällä ja ajankohtana. Ryhmien tietoja (ryhmän perustiedot, henkilökunnan määrä) voidaan muokata ja lapsia voidaan siirtää ryhmästä toiseen ryhmän toiminnoissa.
+
+## Hakuprosessi
+
+Hakuprosessissa voidaan tarkastella ja käsitellä seuraavia tietoja:
+
+- Käsittelyä odottavat palveluntarpeen muutoshakemukset
+- Varhaiskasvatus ja esiopetuspaikkojen huoltajien vahvistamiset (Hyväksymisen voi tehdä myös yksikön johtaja/palveluohjaaja kunnan prosessin mukaisesti)
+- Sijoitusehdotukset
+- Yksikköön tulleet hakemukset ja niiden tilat
+- Siirtoa muualle hakevat lapset
+
+## Yksikön tiedot
+
+Yksikön tiedoissa voi tarkastella ja tarvittaessa muokata (riippuen käyttäjäroolista) yksikön tietoja. Tiedot ovat mm.
+
+- Yksilön luvitukset
+- Yksikön mobiililaitteet
 
