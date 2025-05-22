@@ -27,6 +27,8 @@ Kun palveluseteliarvot on asetettu ja tallennettu, eVaka luo uudet arvopäätös
 
 Taloustiedot näkee vain talouden ja adminin rooleilla. Maksuasetuksia voi muuttaa talouden ja adminin roolilla.
 
+Palvelusetelien osalta tuottajien korvauksiin voidaan käyttää esim. laskuttamista tai suoraa maksatusputkea hyödyntämällä kunnan talousintegraatiota. eVaka tuottaa kuukauden lopussa palveluseteliraportin, josta voidaan tarkistaa maksettavat korvaukset. Raportille päivittyvät käsitellyt arvopäätökset.
+
 ### Yksikön tiedot
 
 - laskutetaanko eVakasta
