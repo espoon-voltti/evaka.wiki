@@ -1,0 +1,1 @@
+Yksiköt-sivulla näkyy yksikön tietoja riippuen roolista, jolla eVakaa käyttää. Yksikkö voi olla esimerkiksi päiväkoti tai perhepäivähoitaja.
