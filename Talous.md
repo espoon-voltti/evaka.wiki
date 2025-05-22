@@ -25,7 +25,7 @@ eVakaan voi luoda olemassa oleville palveluntarpeille palvelusetelinarvot. Palve
 
 Kun palveluseteliarvot on asetettu ja tallennettu, eVaka luo uudet arvopäätösluonnokset seuraavana yönä.
 
-Palvelusetelien osalta tuottajien korvauksiin voidaan käyttää esim. laskuttamista tai suoraa maksatusputkea hyödyntämällä kunnan talousintegraatiota. eVaka tuottaa kuukauden lopussa palveluseteliraportin, josta voidaan tarkistaa maksettavat korvaukset. Raportille päivittyvät käsitellyt arvopäätökset.
+Palvelusetelien osalta tuottajien korvauksiin voidaan käyttää esim. laskuttamista tai suoraa maksatusputkea hyödyntämällä kunnan talousintegraatiota. eVaka tuottaa kuukauden lopussa palveluseteliraportin, josta voidaan tarkistaa maksettavat korvaukset. Raportille päivittyvät käsitellyt arvopäätökset. Se onko yksikkö päiväkoti, perhepäivähoito tms, ei ole palvelusetelien osalta merkitystä.
 
 Taloustiedot näkee vain talouden ja adminin rooleilla. Maksuasetuksia voi muuttaa talouden ja adminin roolilla.
 
