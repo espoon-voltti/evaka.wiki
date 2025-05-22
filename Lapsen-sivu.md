@@ -111,7 +111,7 @@ Tähän merkitään mitä tukitoimia ja toimenpiteitä lapselle on myönnetty ja
 Tänne voi lisätä muita kuntakohtaisia tietoja tilastointia varten.
 
 - Päätökset tuesta varhaiskasvatuksessa:
-Tässä tehdään hallintopäätös lapsen tuesta varhaiskasvatuksessa. 
+Tässä tehdään hallintopäätös lapsen tuesta varhaiskasvatuksessa. Päätös valmistellaan kunnan prosessin mukaisesti ja lähetetään päätöksen tekijälle.
 
 -Tuen hallintopäätöksellä on huomioitava:
 Jos tehdään uusi päätös, ja on olemassa jo toinen päätös joka alkaa tämän päätöksen alkamispäivän jälkeen, asetetaan nyt tehtävän päätöksen päättymispäivä seuraavasti:
@@ -121,7 +121,7 @@ Jos tehdään uusi päätös, ja on olemassa jo toinen päätös joka alkaa täm
 
 
 - Päätökset tuesta esiopetuksessa:
-Tässä tehdään hallintopäätös lapsen tuesta esiopetuksessa.
+Tässä tehdään hallintopäätös lapsen tuesta esiopetuksessa. Päätös valmistellaan kunnan prosessin mukaisesti ja lähetetään päätöksen tekijälle. Tuleva perusopetuksen lakimuutos koskien tukea voi vaikuttaa edellä mainittuun.
 
 -Tuen hallintopäätöksellä on huomioitava:
 Jos tehdään uusi päätös, ja on olemassa jo toinen päätös joka alkaa tämän päätöksen alkamispäivän jälkeen, asetetaan nyt tehtävän päätöksen päättymispäivä seuraavasti:
