@@ -41,5 +41,3 @@
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
   - [[Kevytkirjautuminen|Kevytkirjautuminen]]
 - Yksiköt:
-  - [[Kalenteri|Kalenteri]]
-  - [[Ryhmät|Ryhmät]]
