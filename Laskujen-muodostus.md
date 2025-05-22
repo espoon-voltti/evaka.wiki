@@ -24,4 +24,5 @@ Oikaisulaskuja ei lähetetä laskutusjärjestelmään integraation kautta, vaan 
 
 Talous-roolin henkilö käsittelee maksu- ja arvopäätöksiä (kuntakohtaisia eroja voi olla), joista muodostuu laskutettavat tiedot. Varhaiskasvatusmaksuun vaikuttavat perhekoko, tulot sekä lapsen varhaiskasvatuksen palveluntarve.
 
-Talous-välilehdellä olevasta laskut-kohdasta käyttäjä voi tarkastella laskuja eri tiloissa (luonnos, siirretään manuaalisesti, siirretty, oikaisuluonnos, oikaistu). Laskuluonnokset voidaan siirtä joko massana tai yksitellen ja ne siirtyvät seuraavaan tilaan. Päämiehen laskuja voidaan tarkastella tarkemmin menemällä laskun tietoihin.
+Talous-välilehdellä olevasta laskut-kohdasta käyttäjä voi tarkastella laskuja eri tiloissa (luonnos, siirretään manuaalisesti, siirretty, oikaisuluonnos, oikaistu). Laskuluonnokset voidaan siirtä joko massana tai yksitellen ja ne siirtyvät seuraavaan tilaan. Laskutusaineisto lähtee integraatiossa kunnan 
+talousjärjstelmään. Päämiehen laskuja voidaan tarkastella tarkemmin menemällä laskun tietoihin.
