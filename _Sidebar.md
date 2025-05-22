@@ -40,4 +40,6 @@
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
   - [[Kevytkirjautuminen|Kevytkirjautuminen]]
-- Yksiköt
+- Yksiköt:
+  - [[Kalenteri|Kalenteri]]
+  - [[Ryhmät|Ryhmät]]
