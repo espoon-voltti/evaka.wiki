@@ -5,6 +5,7 @@ Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen ni
 ### Lapsen tiedot
 - Nimi-, hetu- ja osoitetiedot tulevat VTJ:stä
 - Jos lapsella ei ole hetua, tulee lapsi luoda Vardaan ja lisätä lapsen sivulla Varda- oid sille merkittyyn kenttään
+- Läsnä- ja poissaolotiedot kohdasta saat näkyviin lapsikohtaisesti lapsen läsnä- ja poissaolot
 
 ### Lisätiedot
 - Lapsen sivulla voi muokata lapsen lisätiedot- kohtaa
@@ -25,6 +26,9 @@ Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen ni
 - Sijoituksia saa muuttaa vain silloin, kun lapsen sijoitus muuttuu osapäiväisestä kokopäiväiseksi tai toisin päin tai lapsen sijoitus muuttuu esiopetus/valmistava opetus + liittyvä varhaiskasvatus pelkäksi esiopetukseksi/valmistavaksi opetukseksi. Liittyvää varhaiskasvatusta ei saa lisätä pelkässä maksuttomassa esiopetuksessa olevalle ilman hakemusta. 
 - Palveluntarve vaikuttaa perheen maksu- tai arvopäätökseen.
 - Mikäli kunnassa on käytössä sopimuspoissaolo (vihreä poissaolo), tulee palveluntarpeen olla asetettuna, jotta kyseinen poissaolomerkintä tulee oikein ryhmän päiväkirjalle.
+
+### Esiopetuksen poissaolohakemukset
+- Kehityksessä...
 
 ### Palveluntarpeen muutoshakemukset
 - Tässä näkyy, mikäli perhe on tehnyt palveluntarpeen muutoshakemuksen
@@ -55,7 +59,9 @@ Päivittäinen varhaiskasvatusaika tulee tarkistaa, kun lapsen sijoitus muuttuu 
 
 ### Lapsen asiakirjat
 
-Lapsen asiakirjoja ovat mm.:
+Lapsen asiakirjoja ovat mm. 
+
+Pedagogiset asiakirjat:
 
 - Lapsen varhaiskasvatussuunnitelma
 - Lapsen esiopetuksen oppimissuunnitelma
@@ -63,6 +69,10 @@ Lapsen asiakirjoja ovat mm.:
 - Pedagoginen selvitys
 - Henkilökohtaisen oppimisen ja kasvun suunnitelma (HOJKS)
 - Muu lomake (kuntakohtaisesti käytettävä lomake, jonka sisällön voi itse valita)
+
+Muut päätökset:
+
+- Kehityksessä...
 
 Pääkäyttäjä luo lomakepohjat.
 
@@ -95,7 +105,7 @@ Tähän merkitään, mikä tuen taso lapselle on merkitty varhaiskasvatuksen tue
 Tähän merkitään, mikä tuen taso lapselle on merkitty esiopetuksen tuen päätöksellä ja mille ajalle. Erityisen tuen kentistä menee tieto myös Koskeen.
 
 -Tukitoimet ja toimenpiteet:
-Tähän merkitään mitä tukitoimia ja toimenpiteitä lapselle on myönnetty ja mille ajalle tilastointia varten.
+Tähän merkitään mitä tukitoimia ja toimenpiteitä lapselle on myönnetty ja mille ajalle tilastointia varten. Nämä voivat vaihdella kuntakohtaisesti.
 
 - Muut toimet:
 Tänne voi lisätä muita kuntakohtaisia tietoja tilastointia varten.
