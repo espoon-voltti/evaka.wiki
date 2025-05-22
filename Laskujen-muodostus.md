@@ -19,3 +19,9 @@ Muutoksia, jotka aiheuttavat oikaisulaskun, ovat kaikki laskuun vaikuttavat muut
 Oikaisulaskut muodostetaan oikaisuluonnos-tilassa. Oikaisulasku merkitään käsitellyksi valitsemalla oikaisun syy, kirjoittamalla mahdollinen muistiinpano, lisäämällä oikaisuun liittyvät liitteet (jos niitä on), ja painamalla merkitse siirretyksi -painiketta. Tämän jälkeen oikaisulasku se siirtyy siirretty-tilaan, ja alkuperäinen lasku siirtyy oikaistu-tilaan. Jos laskutusperusteisiin tulee tulevaisuudessa uusia muutoksia, myös siirretylle oikaisulaskulle voi muodostua uusi oikaisulasku saman prosessin mukaan.
 
 Oikaisulaskuja ei lähetetä laskutusjärjestelmään integraation kautta, vaan oikaisulaskut tulee käsitellä käsin. Suositeltavaa on hyvittää väärä lasku reskontrassa ja luoda kokonaan uusi lasku, mutta oikaisulaskut voi käsitellä myös luomalla asiakkaalla hyvitys/korotusrivejä, jolloin summan muutos otetaan huomioon seuraavissa laskuissa.
+
+## Laskutusprosessi
+
+Talous-roolin henkilö käsittelee maksu- ja arvopäätöksiä (kuntakohtaisia eroja voi olla), joista muodostuu laskutettavat tiedot. Varhaiskasvatusmaksuun vaikuttavat perhekoko, tulot sekä lapsen varhaiskasvatuksen palveluntarve.
+
+Talous-välilehdellä olevasta laskut-kohdasta käyttäjä voi tarkastella laskuja eri tiloissa (luonnos, siirretään manuaalisesti, siirretty, oikaisuluonnos, oikaistu). Laskuluonnokset voidaan siirtä joko massana tai yksitellen ja ne siirtyvät seuraavaan tilaan. Päämiehen laskuja voidaan tarkastella tarkemmin menemällä laskun tietoihin.
