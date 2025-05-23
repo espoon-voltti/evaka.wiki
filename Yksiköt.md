@@ -18,7 +18,10 @@ Ryhmät-välilehdellä voidaan tarkastella ja muokata ryhmiä sekä niissä olev
 
 Kun lapsi sijoitetaan yksikköön, tulee hänet myös ryhmittää haluttuun ryhmään. Ryhmittämättömät lapset näkyvät "Ryhmää odottavat lapset" listassa.
 
-Toimipisteen ryhmiä ja niiden tietoja voidaan tarkastella halutulla päivämäärällä ja ajankohtana. Ryhmien tietoja (ryhmän perustiedot, henkilökunnan määrä) voidaan muokata ja lapsia voidaan siirtää ryhmästä toiseen ryhmän toiminnoissa.
+Toimipisteen ryhmiä ja niiden tietoja voidaan tarkastella halutulla päivämäärällä ja ajankohtana. Ryhmien tietoja (ryhmän perustiedot, henkilökunnan määrä) voidaan muokata ja lapsia voidaan siirtää ryhmästä toiseen ryhmän toiminnoissa. Ryhmien täyttöaste määräytyy henkilökunnan määrän, lasten määrän ja kertoimen mukaan. Lapsen kertoimeen vaikuttaa tuen ja sijoitusmuodon kertoimet. Henkilökunnan määrä voi olla muutakin kuin kokonaisluku.
+
+<img width="448" alt="Ryhmät" src="https://github.com/user-attachments/assets/d5d6eead-747c-478c-a274-ed5585ef933c" />
+
 
 ## Hakuprosessi
 
