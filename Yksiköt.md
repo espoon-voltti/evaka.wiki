@@ -33,7 +33,8 @@ Hakuprosessissa voidaan tarkastella ja käsitellä seuraavia tietoja:
 - Yksikköön tulleet hakemukset ja niiden tilat
 - Siirtoa muualle hakevat lapset
 
-<img width="448" alt="Ryhmät" src="https://github.com/user-attachments/assets/83908261-43a8-46ba-a10c-2bf6a711a005" />
+<img width="452" alt="Hakemus" src="https://github.com/user-attachments/assets/9afb1d88-0180-4192-8d3e-911bb169d71e" />
+
 
 
 ## Yksikön tiedot
