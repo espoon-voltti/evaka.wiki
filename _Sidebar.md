@@ -3,7 +3,7 @@
 - [[eVaka|Home]]
 - [[Arkkitehtuuri|Arkkitehtuuri]]
 - [[Prosessikaaviot|Prosessikaaviot]]
-- Henkilökunnan eVaka:
+- [[Henkilökunnan eVaka]]
   - [[Hakemukset]]
   - [[Lapsen sivu|Lapsen sivu]]
   - [[Talous|Talous]]
