@@ -1,5 +1,8 @@
 Yksiköt-sivulla näkyy yksikön tietoja riippuen roolista, jolla eVakaa käyttää. Yksikkö voi olla esimerkiksi päiväkoti tai perhepäivähoitaja.
 
+<img width="454" alt="Yksikkö" src="https://github.com/user-attachments/assets/87a92217-7702-440f-930f-06e397c29938" />
+
+
 ## Kalenteri
 
 Yksikön kalenterissa näkyy yksikön kuluvan päivän käyttö- ja täyttöastetiedot. Näitä tietoja voi tarkastella koko yksikön tai ryhmäkohtaisesti valitsemalla suunnitelman tai toteuman. Tietoja voi tarkastella valitulla päivällä tai aikavälillä. Kalenteriin piirtyy graafi, joka kuvaa yksikön täyttö- ja käyttöasteita.
