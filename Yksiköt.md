@@ -33,6 +33,9 @@ Hakuprosessissa voidaan tarkastella ja käsitellä seuraavia tietoja:
 - Yksikköön tulleet hakemukset ja niiden tilat
 - Siirtoa muualle hakevat lapset
 
+<img width="448" alt="Ryhmät" src="https://github.com/user-attachments/assets/83908261-43a8-46ba-a10c-2bf6a711a005" />
+
+
 ## Yksikön tiedot
 
 Yksikön tiedoissa voi tarkastella ja tarvittaessa muokata (riippuen käyttäjäroolista) yksikön tietoja. Tiedot ovat mm.
