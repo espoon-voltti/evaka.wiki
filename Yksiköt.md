@@ -7,7 +7,9 @@ Yksiköt-sivulla näkyy yksikön tietoja riippuen roolista, jolla eVakaa käytt�
 
 Yksikön kalenterissa näkyy yksikön kuluvan päivän käyttö- ja täyttöastetiedot. Näitä tietoja voi tarkastella koko yksikön tai ryhmäkohtaisesti valitsemalla suunnitelman tai toteuman. Tietoja voi tarkastella valitulla päivällä tai aikavälillä. Kalenteriin piirtyy graafi, joka kuvaa yksikön täyttö- ja käyttöasteita.
 
-Kalenterista voidaa tarkastella myös viikko- tai kuukausitasolla ryhmien ja lasten merkintöjän liittyen läsnä- ja poissaoloihin.
+Kalenterista voidaa tarkastella myös viikko- tai kuukausitasolla ryhmien ja lasten merkintöjän liittyen läsnä- ja poissaoloihin. Ryhmäkalenterissa näkyy lapsikohtaisesti huoltajien tai henkilökunnan tekemät suunnitelmat lapsen varhaiskasvatuksen tarpeesta. Henkilökunta voi tarvittaessa muokata merkintöjä ja henkilökunnan tekemä merkintä yliajaa huoltajan tekemän merkinnän.
+<img width="440" alt="Ryhmäkalenteri" src="https://github.com/user-attachments/assets/41ecf448-c5d9-4f9d-85b1-b56cfe257407" />
+
 
 ## Ryhmät
 
