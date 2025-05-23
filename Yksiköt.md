@@ -42,5 +42,8 @@ Hakuprosessissa voidaan tarkastella ja käsitellä seuraavia tietoja:
 Yksikön tiedoissa voi tarkastella ja tarvittaessa muokata (riippuen käyttäjäroolista) yksikön tietoja. Tiedot ovat mm.
 
 - Yksilön luvitukset
-- Yksikön mobiililaitteet
+- Yksikön ryhmien mobiililaitteet
 
+Yksikön johtajan, varhaiskasvatuksen erityisopettajan ja varhaiskasvatussihteerin käyttöoikeudet asettaa pääkäyttäjä. Oikeudet voidaan asettaa toistaiseksi voimassa olevaksi tai määräajaksi. Yksikön johtaja voi antaa käyttöoikeudet oman yksikkönsä henkilökunnalle ja luvittaa henkilökunnan tarvittavaan/tarvittaviin ryhmiin kunnan prosessin mukaisesti.
+
+Ryhmän mobiililaitteen paritus tapahtuu yksikön johtajan roolin toimesta. Paritus tapahtuu ns. jaetulla salaisuudella, jossa mobiililaitteeseen asetetaan annettu url ja koodi. Koodi vahvistetaan tietokoneella parituksessa.
