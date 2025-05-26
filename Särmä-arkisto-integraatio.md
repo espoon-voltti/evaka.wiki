@@ -1,6 +1,6 @@
 ## Yleiskuvaus
 
-eVaka-järjestelmä voidaan asettaa arkistoimaan lapsen asiakirjoja Espoon Särmä-arkistoon. Ulkoiseen arkistoon siirrettäviä lapsen asiakirjoja ovat lomakepohjista täytetyt lomakkeet: Vasu (Varhaiskasvatussuunnitelma), Leops (Lapsen esiopetuksen oppimissuunnitelma) ja Hojks (Henkilökohtaisen opetuksen järjestämistä koskeva suunnitelma). Arkistoon vienti tapahtuu asynkronisesti taustapalvelun kautta. Arkistoitavat asiakirjat ovat PDF-muodossa ja niiden mukana lähetetään metadata XML-muodossa.
+eVaka-järjestelmä voidaan asettaa arkistoimaan lapsen asiakirjoja Espoon Särmä-arkistoon. Ulkoiseen arkistoon siirrettäviä lapsen asiakirjoja ovat lomakepohjista täytetyt pedagogiset asiakirjat: Vasu (Varhaiskasvatussuunnitelma), Leops (Lapsen esiopetuksen oppimissuunnitelma), ja Hojks (Henkilökohtaisen opetuksen järjestämistä koskeva suunnitelma) sekä pedagoginen arvio ja selvitys. Arkistoon vienti tapahtuu asynkronisesti taustapalvelun kautta. Arkistoitavat asiakirjat ovat PDF-muodossa ja niiden mukana lähetetään metadata XML-muodossa.
 
 ## Arkistointi käyttöliittymässä
 
@@ -8,15 +8,20 @@ Asiakirjan ulkoiseen arkistointiin voi vaikuttaa dokumenttipohjan luonnin ja muo
 - Prosessitunnus (processDefinitionNumber)
 - Arkistointiaika kuukausissa (archiveDurationMonths) 
 - Asiakirja arkistoitavissa ulkoiseen arkistoon (archiveExternally)
+<img width="456" alt="image" src="https://github.com/user-attachments/assets/aa32f4fc-0bec-45db-99c3-adc60b6b1d33" />
 
-Kun dokumenttipohja on luotu "Siirrettävä ulkoiseen arkistoon ennen poistoa" -asetuksella, sillä luodut asiakirjat arkistoidaan Särmä-arkistoon ennen niiden poistamista järjestelmästä.
+
+Kun lomakepohja on luotu "Siirrettävä ulkoiseen arkistoon ennen poistoa" -asetuksella, sillä luodut asiakirjat arkistoidaan Särmä-arkistoon ennen niiden poistamista järjestelmästä.
 
 Työntekijäkäyttöliittymässä arkistointitoiminto näkyy asiakirjan lukutilassa "Arkistoi"-painikkeena, kun:
 1. Front-endin feature flag `archiveIntegrationEnabled` on asetettu käyttöön
 2. Käyttäjällä on oikeus arkistoida kyseinen asiakirja (`ARCHIVE`-oikeus)
 3. Asiakirjaa ei ole jo arkistoitu
+4. Asiakirja on merkattu ulkoisesti arkistoitavaksi
 
 Arkistointipainikkeen kautta asiakirja merkitään arkistoitavaksi, minkä jälkeen arkistointi tapahtuu asynkronisesti taustaprosessina.
+
+<img width="1581" alt="image" src="https://github.com/user-attachments/assets/2ac10c65-af38-4c0b-97a4-bf4260bf0ba2" />
 
 ## Java-luokkien generointi Särmä-skeemasta
 
@@ -52,9 +57,10 @@ Metatiedot sisältävät mm. seuraavat tiedot:
 - Asiakirjan tyyppi ja kieli
 - Lapsen nimi, henkilötunnus ja syntymäaika
 - Asiakirjan salassapitosäännöt ja -aika: Poimitaan lomakepohjan tiedoista
-- Asiakirjan luontiaika ja -järjestelmä
+- Asiakirjan luonti- ja valmistumisaika: poimitaan asiakirjan created aikaleimasta sekä prosessihistorian valmistumismerkinnästä
 - Prosessitunnus: Poimitaan lomakepohjan tiedoista
-- Asiakirjan käsittelijät: Poimitaan [tilahistoriasta](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit%2C-metatiedot-ja-arkistointi) 
+- Asiakirjan käsittelijät: Poimitaan [tilahistoriasta](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit%2C-metatiedot-ja-arkistointi)
+
 
 Metadatan XML-muuntamiseen käytetään JAXB työkaluja: `marshalMetadata`-funktio käyttää `JAXBContext`ia muuttamaan Java-objektit XML-muotoon. Tässä hyödynnetään sarmamodel-moduulissa generoituja luokkia, kuten `RecordMetadataInstance`, `StandardMetadataType`, `PolicyConfiguration`, jne.
 
@@ -107,6 +113,12 @@ Vastauksen käsittelyssä tarkistetaan tilakoodi ja poimitaan instance_id lokitu
 
 ## Konfigurointi
 
+Särmä integraatio otetaan käyttöön eVaka servicen ympäristömuuttujalla:
+
+| Ympäristömuuttuja | Kuvaus |
+| ----------------- | ------ |
+| `evaka.särmä_enabled` | Onko Särmä-integraatio käytössä (true/false) |
+
 Särmä-integraatio konfiguroidaan seuraavien ympäristömuuttujien avulla:
 
 | Ympäristömuuttuja | Kuvaus | Pakollinen |
@@ -116,19 +128,9 @@ Särmä-integraatio konfiguroidaan seuraavien ympäristömuuttujien avulla:
 | `evaka.integration.sarma.user_id` | Käyttäjätunnus Särmä-palveluun | Kyllä |
 | `evaka.integration.sarma.user_role` | Käyttäjärooli Särmä-palveluun | Kyllä |
 
-Lisäksi integraation käyttöönotto edellyttää seuraavan asetuksen asettamista Evakan konfiguraatiossa:
-
-| Ympäristömuuttuja | Kuvaus | Pakollinen |
-| ----------------- | ------ | ---------- |
-| `evaka.särmä_enabled` | Onko Särmä-integraatio käytössä (true/false) | Kyllä |
-
-Kun `evaka.särmä_enabled` on `true`, järjestelmä käsittelee asiakirjoja, joiden dokumenttipohjassa on `archiveExternally`-asetus päällä, lähettämällä ne Särmä-arkistojärjestelmään ennen niiden poistamista.
-
 ### Feature Flag
 
-Frontendissä arkistointiominaisuus otetaan käyttöön asettamalla feature flag `archiveIntegrationEnabled` päälle. Tämä flag kontrolloi arkistointipainikkeen näkyvyyttä käyttöliittymässä. Flag määritellään kunkin asennetun ympäristön `featureFlags.tsx`-tiedostossa. 
-
-Huomaa, että pelkän frontendin feature flagin asettaminen ei riitä, vaan myös backend-konfiguraation (`evaka.särmä_enabled`) tulee olla päällä, jotta arkistoinnin voi tehdä käyttöliittymästä.
+Frontendissä arkistointiominaisuus otetaan käyttöön asettamalla feature flag `archiveIntegrationEnabled` päälle. Tämä flag kontrolloi arkistointipainikkeen näkyvyyttä käyttöliittymässä.
 
 ## Virhetilanteet
 
