@@ -27,7 +27,7 @@
 - Molemmilla sekä huoltajalla että lapsella on henkilötunnus, mutta DVV ei ole vielä vahvistanut lapsen huoltajuutta
 - Huoltajalla ei ole suomalaisia pankkitunnuksia
 
-- Kyseisissä tapauksissa tulee yllämainitut asiat hoitaa evakan ulkopuolella kunnassa sovittujen prosessien mukaan.
+- Mikäli huoltaja ei voi kirjautua eVakaan, hän ei näe mitään eVakassa. Kyseisissä tapauksissa tulee yllämainitut asiat hoitaa evakan ulkopuolella kunnassa sovittujen prosessien mukaan.
 
 
 
