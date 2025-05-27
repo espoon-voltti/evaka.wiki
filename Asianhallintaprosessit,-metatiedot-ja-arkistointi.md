@@ -19,6 +19,7 @@ Jokaiselle tehtävälle tallennetaan myös karkea tilahistoria. Mahdolliset tila
 * `PREPARATION`: Asian valmistelu
 * `DECIDING`: Päätöksenteko
 * `COMPLETED`: Toimeenpano / Päättäminen / Sulkeminen
+
 Näiden tilojen välillä liikutaan järjestyksessä ja pääsääntöisesti vain eteenpäin (lineaarinen tilakone). Tilat 1 ja 4 ovat pakollisia, tilat 2 ja 3 ovat käytössä vain osassa prosesseja. Kun tilaan siirrytään kirjataan ylös ajanhetki ja siirtymän aiheuttanut käyttäjä, joka voi olla myös järjestelmä. Samaan tilaan ei mennä kahta kertaa, vaan ainoastaan ensimmäinen kerta kirjataan ylös.
 
 ## Prosessien määrittelyt
