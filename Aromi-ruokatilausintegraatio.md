@@ -11,7 +11,7 @@ Aromin vastaanottava pää lukee lähetetyt läsnäolotiedot sisään järjestel
 
 #### Vastuuyksikkökoodi
 
-Aromi-ruokapalvelun piirissä toimivat eVakan ryhmät merkitään Aromista toimitetuilla vastuuyksikkökoodeilla. Tämä mahdollistaa tarkemman ruoan toimituspaikan jäsentelyn Aromin puolella eVakan ryhmän lapsille. Vastuuyksikkökoodi toimii myös läsnäoloennusteen poiminnan peruskriteerinä. Ennustetta laadittaessa tarkastellaan kaikkia lapsia, joilla on ryhmä- tai varasijoitus johonkin ryhmään, jolle on asetettu vastuuyksikkökoodi. Koodien syöttäminen tehdään pääkäyttäjäyhteistyönä manuaalisesti eVakan käyttöliittymän kautta.
+Aromi-ruokapalvelun piirissä toimivat eVakan ryhmät merkitään Aromista toimitetuilla vastuuyksikkökoodeilla. Tämä mahdollistaa tarkemman ruoan toimituspaikan jäsentelyn Aromin puolella eVakan ryhmän lapsille. Vastuuyksikkökoodi toimii myös läsnäoloennusteen poiminnan peruskriteerinä. Ennustetta laadittaessa tarkastellaan kaikkia lapsia, joilla on ryhmä- tai varasijoitus johonkin ryhmään, jolle on asetettu vastuuyksikkökoodi. Koodien syöttäminen tehdään pääkäyttäjäyhteistyönä manuaalisesti eVakan käyttöliittymän kautta. Syötetystä vastuuyksikkökoodin alusta ja lopusta poistetaan tallennuksen yhteydessä ylimääräiset välilyönnit arvojen syöttämisen vikasietoisuuden parantamiseksi.
 
 #### Erikoisruokavaliolasten yhdistäminen eVaka tunnuksella
 
@@ -57,11 +57,13 @@ CSV:n kentät ja mahdolliset kiinteät arvot:
 
 #### Läsnäoloennusteen muodostaminen
 
-eVakan ajastettu ajo `sendAromiOrders` käynnistää läsnäolotietojen keräämisen CSV-tiedoston muodostamista varten. Läsnäolojen kerääminen tehdään aina jollekin ulkoapäin ilmoitetulle ajanjaksolle. Oletuksena ajastetun ajon ajanjakso on `[(keräyspäivä + 3), (keräyspäivä + 21)]`, mutta kuitenkin niin, että jakson alkupäivä on aikaisintaan `22.4.2025`. Mikäli tällä logiikalla ei saada pääteltyä ehjää keräysjaksoa, ajo keskeytetään. 
+eVakan ajastettu ajo `sendAromiOrders` käynnistää läsnäolotietojen keräämisen CSV-tiedoston muodostamista varten. Läsnäolojen kerääminen tehdään aina jollekin ulkoapäin ilmoitetulle ajanjaksolle. Oletuksena ajastetun ajon ajanjakso on `[(keräyspäivä + 3), (keräyspäivä + 21)]`, mutta kuitenkin niin, että jakson alkupäivä on aikaisintaan `19.5.2025`. Mikäli tällä logiikalla ei saada pääteltyä ehjää keräysjaksoa, ajo keskeytetään. 
 
 Läsnäolotietoja kerätään käyttäen samoja perusteita, kuin eVakan muissakin läsnäoloa ennustavissa raporteissa ja integraatioissa, mutta koodipohja ja keräyslogiikka on irrallaan muusta toiminnallisuudesta. Kerääminen tarkistaa jokaisen jakson päivän vastuuyksikkökoodillisten ryhmien paikallaolevat lapset ja muodostaa kunkin lapsen päivittäisestä läsnäolojaksosta uuden rivin CSV-tiedostoon.
 
-Rivi syntyy ensisijaisesti eVakasta löytyvästä varauksesta sen keston mukaisesti, mutta myös toissijaisesti oletettavan läsnäolon tapauksessa koko päivän mitalle. Lapsi oletetaan läsnäolevaksi, mikäli (vara)sijoitusyksikkö järjestää kyseisenä päivänä lapsen palveluntarpeen mukaista toimintaa, eikä lapsi ole merkitty poissaolevaksi. Epäjatkuvan varauksen tilanteessa muodostetaan kullekin jakson osalle oma rivinsä.
+Rivi syntyy ensisijaisesti eVakasta löytyvästä varauksesta sen keston mukaisesti, mutta myös toissijaisesti oletettavan läsnäolon tapauksessa joko koko päivän mitalle, mikäli lapsella on vuorhoitoon oikeuttava palveluntarve tai aikavälille `00:00 - 17:00` jos vuorohoitoon ei ole oikeutusta. Lapsi oletetaan läsnäolevaksi, mikäli (vara)sijoitusyksikkö järjestää kyseisenä päivänä lapsen palveluntarpeen mukaista toimintaa, eikä lapsi ole merkitty poissaolevaksi. Epäjatkuvan varauksen tilanteessa muodostetaan kullekin jakson osalle oma rivinsä.
+
+Poikkeuksena varauksen mukaisille ajoille, lapsen lisätietoissa olevan `Syö aamiaista` merkinnän ollessa negatiivinen, lapsen varauksista poistetaan ennen klo 10:00 olevat osat. Näin ehkäistään turhien aamiaisten tilaaminen lapsille, joille aamiaistarve on kytketty pois päältä.
 
 Vastaanottava pää ei käsittele tyhjiä aineistoja, joten mikäli eVakan ennusteeseen ei synny yhtään riviä, keskeytetään ajo ennen CSV:n muodostusta.
 
