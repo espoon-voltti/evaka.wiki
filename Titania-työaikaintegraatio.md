@@ -8,7 +8,11 @@ Henkilökunnan työvuorosuunnitelmat siirretään eVakasta Titaniaan manuaalises
 
 Syykoodit ovat seuraavat:
 
-
+- Läsnä - lasketaan käyttöasteeseen
+- Ylityö - lasketaan käyttöasteeseen
+- Perusteltu muutos - lasketaan käyttöasteeseen
+- Työasia - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa
+- Koulutus - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa
 
 ## Virheraportti
 
