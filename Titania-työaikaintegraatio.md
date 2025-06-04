@@ -4,7 +4,7 @@ Työaikaintegraatio on toteutettu kaksisuuntaisen integraation tarjoavana rajapi
 
 ## Työaikakirjaukset
 
-Henkilökunnan työvuorosuunnitelmat siirretään eVakasta Titaniaan manuaalisesti työvuorosuunnittelijan toimesta. Työvuorosuunnitelmat näkyvät eVakan selaimessa henkilökunta-sivulla henkilön ylärivillä. Työvuorosuunnitelmaa ei voi muokata eVakassa. Työntekijän kirjautuessa ryhmään, eVaka aloittaa luomaan työtoteumaa. Mikäli sisään- tai uloskirjautumisessa on yli 5 minuutin poikkeama, eVaka kysyy syykoodia poikkemalle.
+Henkilökunnan työvuorosuunnitelmat siirretään eVakasta Titaniaan manuaalisesti työvuorosuunnittelijan toimesta. Työvuorosuunnitelmat näkyvät eVakan selaimessa henkilökunta-sivulla henkilön ylärivillä. Työvuorosuunnitelmaa ei voi muokata eVakassa. Työntekijän kirjautuessa ryhmään, eVaka aloittaa luomaan työtoteumaa. Mikäli sisään- tai uloskirjautumisessa on yli 5 minuutin poikkeama, eVaka kysyy syykoodia poikkemalle. Kunnilla voi olla erilaisia käytänteitä liittyen itse Titanian käyttöön.
 
 Syykoodit ovat seuraavat:
 
@@ -13,6 +13,8 @@ Syykoodit ovat seuraavat:
 - Perusteltu muutos - lasketaan käyttöasteeseen
 - Työasia - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa
 - Koulutus - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa
+
+Työaikaleimaukset haetaan eVakasta Titaniaan manuaalisesti Titanian toiminnanohjausliittymästä.
 
 ## Virheraportti
 
