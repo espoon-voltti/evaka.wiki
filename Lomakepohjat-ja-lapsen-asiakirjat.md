@@ -35,6 +35,8 @@ Tilat: Luonnos, Valmis
 
 Tilat: Luonnos, Täytettävänä huoltajalla, Valmis
 
+Kuntalaisen lomake avataan henkilöstön toimesta, jonka huoltaja voi täyttää vahvasti tunnistautuen ja lähettää takaisin henkilöstölle. Kyseisiä lomakkeita voivat olla esimerkiksi: medialupalomake ja varhaiskasvatuksen aloituskeskustelulomake.
+
 _TODO_
 
 ## Muu päätös (toteutus kesken!)
