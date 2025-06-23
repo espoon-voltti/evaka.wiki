@@ -81,7 +81,7 @@ Jos lapsi on sijoitettuna tänä päivänä muuhun yksikköön kuin mihin päät
 
 ## Katkaisu uutta korvaavaa päätöstä tehtäessä
 
-Jos lapselle hyväksytään uusi samanlainen päätös, täytyy edeltävä asettaa päättymään. Jos molemmat on tehty täsmälleen samalla lomakepohjalla, voidaan tämä tunnistaa automaattisesti. On kuitenkin mahdollista, että samaan päätöstyyppiin liittyen on otettu käyttöön uusi lomakepohja, jolloin esimerkiksi uuden esiopetuksen tuen päätöksen kuuluisi päättää aiempi esiopetuksen tuen päätös, mutta järjestelmän näkökulmasta nämä ovat toisistaan eroavia lomakepohjia eikä niiden tosiasiallinen toisiinsa liittyminen ole tiedossa. Siksi käyttäjän on voitava myös valita mitä aiempia päätöksiä katkaistaan.
+Jos lapselle hyväksytään uusi samanlainen päätös, täytyy edeltävä asettaa päättymään. Jos molemmat on tehty täsmälleen samalla lomakepohjalla, voidaan tämä tunnistaa automaattisesti. On kuitenkin mahdollista, että samaan päätöstyyppiin liittyen on otettu käyttöön uusi lomakepohja, jolloin esimerkiksi uuden esiopetuksen tuen päätöksen kuuluisi päättää aiempi esiopetuksen tuen päätös, mutta järjestelmän näkökulmasta nämä ovat toisistaan eroavia lomakepohjia eikä niiden tosiasiallinen toisiinsa liittyminen ole tiedossa. Siksi käyttäjän on voitava myös manuaalisesti valita mitä aiempia päätöksiä katkaistaan.
 
 Jos päätöstä hyväksyttäessä sen voimassaolon alkupäivänä on jo voimassa edeltäviä päätöksiä, näytetään käyttäjälle dialogi, jossa kysytään monivalintalistan muodossa, mitkä aiemmista päätöksistä nyt tehtävä päätös korvaa. Jos joku edeltävistä päätöksistä on tehty samalla lomakepohjalla, valitaan se automaattisesti eikä raksia voi poistaa.
 
