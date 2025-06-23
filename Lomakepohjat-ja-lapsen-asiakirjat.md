@@ -65,7 +65,7 @@ Lomakkeita ei voi muokata yhtä aikaa. Kun käyttäjä avaa lomakkeen muokkausti
 
 # Päätösten voimassaolon katkaisu (specsi, odottaa toteutusta)
 
-Päätöstyyppisillä lomakkeilla on voimassaoloaika. Päätöstä hyväksyttäessä päättymisajan voi asettaa tai jättää toistaiseksi voimassa olevaksi. Joka tapauksessa tietyissä tapauksissa esim sijoituksen muuttuessa päätöksen voimassaolo päättyy jo aiemmin. Suurin osa näistä voidaan automatisoida.
+Päätöstyyppisillä lomakkeilla on voimassaoloaika. Päätöstä hyväksyttäessä päättymisajan voi asettaa tai jättää toistaiseksi voimassa olevaksi. Tietyissä tapauksissa esim sijoituksen muuttuessa päätöksen voimassaolo päättyy kuitenkin jo aiemmin.
 
 ## Automaattikatkaisu yöllisessä ajossa
 
