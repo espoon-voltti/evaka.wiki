@@ -85,7 +85,7 @@ Jos lapselle hyväksytään uusi samanlainen päätös, täytyy edeltävä asett
 
 Jos päätöstä hyväksyttäessä sen voimassaolon alkupäivänä on jo voimassa edeltäviä päätöksiä, näytetään käyttäjälle dialogi, jossa kysytään monivalintalistan muodossa, mitkä aiemmista päätöksistä nyt tehtävä päätös korvaa. Jos joku edeltävistä päätöksistä on tehty samalla lomakepohjalla, valitaan se automaattisesti eikä raksia voi poistaa.
 
-<insert kuva>
+_insert kuva_
 
 Mietittäviä nurkkatapauksia: Yllä kuvattu logiikka toiminee hyvin jos päätöksiä tehdään tyypilliseen tapaan kronologisessa järjestyksessä. Jos sen sijaan uusi päätös asetetaan alkamaan aiemmin kuin joku aiemmin luotu tulevaisuudessa alkava päätös, voi tästä seurata hankaliakin erikoistapauksia, eikä esimerkiksi sen takaaminen ole välttämättä mahdollista, ettei (implisiittisesti) samanlaisia päätöksiä voi olla voimassa yhtä aikaa. Voisi myös miettiä pitäisikö (pääkäyttäjän?) voida muokata päätösten loppupäiviä käsin, jotta ne voi korjata mikäli esim käyttäjä unohtaa raksia päätöksen jonka pitäisi korvautua uudella.
 
