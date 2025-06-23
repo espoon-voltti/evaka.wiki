@@ -71,7 +71,7 @@ Päätöstyyppisillä lomakkeilla on voimassaoloaika. Päätöstä hyväksyttäe
 
 Yöllisessä ajossa keskiyön jälkeen tunnistetaan voimassa olevat päätökset, joiden ei enää kuuluisi olla voimassa ja asetetaan niille päättymispäiväksi eilinen päivä. Katkaisu perustuu seuraaviin sääntöihin.
 
-### Sääntö 1: sijoituksen on oltava voimassa ja sijoitusmuodon on oktava yhteensopiva lomakepohjan kanssa
+### Sääntö 1: sijoituksen on oltava voimassa ja sijoitusmuodon on oltava yhteensopiva lomakepohjan kanssa
 
 Jos lapsella ei ole tänä päivänä enää sijoitusta tai uusi sijoitus on tyypiltään sellainen, jossa päätöksen lomakepohja ei ole käytössä, katkaistaan päätös.
 
