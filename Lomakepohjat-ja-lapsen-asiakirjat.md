@@ -83,9 +83,9 @@ Jos lapsi on sijoitettuna tänä päivänä muuhun yksikköön kuin mihin päät
 
 Jos lapselle hyväksytään uusi samanlainen päätös, täytyy edeltävä asettaa päättymään. Jos molemmat on tehty täsmälleen samalla lomakepohjalla, voidaan tämä tunnistaa automaattisesti. On kuitenkin mahdollista, että samaan päätöstyyppiin liittyen on otettu käyttöön uusi lomakepohja, jolloin esimerkiksi uuden esiopetuksen tuen päätöksen kuuluisi päättää aiempi esiopetuksen tuen päätös, mutta järjestelmän näkökulmasta nämä ovat toisistaan eroavia lomakepohjia eikä niiden tosiasiallinen toisiinsa liittyminen ole tiedossa. Siksi käyttäjän on voitava myös manuaalisesti valita mitä aiempia päätöksiä katkaistaan.
 
-Jos päätöstä hyväksyttäessä sen voimassaolon alkupäivänä on jo voimassa edeltäviä päätöksiä, näytetään käyttäjälle dialogi, jossa kysytään monivalintalistan muodossa, mitkä aiemmista päätöksistä nyt tehtävä päätös korvaa. Jos joku edeltävistä päätöksistä on tehty samalla lomakepohjalla, valitaan se automaattisesti eikä raksia voi poistaa.
+Jos päätöstä hyväksyttäessä sen voimassaolon alkupäivänä on jo voimassa edeltäviä päätöksiä, näytetään käyttäjälle normaalin vahvistusdialogin sijaan toinen dialogi, jossa kysytään mitkä aiemmista päätöksistä nyt tehtävä päätös korvaa. Jos joku edeltävistä päätöksistä on tehty samalla lomakepohjalla, valitaan se automaattisesti eikä valintaa voi sen osalta muuttaa.
 
-_insert kuva_
+![image](https://github.com/user-attachments/assets/0c89ae27-2cf6-4f78-a069-798004de3b37)
 
 Mietittäviä nurkkatapauksia: Yllä kuvattu logiikka toiminee hyvin jos päätöksiä tehdään tyypilliseen tapaan kronologisessa järjestyksessä. Jos sen sijaan uusi päätös asetetaan alkamaan aiemmin kuin joku aiemmin luotu tulevaisuudessa alkava päätös, voi tästä seurata hankaliakin erikoistapauksia, eikä esimerkiksi sen takaaminen ole välttämättä mahdollista, ettei (implisiittisesti) samanlaisia päätöksiä voi olla voimassa yhtä aikaa. Voisi myös miettiä pitäisikö (pääkäyttäjän?) voida muokata päätösten loppupäiviä käsin, jotta ne voi korjata mikäli esim käyttäjä unohtaa raksia päätöksen jonka pitäisi korvautua uudella.
 
