@@ -39,7 +39,7 @@ Kuntalaisen lomake avataan henkilöstön toimesta, jonka huoltaja voi täyttää
 
 _TODO_
 
-## Muu päätös
+## Muu päätös (nimi muuttuu Päätösasiakirja)
 
 Tilat: Luonnos, Päätösesitys, Valmis (hyväksytty/hylätty/mitätöity)
 
