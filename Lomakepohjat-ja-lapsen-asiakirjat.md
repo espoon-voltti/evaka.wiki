@@ -77,7 +77,7 @@ Jos lapsella ei ole tänä päivänä enää sijoitusta tai uusi sijoitus on tyy
 
 ### Sääntö 2: lapsi on edelleen sijoitettuna samaan yksikköön 
 
-Jos lapsi on sijoitettuna tänä päivänä muuhun yksikköön kuin mihin päätös tehtiin, katkaistaan päätös. Vertailussa käytetään yksikön nimeä, jotta päätös ei katkea tapauksissa, joissa perustetaan teknisesti uusi yksikkö esimerkiksi aukioloaikojen muuttuessa, mutta lapsi ei todellisesti vaihda yksikköä. Kun päätös hyväksytään, tallennetaan siihen tätä varten lapsen yksikkö voimassaolon alkupäivänä. (Huom: tätäkään ei ole vielä toteutettu. Lisäksi päätöstä hyväksyttäessä voisi olla hyvä validoida, että myös asetettuna voimassaolon alkupäivänä lapsella on lomakepohjan kanssa yhteensopiva sijoitus. Nykyään tämä validoidaan vain luonnoksen avaamispäivän osalta.)
+Jos lapsi on sijoitettuna tänä päivänä muuhun yksikköön kuin mihin päätös tehtiin, katkaistaan päätös. Vertailussa käytetään yksikön nimeä, jotta päätös ei katkea tapauksissa, joissa perustetaan teknisesti uusi yksikkö esimerkiksi aukioloaikojen muuttuessa, mutta lapsi ei todellisesti vaihda yksikköä. Kun päätös hyväksytään, tallennetaan siihen tätä varten lapsen yksikkö voimassaolon alkupäivänä.
 
 ## Katkaisu uutta korvaavaa päätöstä tehtäessä (specsi, odottaa toteutusta)
 
@@ -87,4 +87,10 @@ Jos päätöstä hyväksyttäessä sen voimassaolon alkupäivänä on jo voimass
 
 ![image](https://github.com/user-attachments/assets/0c89ae27-2cf6-4f78-a069-798004de3b37)
 
-Mietittäviä nurkkatapauksia: Yllä kuvattu logiikka toiminee hyvin jos päätöksiä tehdään tyypilliseen tapaan kronologisessa järjestyksessä. Jos sen sijaan uusi päätös asetetaan alkamaan aiemmin kuin joku aiemmin luotu tulevaisuudessa alkava päätös, voi tästä seurata hankaliakin erikoistapauksia, eikä esimerkiksi sen takaaminen ole välttämättä mahdollista, ettei (implisiittisesti) samanlaisia päätöksiä voi olla voimassa yhtä aikaa. Voisi myös miettiä pitäisikö (pääkäyttäjän?) voida muokata päätösten loppupäiviä käsin, jotta ne voi korjata mikäli esim käyttäjä unohtaa raksia päätöksen jonka pitäisi korvautua uudella.
+### Mietittäviä nurkkatapauksia
+
+Yllä kuvattu logiikka toiminee hyvin jos päätöksiä tehdään tyypilliseen tapaan kronologisessa järjestyksessä. Jos sen sijaan uusi päätös asetetaan alkamaan aiemmin kuin joku aiemmin luotu tulevaisuudessa alkava päätös, voi tästä seurata hankaliakin erikoistapauksia, eikä esimerkiksi sen takaaminen ole välttämättä mahdollista, ettei (implisiittisesti) samanlaisia päätöksiä voi olla voimassa yhtä aikaa. 
+
+Pitäisikö (pääkäyttäjän?) voida muokata päätösten loppupäiviä käsin, jotta ne voi korjata mikäli esim käyttäjä unohtaa raksia päätöksen jonka pitäisi korvautua uudella?
+
+Pitäisikö päätöstä hyväksyttäessä validoida, että myös asetettuna voimassaolon alkupäivänä lapsella on lomakepohjan kanssa yhteensopiva sijoitus? Nykyään tämä validoidaan vain luonnoksen avaamispäivän osalta.
