@@ -28,9 +28,9 @@ Toiminto on oletuksena käytettävissä pääkäyttäjän roolilla.
 
 ### Toimintaan vaikuttavat muuttujat
 
-Hakemukseen asetettava **palveluntarve** voidaan määrittää ympäristömuuttujalla. Palveluntarpeen olemassaolo määrittää myös muodostettavien hakemusten tyypin; puuttuva palveluntarve muodostaa pelkästään esiopetushakemuksia, määritelty palveluntarve muodostaa esiopetus + liittyvä varhaiskasvatus hakemuksia.
+Palveluntarve: Hakemukseen asetettava palveluntarve voidaan määrittää ympäristömuuttujalla. Palveluntarpeen olemassaolo määrittää myös muodostettavien hakemusten tyypin; puuttuva palveluntarve muodostaa pelkästään esiopetushakemuksia, määritelty palveluntarve muodostaa esiopetus + liittyvä varhaiskasvatus hakemuksia.
 
-Hakemuksen **tavoitetila** voidaan määrittää käyttöliittymän ominaisuulipulla. Tavoitetila määrittää myös sähköpostiherätteen käyttäytymisen; sähköpostiheräte luodusta hakemuksesta lähetetään ainoastaan, jos huoltajaa pyydetään hyväksymään esiopetuspaikkaehdotus. Kaikkia hakemuksen tilasiirtymiä ei ole automatisoitu, joten liian pitkälle asetettu tavoitetila aiheuttaa poikkeuksen puuttuvasta toteutuksesta. Lipun oletusarvo on `vahvistettavana huoltajalla`.
+Tavoitetila: Hakemuksen tavoitetila voidaan määrittää käyttöliittymän ominaisuulipulla. Tavoitetila määrittää myös sähköpostiherätteen käyttäytymisen; sähköpostiheräte luodusta hakemuksesta lähetetään ainoastaan, jos huoltajaa pyydetään hyväksymään esiopetuspaikkaehdotus. Kaikkia hakemuksen tilasiirtymiä ei ole automatisoitu, joten liian pitkälle asetettu tavoitetila aiheuttaa poikkeuksen puuttuvasta toteutuksesta. Lipun oletusarvo on `vahvistettavana huoltajalla`.
 
 ## Kuntakohtaisia huomioita
 
