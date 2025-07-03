@@ -31,7 +31,7 @@ Poissaoloja voi merkitä myös lukkiutuneelle ajalle, mutta ei menneisyyteen (pl
 
 ### Loma-ajan vaikutus kuntalaisen tekemiin merkintöihin
 
-Pääkäyttäjä voi luoda eVakaan loma-aikoja, jotka rajoittavat kuntalaisten mahdollisuuksia merkitä varauksia ja poissaoloja. Loma-aikaan liittyy kyselyaikaväli, jolloin varauksia voi tehdä, ja jolloin kuntalaiselle näytetään kehotus tehdä loma-ajan varaukset. Ideana on, että toiminnassa saadaan riittävästi etukäteen tietoon kuntalaisten läsnä- ja poissaolopäivät kapasiteetin varmistamiseksi esim. syys- tai joululomalla.
+Pääkäyttäjä voi luoda eVakaan loma-aikoja, jotka rajoittavat kuntalaisten mahdollisuuksia merkitä varauksia ja poissaoloja. Loma-aikaan liittyy kyselyaikaväli, jolloin varauksia voi tehdä, ja jolloin kuntalaiselle näytetään kehotus tehdä loma-ajan varaukset. Ideana on, että toiminnassa saadaan riittävästi etukäteen tietoon kuntalaisten läsnä- ja poissaolopäivät kapasiteetin varmistamiseksi esim. syys- tai joululomalla. Seuraavan toimintakauden loma-ajat tulee tallentaa eVakaan aina kesäkuun aikana, mikäli kuntalaisten mahdollisuuksia merkitä varauksia ja poissaoloja loma-ajoille halutaan rajoittaa. Tämä siksi, että kuntalaiselle avautuu seuraava toimintakausi varattavaksi aina 1.7 alkaen. 
 
 Ennen kyselyn aukeamista kuntalaiset eivät voi tehdä loma-ajalle mitään merkintöjä. Kyselyn auettua kuntalaiset voivat luoda lapsille vain läsnä-merkintöjä ilman kellonaikoja sekä poissa-merkintöjä. Kyselyn sulkeuduttua kuntalainen voi muuttaa läsnä-merkintöjä merkinnöiksi joissa on tarkat saapumis- ja lähtemisajat. Läsnä-päiviä voi myös muuttaa poissaolopäiviksi, mutta poissaoloja ei voi enää muuttaa varauksiksi (henkilökunta voi muuttaa poissaolon varaukseksi).
 
@@ -58,7 +58,7 @@ Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko me
 - Maksullisen toiminnan (BILLABLE) poissaoloa ei voi merkitä
 - Esiopetuskauden ulkopuolella ja opetustaukojen aikana poissaoloja ei merkitä
 
-### Esiopetus ja liittyvä varhaiskasvatus / Esiopetuksen kerho
+### Esiopetus ja liittyvä/täydentävä varhaiskasvatus 
 
 - Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä esiopetusaikana (oletus 9-13) alle 60 min
 - Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min ennen esiopetusaikaa ja alle 15 min sen jälkeen
@@ -76,7 +76,7 @@ Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko me
 - Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min ennen opetusaikaa ja alle 15 min sen jälkeen
 - Esiopetuskauden ulkopuolella ja opetustaukojen aikana käytetään samaa logiikkaa kuin varhaiskasvatussijoituksella
 
-### Varhaiskasvatus / Osapäiväinen varhaiskasvatus / Tilapäinen kokopäiväinen varhaiskasvatus / Tilapäinen osapäiväinen varhaiskasvatus / Esiopetukseen liittyvä varhaiskasvatus (ilman esiopetusta) / Valmistavaan opetukseen liittyvä varhaiskasvatus (ilman valmistavaan opetusta)
+### Varhaiskasvatus / Osapäiväinen varhaiskasvatus / Tilapäinen kokopäiväinen varhaiskasvatus / Tilapäinen osapäiväinen varhaiskasvatus / Esiopetukseen liittyvä/täydentävä varhaiskasvatus (ilman esiopetusta) / Valmistavaan opetukseen liittyvä varhaiskasvatus (ilman valmistavaan opetusta)
 
 - Maksuttoman toiminnan (NONBILLABLE) poissaoloa ei voi merkitä
 - Maksullisen toiminnan (BILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min
@@ -90,6 +90,7 @@ Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko me
 
 - Maksuttoman toiminnan (NONBILLABLE) poissaolo merkitään, jos lapsi on läsnä alle 15 min
 - Maksullisen toiminnan (BILLABLE) poissaoloa ei voi merkitä
+- Käytössä vain Tampereella. eVakasta ei lähde laskua asiakkaalle, vaan asiakasta laskutetaan eri järjestelmän kautta. 
 
 ### Kerho
 
