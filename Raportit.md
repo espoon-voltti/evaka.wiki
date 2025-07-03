@@ -40,20 +40,20 @@ Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääk
 
 - Talous, Palveluohjaus, Yksikön johtaja, Hallinto
 
-Yksiköiden johtajan vastuulla. Espoossa Talous käyttää tätä ja pääkäyttäjät muistuttavat yksiköitä. Turussa yksiköiden johtajat käyttävät ja pääkäyttäjät muistuttavat tarvittaessa.
+Yksiköiden johtajan vastuulla. Espoossa Talous käyttää tätä ja pääkäyttäjät muistuttavat yksiköitä. Turussa yksiköiden johtajat käyttävät ja pääkäyttäjät muistuttavat tarvittaessa. Tampereella yksikön johtajien vastuulla ja tarvittaessa asiakasmaksutiimi muistuttaa puuttuvista palveluntarpeista. 
 
 ## Puoliso eri osoitteessa
 
 - Palveluohjaus, Talous, Pääkäyttäjä
 
 Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä.
-Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista.
+Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista. Ei seurata Tampereella, asiakkaan vastuulla. 
 
 ## Lapsi eri osoitteessa
 
 - Palveluohjaus, Talous
 
-Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä. Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista.
+Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä. Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista. Ei seurata Tampereella, asiakkaan vastuulla. 
 
 ## Saapuneet hakemukset
 
@@ -130,11 +130,14 @@ Palveluseteliyksiköt-raportti listaa palveluseteliyksiköille maksettavia palve
 Raportti pitää kirjaa takautuvista muutoksista, joista raportille muodostuu aiempiin kuukausiin kohdistuvia korjauksia.
 
 Feature flagilla `voucherValueSeparation` raportille lisätään 2 saraketta: Perusosa ja korotusosa. Perusosa on palvelusetelin arvo ennen tuen tarpeen palvelusetelikertoimen huomioimista, ja korotusosa on se summa jonka tuen tarpeen palvelusetelikerroin lisää. Omavastuu ja mahdolliset huojennukset/korotukset "jyvitetään" molemmille osille palvelusetelikertoimen suhteessa.
+Tampereella palvelusetelin arvo määräytyy suoraan tuen tarpeen kertoimesta. 
 
 ## Päiväkohtaiset lapsen tulo- ja lähtöajat
--Näyttää huoltajien ilmoittamat tulo- ja lähtöajat sekä näiden tietojen puuttuessa päivittäisen varhaiskasvatusajan, jos se on käytössä
+- Näyttää huoltajien/henkilökunnan merkkaamien läsnäoloaikojen persuteella lasten määrän (nuppiluku ja laskennallinen määrä) sekä tarvittavan henkilökuntamäärän tietyllä kellonajalla. Raorttia voi hyödyntää esim työvuorosuunnittelussa, koska se ennustaa tarvittavaa henkilöstömäärää laskennalisten lasten määrien perusteella. Raportti näyttää myös toteuman. 
 
 ## Lapsikohtaiset läsnäoloajat
+- Näyttää huoltajien/henkilökunnan ilmoittamat tulo- ja lähtöajat sekä näiden tietojen puuttuessa päivittäisen varhaiskasvatusajan, jos se on käytössä.
+- Tampereella ko. raportti toimii myös ruokapalveluintegraation (Aromi) pohjana, eli ko. raporttia hyödynnetään ruokien tilauksissa. 
 
 ## Kuntalaisen lomakkeet
 Raportti mahdollistaa valitun ryhmän lasten kuntalaiselle lähetettävien lomakkeiden vastaustilanteen tarkistamisen lomakepohjakohtaisesti. Ryhmälle näytetään tarkasteluhetken tilanne mukaanlukien ryhmään varasijoitetut lapset. Lapsen lomakevastauksen tulee olla annettu nykyisen sijoituksen aikana, jotta se nostetaan esiin raportille.
@@ -188,6 +191,10 @@ TODO: kaavan dokumentointi
 Tampereen seutuselvitys on Tampereen seudulla vuosittain tehtävä raportointi noin 20:stä eri tilastointikohteesta. Toteutettu raportti mahdollistaa vastaavien tietojen keräämisen eVakan kautta kuntien pääkäyttäjille. Raportti on tarpeellinen etenkin kunnissa, joissa järjestelmällisen BI-raportoinnin toteutus on vielä kesken. Raportin toteutus tutkii tietoja seudun kuntien konfiguraatioyksityiskohtia hyväksikäyttäen, joten raportin data on käyttökelpoista ainoastaan Tampereella ja seutukunnissa.
 
 ## Varda-virheet
+
+## Varhaiskasvatuspaikkatakuu
+
+Raportilta näkyy varhaiskasvatuspaikkatakuulla olevien lasten tiedot. Edellyttää sitä, että varhaiskasvatuspaikkatakuulla olevan lapsen tulevaisuuden sijoitukseen (milloin on palaamassa takaisin varhaiskasvatukseen) on merkattu varhaiskasvatuspaikkatakuutieto. 
 
 ## Kommentteja
 
