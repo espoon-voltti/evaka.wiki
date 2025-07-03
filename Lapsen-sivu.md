@@ -26,6 +26,7 @@ Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen ni
 - Sijoituksia saa muuttaa vain silloin, kun lapsen sijoitus muuttuu osapäiväisestä kokopäiväiseksi tai toisin päin tai lapsen sijoitus muuttuu esiopetus/valmistava opetus + liittyvä varhaiskasvatus pelkäksi esiopetukseksi/valmistavaksi opetukseksi. Liittyvää varhaiskasvatusta ei saa lisätä pelkässä maksuttomassa esiopetuksessa olevalle ilman hakemusta. 
 - Palveluntarve vaikuttaa perheen maksu- tai arvopäätökseen.
 - Mikäli kunnassa on käytössä sopimuspoissaolo (vihreä poissaolo), tulee palveluntarpeen olla asetettuna, jotta kyseinen poissaolomerkintä tulee oikein ryhmän päiväkirjalle.
+- Mikäli kunnassa on käytössä varhaiskasvatuspaikkatakuu, päätetään nykyinen sijoitus siihen päivään, kun lapsi jää pois varhaiskasvatuksesta. Samassa yhteydessä lapselle tehdään tulevaisuuteen uusi sijoitus siitä päivästä lähtien, kun lapsi palaa takaisin varhaiskasvatukseen. Sijoitus merkitään varhaiskasvatuspaikkatakuu - tiedolla. Sijoituksen tilana käyttöliittymässä näkyy "takuupaikka". Uudelle sijoitukselle tulee muistaa asettaa oikea palveluntarve. Varhaiskasvatuspaikkatakuulla olevat lapset löytyvät Raportit-välilehdeltä Varhaiskasvatuspaikkatakuu-raportilta. Raportin päivämäärä näyttää ne lapset, ketkä ovat ko. päivänä varhaiskasvatuspaikkatakuulla sekä ko. takuupaikkaan liittyvän ajankakson. 
 
 ### Esiopetuksen poissaolohakemukset
 - Kehityksessä...
