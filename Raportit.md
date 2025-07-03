@@ -133,11 +133,11 @@ Feature flagilla `voucherValueSeparation` raportille lisätään 2 saraketta: Pe
 Tampereella palvelusetelin arvo määräytyy suoraan tuen tarpeen kertoimesta. 
 
 ## Päiväkohtaiset lapsen tulo- ja lähtöajat
-- Näyttää huoltajien/henkilökunnan merkkaamien läsnäoloaikojen persuteella lasten määrän (nuppiluku ja laskennallinen määrä) sekä tarvittavan henkilökuntamäärän tietyllä kellonajalla. Raorttia voi hyödyntää esim työvuorosuunnittelussa, koska se ennustaa tarvittavaa henkilöstömäärää laskennalisten lasten määrien perusteella. Raportti näyttää myös toteuman. 
+Näyttää huoltajien/henkilökunnan merkkaamien läsnäoloaikojen perusteella lasten määrän (nuppiluku ja laskennallinen määrä) sekä tarvittavan henkilökuntamäärän tietyllä kellonajalla. Raorttia voi hyödyntää esim työvuorosuunnittelussa, koska se ennustaa tarvittavaa henkilöstömäärää laskennalisten lasten määrien perusteella. Raportti näyttää myös toteuman. 
 
 ## Lapsikohtaiset läsnäoloajat
-- Näyttää huoltajien/henkilökunnan ilmoittamat tulo- ja lähtöajat sekä näiden tietojen puuttuessa päivittäisen varhaiskasvatusajan, jos se on käytössä.
-- Tampereella ko. raportti toimii myös ruokapalveluintegraation (Aromi) pohjana, eli ko. raporttia hyödynnetään ruokien tilauksissa. 
+Näyttää huoltajien/henkilökunnan ilmoittamat tulo- ja lähtöajat sekä näiden tietojen puuttuessa päivittäisen varhaiskasvatusajan, jos se on käytössä.
+Tampereella ko. raportti toimii myös ruokapalveluintegraation (Aromi) pohjana, eli ko. raporttia hyödynnetään ruokien tilauksissa. 
 
 ## Kuntalaisen lomakkeet
 Raportti mahdollistaa valitun ryhmän lasten kuntalaiselle lähetettävien lomakkeiden vastaustilanteen tarkistamisen lomakepohjakohtaisesti. Ryhmälle näytetään tarkasteluhetken tilanne mukaanlukien ryhmään varasijoitetut lapset. Lapsen lomakevastauksen tulee olla annettu nykyisen sijoituksen aikana, jotta se nostetaan esiin raportille.
