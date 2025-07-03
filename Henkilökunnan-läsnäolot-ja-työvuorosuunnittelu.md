@@ -24,11 +24,11 @@ Työvuorosuunnittelu toimii pohjana henkilökunnan läsnäolojen merkitsemiselle
 
 Henkilökunnan kirjautuessa sisään tai ulos voidaan merkitä läsnäolon tyyppi, mikäli samalta päivältä löytyy työvuorosuunnitelma. Tyypit ovat samat kuin työvuorosuunnitelmassa:
 
-- PRESENT - Läsnäolo ryhmässä
-- TRAINING - Koulutus
-- OTHER_WORK - Muu työ
-- OVERTIME - Ylityö
-- JUSTIFIED_CHANGE - Perusteltu muutos
+- PRESENT - Läsnäolo ryhmässä (työntekijä lasketaan käyttöasteeseen)
+- TRAINING - Koulutus (työntekijää ei lasketa käyttöasteeseen, koulutus tapahtuu talon ulkopuolella)
+- OTHER_WORK - Muu työ (työntekijää ei lasketa käyttöasteeseen, esim. työpalaveri talon ulkopuolella)
+- OVERTIME - Ylityö (työntekijä lasketaan käyttöasteeseen)
+- JUSTIFIED_CHANGE - Perusteltu muutos (työntekijä lasketaan käyttöasteeseen)
 
 ## Henkilökunnan sisään- ja uloskirjautuminen
 
