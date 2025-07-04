@@ -138,7 +138,7 @@ Tässä asetetaan palvelusetelikerroin. Kerroin korottaa lapsen palvelusetelin m
 Täällä näkyy kaikki lapselle tehdyt kerho-, varhaiskasvatus- ja esiopetushakemukset.
 
 ### Alennukset, vapautukset ja korotukset
-Tässä voi lisätä lapsen maksuun vaikuttavia alennuksia, vapautuksia tai korotuksia
+Tässä voi lisätä lapsen maksuun vaikuttavia alennuksia, vapautuksia tai korotuksia sekä tallentaa niihin liittyviä liitteitä. Maksuvapautusta ei voi hakea evakassa, vaan sitä tulee hakea muulla kunnassa sovitulla tavalla. 
 
 ### Tulotiedot
 Tässä voi merkitä lapsen maksuun vaikuttavat lapsen tulotiedot.
