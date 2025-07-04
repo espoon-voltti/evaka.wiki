@@ -1,145 +1,17 @@
 # eVakan raportit
 
-## Monistuneet kuntalaiset
+## Asiakasmaksut
 
-- käyttöoikeus: Ylläpitäjä
+## Ehdottava EO-raportti
 
-### Mihin raportti vaikuttaa?
+## Esiopetuksen poissaoloraportti
 
-eVakan kuntalaisten tietoihin; mahdollistaa duplikaattien poiston ja yhdistämisen joissain tapauksissa
+## Esiopetuksen sijoitusten hahmotteluraportti
 
-### Siirto ei onnistu, mistä virheet johtuvat?
+## Hetuttomat lapset
 
-Jos molempiin ihmisiin liittyy kuitenkin niin paljon tietoja, ettei yhdistämien ole mahdollista (esim. toinen on lapsi, jota koskee hakemus ja toinen aikuinen, joka on tehnyt hakemuksen). Taulukosta voi päätellä syitä. Yleisin syy on se, että lapsi on tuplana päämiehen alla, korjaus onnistuu, kun poistaa hetuttoman lapsen huoltajan alle 18- vuotiaista lapsista. Hetullinen lapsi tulee laittaa päämiehen alle viimeistään siitä päivästä, kun maksullinen sijoitus on alkanut. 
+## Kuntalaisten asiakirjat
 
-Onnistuu, jos lapsi ei ole kahta kertaa päämiehen alla, ja jos ei ole vielä tehty maksupäätöksiä molemmille (toiselle saa).
-
-Jos siivoaminen ei onnistu, datan siivoaminen pitää tehdä kehittäjien puolesta tarkemman tutkimuksen jälkeen.
-
-Jos on monistunut kuntalainen, niin lasku muodostuu vain toiselle.
-
-## Perhekonfliktit
-
-- Palveluohjaus, Talous, Yksikön johtaja
-
-### Kenen käytössä/vastuulla huolehtia tämä raportti?
-
-Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääkäyttäjän vastuulla Espoossa. Tampereella pääkäyttäjä (käyttöönoton yhteydessä). Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa. Turussa raportti on pääkäyttäjien vastuulla ja kontaktoidaan tarvittaessa yksikön johtajaa asiasta.
-
-## Puuttuvat päämiehet
-
-- Palveluohjaus, Talous, Yksikön johtaja
-
-Esim. jos päämies kuolee, lapsi nousee tälle listalle. Efficasta on voinut tulla päämiehettömiä lapsia migraatiossa. Sijaislapset eivät nouse raportille.
-
-### Kenen käytössä/vastuulla huolehtia tämä raportti?
-
-Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääkäyttäjän vastuulla Espoossa. Tampereella pääkäyttäjä tekee yhteistyötä eri tahojen kanssa. Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa. Turussa pääkäyttäjät tekevät yhteistyötä eri tahojen kanssa.
-
-## Puuttuvat palvelutarpeet
-
-- Talous, Palveluohjaus, Yksikön johtaja, Hallinto
-
-Yksiköiden johtajan vastuulla. Espoossa Talous käyttää tätä ja pääkäyttäjät muistuttavat yksiköitä. Turussa yksiköiden johtajat käyttävät ja pääkäyttäjät muistuttavat tarvittaessa. Tampereella yksikön johtajien vastuulla ja tarvittaessa asiakasmaksutiimi muistuttaa puuttuvista palveluntarpeista. 
-
-## Puoliso eri osoitteessa
-
-- Palveluohjaus, Talous, Pääkäyttäjä
-
-Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä.
-Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista. Ei seurata Tampereella, asiakkaan vastuulla. 
-
-## Lapsi eri osoitteessa
-
-- Palveluohjaus, Talous
-
-Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä. Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista. Ei seurata Tampereella, asiakkaan vastuulla. 
-
-## Saapuneet hakemukset
-
-- Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
-
-- Laskee vain ykköstoiveen mukaan raporttiin, ei laske siirtohakemuksia
-
-## Päätökset
-
-- Palveluohjaus, Raportointi, Hallinto
-
-## Täyttö- ja käyttöasteet
-
-- Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
-
-Huom: kuluvalle päivälle ei kannata käyttää tätä vaan yksikön sivulta.
-
-eVakassa on yksi yhteinen laskenta käytössä, laskentaa korjattu 7.2.2023 
-
-TODO: kaavan dokumentointi
-
-## Lasten kielet ja iät yksiköissä
-
-- Palveluohjaus, Raportointi, Hallinto
-
-Raportti jaottelee toistaiseksi vain suomi/ruotsi/muut.
-
-Tarkempi tieto on lisäkehitystä (ja tällä hetkellä 7.2.2023 työn alla eVakassa syötettävä tieto kotikielestä)
-
-## Lasten palveluntarpeet ja iät yksiköissä
-
-- Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
-
-## Lasten tuen tarpeet ja tukitoimet
-
-- Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
-
-## Laskujen täsmäytys
-
-- Talous
-
-Kysymys: Antaa usein herjan tietojen haku epäonnistui. Pitää sulkea eVaka ja kirjautua uudestaan, että tiedot saa. Lisäksi tulee muistaa laskutuspäivä, jotta tiedon saa.
-
-Kysely on raskas, jolloin käyttöliittymä saattaa lopettaa vastauksen odottamisen. Jos yrittää saman tien uudestaan, tilanne jopa pahenee. Tämä on kehityslistalla. Samoin tuo laskutuspäivän valinta.
-
-## Varhaiskasvatuksessa aloittavat lapset
-
-- Palveluohjaus, Talous
-
-Kysymys: miksi antaa pelkän palvelusetelialueen eikä mille alueelle?
-
-Valintalista antaa ne alueet, joilla lapsia on aloittamassa. Vaatii tehtyjä päätöksiä alueelle, että nousee valittavaksi.
-
-## Varhaiskasvatuksessa lopettavat lapset
-
-- Palveluohjaus, Talous
-
-Raportti listaa lapset, joiden sijoitusmuoto päättyy (pvm, yksikkö, alue) ja näyttää mahdolliset varhaiskasvatuksessa jatkavat lapset (pvm, yksikkö).
-
-## Läsnäolot
-
-- Raportointi, Hallinto
-
-Kysymys: eikö saa suoraan läsnäolon määrää? Miksi avoimista ei tule mitään tietoa?
-
-Raportti tehtiin pikaisesti korona-ajan käyttöön.
-
-TODO: Poistetaan raportti
-
-## Palveluseteliyksiköt
-
-Palveluseteliyksiköt-raportti listaa palveluseteliyksiköille maksettavia palveluseteleiden arvoja kuukausittain. Raportilla on 2 tasoa: koontinäkymä listaa yksiköiden yhteenlaskettuja summia, ja yksikkökohtainen raportti näyttää tarkempia lapsikohtaisia tietoja.
-
-Raportti pitää kirjaa takautuvista muutoksista, joista raportille muodostuu aiempiin kuukausiin kohdistuvia korjauksia.
-
-Feature flagilla `voucherValueSeparation` raportille lisätään 2 saraketta: Perusosa ja korotusosa. Perusosa on palvelusetelin arvo ennen tuen tarpeen palvelusetelikertoimen huomioimista, ja korotusosa on se summa jonka tuen tarpeen palvelusetelikerroin lisää. Omavastuu ja mahdolliset huojennukset/korotukset "jyvitetään" molemmille osille palvelusetelikertoimen suhteessa.
-Tampereella palvelusetelin arvo määräytyy suoraan tuen tarpeen kertoimesta. 
-
-## Päiväkohtaiset lapsen tulo- ja lähtöajat
-Näyttää huoltajien/henkilökunnan merkkaamien läsnäoloaikojen perusteella lasten määrän (nuppiluku ja laskennallinen määrä) sekä tarvittavan henkilökuntamäärän tietyllä kellonajalla. Raorttia voi hyödyntää esim työvuorosuunnittelussa, koska se ennustaa tarvittavaa henkilöstömäärää laskennalisten lasten määrien perusteella. Raportti näyttää myös toteuman. 
-
-## Lapsikohtaiset läsnäoloajat
-Näyttää huoltajien/henkilökunnan ilmoittamat tulo- ja lähtöajat sekä näiden tietojen puuttuessa päivittäisen varhaiskasvatusajan, jos se on käytössä.
-Tampereella ko. raportti toimii myös ruokapalveluintegraation (Aromi) pohjana, eli ko. raporttia hyödynnetään ruokien tilauksissa. 
-
-## Kuntalaisen lomakkeet
 Raportti mahdollistaa valitun ryhmän lasten kuntalaiselle lähetettävien lomakkeiden vastaustilanteen tarkistamisen lomakepohjakohtaisesti. Ryhmälle näytetään tarkasteluhetken tilanne mukaanlukien ryhmään varasijoitetut lapset. Lapsen lomakevastauksen tulee olla annettu nykyisen sijoituksen aikana, jotta se nostetaan esiin raportille.
 
 Käyttöoikeus:
@@ -160,6 +32,128 @@ Taustaa: raportointi on tehty raakaraportin pohjalta, tällä raportilla ilmeise
 
 TODO: raportin nimen muuttaminen kuvaavammaksi
 
+## Lapsi eri osoitteessa
+
+- Palveluohjaus, Talous
+
+Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä. Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista. Ei seurata Tampereella, asiakkaan vastuulla. 
+
+## Lapsikohtaiset läsnäoloajat
+Näyttää huoltajien/henkilökunnan ilmoittamat tulo- ja lähtöajat sekä näiden tietojen puuttuessa päivittäisen varhaiskasvatusajan, jos se on käytössä.
+Tampereella ko. raportti toimii myös ruokapalveluintegraation (Aromi) pohjana, eli ko. raporttia hyödynnetään ruokien tilauksissa. 
+
+## Laskujen täsmäytys
+
+- Talous
+
+Kysymys: Antaa usein herjan tietojen haku epäonnistui. Pitää sulkea eVaka ja kirjautua uudestaan, että tiedot saa. Lisäksi tulee muistaa laskutuspäivä, jotta tiedon saa.
+
+Kysely on raskas, jolloin käyttöliittymä saattaa lopettaa vastauksen odottamisen. Jos yrittää saman tien uudestaan, tilanne jopa pahenee. Tämä on kehityslistalla. Samoin tuo laskutuspäivän valinta.
+
+
+## Lasten kielet ja iät yksiköissä
+
+- Palveluohjaus, Raportointi, Hallinto
+
+Raportti jaottelee toistaiseksi vain suomi/ruotsi/muut.
+
+Tarkempi tieto on lisäkehitystä (ja tällä hetkellä 7.2.2023 työn alla eVakassa syötettävä tieto kotikielestä)
+
+## Lasten palveluntarpeet ja iät yksiköissä
+
+- Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
+
+## Lasten tuen tarpeet ja tukitoimet
+
+- Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
+
+## Lomakyselyraportti
+
+
+## Läsnäolot
+
+- Raportointi, Hallinto
+
+Kysymys: eikö saa suoraan läsnäolon määrää? Miksi avoimista ei tule mitään tietoa?
+
+Raportti tehtiin pikaisesti korona-ajan käyttöön.
+
+TODO: Poistetaan raportti
+
+## Monistuneet kuntalaiset
+
+- käyttöoikeus: Ylläpitäjä
+
+### Mihin raportti vaikuttaa?
+
+eVakan kuntalaisten tietoihin; mahdollistaa duplikaattien poiston ja yhdistämisen joissain tapauksissa
+
+### Siirto ei onnistu, mistä virheet johtuvat?
+
+Jos molempiin ihmisiin liittyy kuitenkin niin paljon tietoja, ettei yhdistämien ole mahdollista (esim. toinen on lapsi, jota koskee hakemus ja toinen aikuinen, joka on tehnyt hakemuksen). Taulukosta voi päätellä syitä. Yleisin syy on se, että lapsi on tuplana päämiehen alla, korjaus onnistuu, kun poistaa hetuttoman lapsen huoltajan alle 18- vuotiaista lapsista. Hetullinen lapsi tulee laittaa päämiehen alle viimeistään siitä päivästä, kun maksullinen sijoitus on alkanut. 
+
+Onnistuu, jos lapsi ei ole kahta kertaa päämiehen alla, ja jos ei ole vielä tehty maksupäätöksiä molemmille (toiselle saa).
+
+Jos siivoaminen ei onnistu, datan siivoaminen pitää tehdä kehittäjien puolesta tarkemman tutkimuksen jälkeen.
+
+Jos on monistunut kuntalainen, niin lasku muodostuu vain toiselle.
+
+## Palveluseteliyksiköt
+
+Palveluseteliyksiköt-raportti listaa palveluseteliyksiköille maksettavia palveluseteleiden arvoja kuukausittain. Raportilla on 2 tasoa: koontinäkymä listaa yksiköiden yhteenlaskettuja summia, ja yksikkökohtainen raportti näyttää tarkempia lapsikohtaisia tietoja.
+
+Raportti pitää kirjaa takautuvista muutoksista, joista raportille muodostuu aiempiin kuukausiin kohdistuvia korjauksia.
+
+Feature flagilla `voucherValueSeparation` raportille lisätään 2 saraketta: Perusosa ja korotusosa. Perusosa on palvelusetelin arvo ennen tuen tarpeen palvelusetelikertoimen huomioimista, ja korotusosa on se summa jonka tuen tarpeen palvelusetelikerroin lisää. Omavastuu ja mahdolliset huojennukset/korotukset "jyvitetään" molemmille osille palvelusetelikertoimen suhteessa.
+Tampereella palvelusetelin arvo määräytyy suoraan tuen tarpeen kertoimesta. 
+
+
+## Pedagogiset asiakirjat
+
+## Perhekonfliktit
+
+- Palveluohjaus, Talous, Yksikön johtaja
+
+### Kenen käytössä/vastuulla huolehtia tämä raportti?
+
+Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääkäyttäjän vastuulla Espoossa. Tampereella pääkäyttäjä (käyttöönoton yhteydessä). Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa. Turussa raportti on pääkäyttäjien vastuulla ja kontaktoidaan tarvittaessa yksikön johtajaa asiasta.
+
+## Perhepäivähoidossa olevien lasten ateriaraportti
+
+##Poissaolokyselyraportti
+
+## Puoliso eri osoitteessa
+
+- Palveluohjaus, Talous, Pääkäyttäjä
+
+Ei enää käytössä Espoossa. Migraation jälkeen oli käyttöä.
+Turussa pääkäyttäjät toisinaan tarkistavat tilanteen. Asiakkaan vastuulla on kuitenkin ilmoittaa mahdollisista perhekokoon vaikuttavista muutoksista. Ei seurata Tampereella, asiakkaan vastuulla. 
+
+## Puuttuvat palvelutarpeet
+
+- Talous, Palveluohjaus, Yksikön johtaja, Hallinto
+
+Yksiköiden johtajan vastuulla. Espoossa Talous käyttää tätä ja pääkäyttäjät muistuttavat yksiköitä. Turussa yksiköiden johtajat käyttävät ja pääkäyttäjät muistuttavat tarvittaessa. Tampereella yksikön johtajien vastuulla ja tarvittaessa asiakasmaksutiimi muistuttaa puuttuvista palveluntarpeista. 
+
+## Puuttuvat päämiehet
+
+- Palveluohjaus, Talous, Yksikön johtaja
+
+Esim. jos päämies kuolee, lapsi nousee tälle listalle. Efficasta on voinut tulla päämiehettömiä lapsia migraatiossa. Sijaislapset eivät nouse raportille.
+
+### Kenen käytössä/vastuulla huolehtia tämä raportti?
+
+Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääkäyttäjän vastuulla Espoossa. Tampereella pääkäyttäjä tekee yhteistyötä eri tahojen kanssa. Oulussa Palveluohjaus ja Talous, ei yksikön johtaja. Oulu odottaa VTJ-tietoa. Turussa pääkäyttäjät tekevät yhteistyötä eri tahojen kanssa.
+
+## Puuttuvat tulotiedot
+
+## Päiväkohtaiset lapsen tulo- ja lähtöajat
+Näyttää huoltajien/henkilökunnan merkkaamien läsnäoloaikojen perusteella lasten määrän (nuppiluku ja laskennallinen määrä) sekä tarvittavan henkilökuntamäärän tietyllä kellonajalla. Raorttia voi hyödyntää esim työvuorosuunnittelussa, koska se ennustaa tarvittavaa henkilöstömäärää laskennalisten lasten määrien perusteella. Raportti näyttää myös toteuman. 
+
+## Päätökset
+
+- Palveluohjaus, Raportointi, Hallinto
+
 ## Raakaraportti
 
 Kysymys: Hetua toivottiin.
@@ -174,9 +168,12 @@ Kysymys: mistä saa henkilökunnan määrän
 
 Henkilökuntaa ryhmässä - sarake. Reaaliaikaisten kohdalla laskenta työn alla 7.2.2023.
 
-## Tuen päätökset
 
-Tuen päätöksien käsittelyraportti. Pääsy on kaikilla, jotka merkitään päättäjäksi päätökselle.
+## Saapuneet hakemukset
+
+- Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
+
+- Laskee vain ykköstoiveen mukaan raporttiin, ei laske siirtohakemuksia
 
 ## Sijoitusten määrä
 
@@ -184,17 +181,53 @@ Kysymys: Mikä on laskennallisen määrän kaava?
 
 TODO: kaavan dokumentointi
 
-## Sijoitusten hahmotteluraportti
-
 ## Tampereen alueen seutuselvitys
 
 Tampereen seutuselvitys on Tampereen seudulla vuosittain tehtävä raportointi noin 20:stä eri tilastointikohteesta. Toteutettu raportti mahdollistaa vastaavien tietojen keräämisen eVakan kautta kuntien pääkäyttäjille. Raportti on tarpeellinen etenkin kunnissa, joissa järjestelmällisen BI-raportoinnin toteutus on vielä kesken. Raportin toteutus tutkii tietoja seudun kuntien konfiguraatioyksityiskohtia hyväksikäyttäen, joten raportin data on käyttökelpoista ainoastaan Tampereella ja seutukunnissa.
 
-## Varda-virheet
+
+## Titania-virheet
+
+## Tuen päätökset
+
+Tuen päätöksien käsittelyraportti. Pääsy on kaikilla, jotka merkitään päättäjäksi päätökselle.
+
+## Tulevat esikoululaiset
+
+## Täyttö- ja käyttöasteet
+
+- Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
+
+Huom: kuluvalle päivälle ei kannata käyttää tätä vaan yksikön sivulta.
+
+eVakassa on yksi yhteinen laskenta käytössä, laskentaa korjattu 7.2.2023 
+
+TODO: kaavan dokumentointi
+
+## Varda-lapsivirheet
+
+## Varhaiskasvatuksessa aloittavat lapset
+
+- Palveluohjaus, Talous
+
+Kysymys: miksi antaa pelkän palvelusetelialueen eikä mille alueelle?
+
+Valintalista antaa ne alueet, joilla lapsia on aloittamassa. Vaatii tehtyjä päätöksiä alueelle, että nousee valittavaksi.
+
+## Varhaiskasvatuksessa lopettavat lapset
+
+- Palveluohjaus, Talous
+
+Raportti listaa lapset, joiden sijoitusmuoto päättyy (pvm, yksikkö, alue) ja näyttää mahdolliset varhaiskasvatuksessa jatkavat lapset (pvm, yksikkö).
 
 ## Varhaiskasvatuspaikkatakuu
 
 Raportilta näkyy varhaiskasvatuspaikkatakuulla olevien lasten tiedot. Edellyttää sitä, että varhaiskasvatuspaikkatakuulla olevan lapsen tulevaisuuden sijoitukseen (milloin on palaamassa takaisin varhaiskasvatukseen) on merkattu varhaiskasvatuspaikkatakuutieto. 
+
+## Yksiköt
+
+
+
 
 ## Kommentteja
 
