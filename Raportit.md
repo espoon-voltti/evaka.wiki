@@ -4,11 +4,19 @@
 
 ## Ehdottava EO-raportti
 
+Raportti liittyy ehdottavaan esiopetusprosessiin. Raportti näyttää ehdottavat EO-sijoitushahmotelmat esiopetusyksiköihin VTJ:stä haetun osoitetiedon perusteella sen jälkeen, kun pääkäyttäjä on tallentanut muussa järjestelmässä sortatun CSV-tiedoston eVakaan. Raportti on tarkoitettu varhaiskasvatusyksiköiden johtajille sijoitushahmotelmaehdotusten tarkistamiseen. 
+
 ## Esiopetuksen poissaoloraportti
+
+Raportti näyttää esiopetuksen poissaolot (poissaolo, sairaus, ilmoittamatonm poissaolo) tunteina. Raportti on tarkoitettu varhaiskasvatusyksiköiden johtajille tai EO-henkilöstölle esiopetuksen poissaolojen seuraamiseen. 
 
 ## Esiopetuksen sijoitusten hahmotteluraportti
 
+Raportti näyttää esiopetukseen ilmoittautuneet lapset. Raportille ei kerry ehdottavaan esiopetusprosessiin kuuluvat hakemukset. 
+
 ## Hetuttomat lapset
+
+Raportti näyttää eVakassa olevat hetuttomat lapset ja sen avulla voidaan tarkistaa Vardan OID-tietoja.
 
 ## Kuntalaisten asiakirjat
 
@@ -69,6 +77,7 @@ Tarkempi tieto on lisäkehitystä (ja tällä hetkellä 7.2.2023 työn alla eVak
 
 ## Lomakyselyraportti
 
+Raportti listaa lomakyselyyn vastanneiden lasten läsnä- ja poissolotietoja sekä tarvittavaa henkilöstömäärää ko. ajalle. Raportti päivittyy sitä mukaa, kun lapsen läsnä/poissaolotietoja tallennetaan. Raportti helpottaa mm. päivystysaikojen suunnittelua, koska se näyttää tarvittavan henkilöstömäärän lasten laskennalliseen määrään. Raportilta näkee myös sen, ketkä huoltajat eivät ole vastanneet kyselyyn. 
 
 ## Läsnäolot
 
@@ -120,7 +129,11 @@ Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääk
 
 ## Perhepäivähoidossa olevien lasten ateriaraportti
 
+Raportti näyttää perhepäivähoidossa olevien lasten ateriat läsnäolojen toteumatietojen perusteella. Raporttia voidaan hyödyntää perhepäivähoison kustannuskorvausten laskemiseen. Kustannuskorvaukset tallennetaan ja maksetaan muussa järjestelmässä. Raportin taustalle on asetettu aamupalalle, lounaalle ja välipalalle kellonaika välykset, jotka sisältyessään toteumaan automaattisesti laskevat aterian syödyksi. 
+
 ##Poissaolokyselyraportti
+
+Raportti listaa poissolokyselyyn (esim. maksuton poissaolo) vastanneiden lasten läsnä- ja poissolotiedot sekä kyselyyn vastaamattomien tiedot. Raportti näyttää myös tuen tarpeessa olevien lasten läsnäolon sekä tarvittavan henkilöstömäärän ko. päivänä tai ajanjaksolla suhteessa laskennallisten lasten määrään. 
 
 ## Puoliso eri osoitteessa
 
@@ -226,7 +239,7 @@ Raportilta näkyy varhaiskasvatuspaikkatakuulla olevien lasten tiedot. Edellytt�
 
 ## Yksiköt
 
-
+Raportti näyttää yksiköiden perustietoja. 
 
 
 ## Kommentteja
