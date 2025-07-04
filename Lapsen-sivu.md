@@ -18,7 +18,7 @@ Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen ni
 
 ### Huoltajat ja päämiehet
 - Huoltajat ja päämiehet kohdasta näkee, ketkä ovat lapsen virallisia huoltajia (DVV- tiedon mukaan), lapsen mahdolliset sijaishuoltajat ja kuka on asetettu lapsen päämieheksi (henkilö, kenen nimissä lasku menee)
-- Mikäli huoltajuustieto ei ole DVV:stä vahvistunut, huoltajuustieto ei myöskään vahvistu eVakaan.
+- Mikäli huoltajuustieto ei ole DVV:stä vahvistunut, huoltajuustieto ei myöskään vahvistu eVakaan. Tällöin huoltaja ei näe lapsen tietoja eVakaan kirjautuessaan eikä voi käyttää eVakaa.
 - Tässä kohtaa voi myös kieltää huoltajan evaka-oikeudet (kunnan omien prosessien mukaisesti), kun huoltajan evaka-oikeudet kielletään, ei hän näe mitään lapsen tietoja, jos oikeudet palautetaan, näkee huoltaja tiedot koko lapsen historian ajalta
 
 ### Sijoitukset ja palveluntarpeet
