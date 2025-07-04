@@ -8,7 +8,7 @@ Raportti liittyy ehdottavaan esiopetusprosessiin. Raportti näyttää ehdottavat
 
 ## Esiopetuksen poissaoloraportti
 
-Raportti näyttää esiopetuksen poissaolot (poissaolo, sairaus, ilmoittamatonm poissaolo) tunteina. Raportti on tarkoitettu varhaiskasvatusyksiköiden johtajille tai EO-henkilöstölle esiopetuksen poissaolojen seuraamiseen. 
+Raportti näyttää esiopetuksen poissaolot (poissaolo, sairaus, ilmoittamaton poissaolo) tunteina. Raportti on tarkoitettu varhaiskasvatusyksiköiden johtajille tai EO-henkilöstölle esiopetuksen poissaolojen seuraamiseen. 
 
 ## Esiopetuksen sijoitusten hahmotteluraportti
 
