@@ -29,7 +29,7 @@ Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen ni
 - Mikäli kunnassa on käytössä varhaiskasvatuspaikkatakuu, päätetään nykyinen sijoitus siihen päivään, kun lapsi jää pois varhaiskasvatuksesta. Samassa yhteydessä lapselle tehdään tulevaisuuteen uusi sijoitus siitä päivästä lähtien, kun lapsi palaa takaisin varhaiskasvatukseen. Sijoitus merkitään varhaiskasvatuspaikkatakuu - tiedolla. Sijoituksen tilana käyttöliittymässä näkyy "takuupaikka". Uudelle sijoitukselle tulee muistaa asettaa oikea palveluntarve. Varhaiskasvatuspaikkatakuulla olevat lapset löytyvät Raportit-välilehdeltä Varhaiskasvatuspaikkatakuu-raportilta. Raportin päivämäärä näyttää ne lapset, ketkä ovat ko. päivänä varhaiskasvatuspaikkatakuulla sekä ko. takuupaikkaan liittyvän ajankakson. 
 
 ### Esiopetuksen poissaolohakemukset
-- Kuntalainen voi täyttää omassa käyttöliittymässään esiopetuksen poissaolohakemuksen (yli 5 päivää), joka tulee johtajalle hyväksyttäväksi/hylättäväksi. Poissaolohakemukset tulevat ko. välilehdelle. Mikäli poissaolo hyväksytään, tallentuvat anotut päivät automaattisesti päiväkirjalle. Huoltajalle lähtee hyväksytystä/hylätystä päätöksesta aina sähköposti-ilmoitus. 
+- Kuntalainen voi täyttää omassa käyttöliittymässään esiopetuksen poissaolohakemuksen (yli 5 päivää), joka tulee johtajalle hyväksyttäväksi/hylättäväksi. Mikäli poissaolo hyväksytään, tallentuvat anotut päivät automaattisesti päiväkirjalle. Huoltajalle lähtee hyväksytystä/hylätystä päätöksesta aina sähköposti-ilmoitus. 
 
 ### Palveluntarpeen muutoshakemukset
 - Tässä näkyy, mikäli perhe on tehnyt palveluntarpeen muutoshakemuksen
