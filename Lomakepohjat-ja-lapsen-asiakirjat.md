@@ -75,7 +75,7 @@ Yöllisessä ajossa keskiyön jälkeen tunnistetaan voimassa olevat päätökset
 
 Jos lapsella ei ole tänä päivänä enää sijoitusta tai uusi sijoitus on tyypiltään sellainen, jossa päätöksen lomakepohja ei ole käytössä, katkaistaan päätös.
 
-### Sääntö 2: lapsi on edelleen sijoitettuna samaan yksikköön 
+### Sääntö 2: lapsi on edelleen sijoitettuna samaan yksikköön (tämän voi kytkeä asiakirjapohjaa luotaessa päälle tai pois)
 
 Jos lapsi on sijoitettuna tänä päivänä muuhun yksikköön kuin mihin päätös tehtiin, katkaistaan päätös. Vertailussa käytetään yksikön nimeä, jotta päätös ei katkea tapauksissa, joissa perustetaan teknisesti uusi yksikkö esimerkiksi aukioloaikojen muuttuessa, mutta lapsi ei todellisesti vaihda yksikköä. Kun päätös hyväksytään, tallennetaan siihen tätä varten lapsen yksikkö voimassaolon alkupäivänä.
 
