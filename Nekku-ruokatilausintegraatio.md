@@ -30,7 +30,7 @@ Lapselle tilataan päiväkodin esiopetusaikana tarjottavat ruoat.
 
 # Tilausraportti
 Tilausraportilla näkyy tiedot tehdyistä tilauksista Nekkuun. Tämä vastaa eVakan tekemiä Nekku-tilauksia.
-* Viikkotilaus tehdään 2vk päähän
+* Viikkotilaus tehdään 3vk päähän. Viikkotilaus tehdään 11 arkipäivää ennen perjantaisin aamuyöstä.
 * Päivittäistä tilausta tarkennetaan edellisenä päivänä
 
 Tilausraportilta päiväkodin johtaja ja henkilökunta voivat tarkastaa Nekkuun menneet tilaukset.
