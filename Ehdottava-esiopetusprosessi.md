@@ -1,6 +1,8 @@
 # Yleiskuvaus
 
-Ehdottava esiopetus eVakassa koostuu kahdesta osiosta. Tulevat esikoululaiset raportti mahdollistaa eVakan tietojen viemisen ulkopuoliseen järjestelmään lasten jaottelemiseksi esiopetuspaikkoihin. Esiopetusaineiston lukeminen toteuttaa esiopetushakemuten luomisen ulkoisesta lähteestä tulevan aineiston perusteella.
+Ehdottava esiopetus eVakassa koostuu kahdesta osiosta: 
+- tulevat esikoululaiset raportti mahdollistaa eVakan tietojen viemisen ulkopuoliseen järjestelmään lasten jaottelemiseksi esiopetuspaikkoihin ja
+- esiopetusaineiston lukeminen mahdollistaa esiopetushakemusten luomisen ulkoisesta lähteestä tulevan aineiston perusteella.
 
 ## Tulevat esikoululaiset raportti
 
@@ -10,9 +12,9 @@ eVakassa on olemassa Tulevat esikoululaiset raportti, joka koostuu kolmesta eril
 - yksiköt, joissa esiopetusta järjestetään
 - tulevien esikoululaisten nykyiset yksiköt
 
-Tulevat esikoululaiset listaa lapset, jotka iän perusteella aloittavat seuraavana syksynä esiopetuksessa. Tiedosto sisältää lapsen henkilö- ja osoitetietoja, lapen eVaka ID:n sekä viittauksen lapsen nykyiseen sijoitusyksikköön. Lisäksi raportille on mahdollista lisätä muita lapsen sijoittamista helpottavia lisätietoja erilliseen `ominaisuudet` kenttään.
+Tulevat esikoululaiset -osio listaa lapset, jotka iän perusteella aloittavat seuraavana syksynä esiopetuksessa. Tiedosto sisältää lapsen henkilö- ja osoitetietoja, lapsen eVaka ID:n sekä viittauksen lapsen nykyiseen sijoitusyksikköön. Lisäksi raportille on mahdollista lisätä muita lapsen sijoittamista helpottavia lisätietoja erilliseen `ominaisuudet` kenttään.
 
-Esiopetusyksiköt sisältää listauksen esiopetusta antavista yksiköistä. Tiedosto sisältää yksikön sijainti ja koko tiedot sekä yksikön eVaka ID:n. Lisäksi raportille on mahdollista lisätä muita lasten sijoittamista helpottavia lisätietoja erilliseen `ominaisuudet` kenttään.
+Esiopetusyksiköt -osio sisältää listauksen esiopetusta antavista yksiköistä. Tiedosto sisältää yksikön sijainti- ja kokotiedot sekä yksikön eVaka ID:n. Lisäksi raportille on mahdollista lisätä muita lasten sijoittamista helpottavia lisätietoja erilliseen `ominaisuudet` kenttään.
 
 Nykyiset yksiköt tiedosto sisältää esiopetukseen siirtyvien lasten nykyiset yksiköt. Tiedoston sisältö vastaa esiopetusyksiköt tiedoston sisältöä ilman `ominaisuudet` kenttää.
 
@@ -20,17 +22,17 @@ Raportti on oletuksena käytettävissä pääkäyttäjän roolilla.
 
 ## Esiopetusaineiston lukeminen
 
-Esiopetusaineisto voidaan lukea eVakaan ulkoisesta lähteestä tuotavana CSV tiedostona. Tiedoston tulee muodostua otsikkorivistä sekä listasta lapsi - yksikkö pareja. Parin lapsi tieto voi olla joko henkilötunnus tai eVaka ID, yksikön tulee olla aina eVaka ID. Työkalu ei ota kantaa millä tavalla tiedosto on muodostettu (koneellisesti, käsin, tms.) kunhan muoto oikea ja sisällöt valideja.
+Esiopetusaineisto voidaan lukea eVakaan ulkoisesta lähteestä tuotavana CSV-tiedostona. Tiedoston tulee muodostua otsikkorivistä sekä listasta lapsi - yksikkö pareja. Parin lapsitieto voi olla joko henkilötunnus tai eVaka ID, yksikön tulee olla aina eVaka ID. Työkalu ei ota kantaa millä tavalla tiedosto on muodostettu (koneellisesti, käsin, tms.) kunhan muoto oikea ja sisällöt valideja.
 
-Tiedoston syöttämisen yhteyudessä tarkistetaan perustiedot, kuten tulevan esiopetuskauden olemassaolo, sekä lasketaan luotavien ja yliajettavien hakemusten määrät. Tallentamisen yhteydessä jokaisesta tiedoston parista muodostetaan paperihakemus ja viedään se muuttujassa määritettyyn tilaan. Mikäli lapsen tietona on henkilötunnus, tarkistetaan ensin lapsen olemassaolo eVakassa ja lapsen puuttuessa haetaan tiedot VTJ:stä.
+Tiedoston syöttämisen yhteydessä tarkistetaan perustiedot, kuten tulevan esiopetuskauden olemassaolo, sekä lasketaan luotavien ja yliajettavien hakemusten määrät. Tallentamisen yhteydessä jokaisesta tiedoston parista muodostetaan paperihakemus ja viedään se konfiguraatiomuuttujassa määritettyyn tavoitetilaan. Mikäli lapsen tietona on henkilötunnus, tarkistetaan ensin lapsen olemassaolo eVakassa ja lapsen puuttuessa haetaan tiedot VTJ:stä.
 
 Toiminto on oletuksena käytettävissä pääkäyttäjän roolilla.
 
-### Toimintaan vaikuttavat muuttujat
+### Toimintaan vaikuttavat konfiguraatiomuuttujat
 
-Palveluntarve: Hakemukseen asetettava palveluntarve voidaan määrittää ympäristömuuttujalla. Palveluntarpeen olemassaolo määrittää myös muodostettavien hakemusten tyypin; puuttuva palveluntarve muodostaa pelkästään esiopetushakemuksia, määritelty palveluntarve muodostaa esiopetus + liittyvä varhaiskasvatus hakemuksia.
+- **Palveluntarve** (`evaka.placement_tool.service_need_option_id`): Hakemukseen asetettava palveluntarve voidaan määrittää ympäristömuuttujalla. Palveluntarpeen olemassaolo määrittää myös muodostettavien hakemusten tyypin; puuttuva palveluntarve muodostaa pelkästään esiopetushakemuksia, määritelty palveluntarve muodostaa esiopetus + liittyvä varhaiskasvatus hakemuksia.
 
-Tavoitetila: Hakemuksen tavoitetila voidaan määrittää käyttöliittymän ominaisuulipulla. Tavoitetila määrittää myös sähköpostiherätteen käyttäytymisen; sähköpostiheräte luodusta hakemuksesta lähetetään ainoastaan, jos huoltajaa pyydetään hyväksymään esiopetuspaikkaehdotus. Kaikkia hakemuksen tilasiirtymiä ei ole automatisoitu, joten liian pitkälle asetettu tavoitetila aiheuttaa poikkeuksen puuttuvasta toteutuksesta. Lipun oletusarvo on `vahvistettavana huoltajalla`.
+- **Tavoitetila** (`FeatureConfig.placementToolApplicationStatus`): Hakemuksen tavoitetila voidaan määrittää eVakan servicen ominaisuuslipulla. Tavoitetila määrittää myös sähköpostiherätteen käyttäytymisen; sähköpostiheräte luodusta hakemuksesta lähetetään ainoastaan, jos huoltajaa pyydetään hyväksymään esiopetuspaikkaehdotus. Kaikkia hakemuksen tilasiirtymiä ei ole automatisoitu, joten liian pitkälle asetettu tavoitetila aiheuttaa poikkeuksen puuttuvasta toteutuksesta. Lipun oletusarvo on `vahvistettavana huoltajalla` (`ApplicationStatus.SENT`).
 
 ## Kuntakohtaisia huomioita
 
