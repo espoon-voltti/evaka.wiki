@@ -6,7 +6,7 @@ eVaka-järjestelmä voidaan asettaa arkistoimaan lapsen asiakirjoja Espoon Särm
 
 Asiakirjan ulkoiseen arkistointiin voi vaikuttaa dokumenttipohjan luonnin ja muokkauksen yhteydessä. Dokumenttipohjaan voidaan asettaa seuraavat arkistointiin vaikuttavat kentät:
 - Prosessitunnus (processDefinitionNumber)
-- Arkistointiaika kuukausissa (archiveDurationMonths) 
+- Arkistointiaika kuukausissa (archiveDurationMonths)
 - Asiakirja arkistoitavissa ulkoiseen arkistoon (archiveExternally)
 <img width="456" alt="image" src="https://github.com/user-attachments/assets/aa32f4fc-0bec-45db-99c3-adc60b6b1d33" />
 
@@ -25,7 +25,7 @@ Arkistointipainikkeen kautta asiakirja merkitään arkistoitavaksi, minkä jälk
 
 ## Java-luokkien generointi Särmä-skeemasta
 
-Särmä-arkiston XML-skeemat (XSD) sijaitsevat `sarmamodel`-moduulissa . Näistä skeemoista generoidaan Java-luokat käyttämällä JAXB (Java Architecture for XML Binding) teknologiaa. Luokkien generointi on määritelty moduulin `build.gradle.kts`-tiedostossa.
+Särmä-arkiston XML-skeemat (XSD) sijaitsevat `sarmamodel`-moduulissa. Näistä skeemoista generoidaan Java-luokat käyttämällä JAXB (Java Architecture for XML Binding) teknologiaa. Luokkien generointi on määritelty moduulin `build.gradle.kts`-tiedostossa.
 
 Generointiprosessi toimii seuraavasti:
 
@@ -49,18 +49,20 @@ Metatietojen päärakenne on seuraava:
     - DocumentDescription (sisältää asiakirjan ja lapsen perustiedot)
     - Format (tiedostomuoto, PDF)
     - Creation (asiakirjan luontitiedot)
-    - Policies (säilytys- ja salassapitosäännöt)
+    - Policies (säilytys-, salassapito-, turvallisuus- ja suojelusäännöt)
     - CaseFile (prosessitiedot)
 
 Metatiedot sisältävät mm. seuraavat tiedot:
 - Asiakirjan yksilöivät tunnisteet: uniikki [tehtävänumero](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit%2C-metatiedot-ja-arkistointi) ja eVakan sisäinen asiakirjan UUID
+- Tehtäväluokitustunnus: poimitaan lomakepohjan tiedoista
 - Asiakirjan tyyppi ja kieli
 - Lapsen nimi, henkilötunnus ja syntymäaika
-- Asiakirjan salassapitosäännöt ja -aika: Poimitaan lomakepohjan tiedoista
+- Asiakirjan salassapitosäännöt ja -aika: poimitaan lomakepohjan tiedoista
 - Asiakirjan luonti- ja valmistumisaika: poimitaan asiakirjan created aikaleimasta sekä prosessihistorian valmistumismerkinnästä. Mikäli valmistumismerkintää ei löydy, poimitaan joko lomakepohjan viimeinen voimassaolopäivä tai ensimmäinen 31.7. päivämäärä joka on created aikaleman jälkeen.
 - Prosessitunnus: Poimitaan lomakepohjan tiedoista
 - Asiakirjan käsittelijät: Poimitaan [tilahistoriasta](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit%2C-metatiedot-ja-arkistointi)
-
+- Säilytyssääntö: määräytyy asiakirjan tyypin mukaan
+- Turvallisuussääntö ja suojeluluokka: kiinteät arvot
 
 Metadatan XML-muuntamiseen käytetään JAXB työkaluja: `marshalMetadata`-funktio käyttää `JAXBContext`ia muuttamaan Java-objektit XML-muotoon. Tässä hyödynnetään sarmamodel-moduulissa generoituja luokkia, kuten `RecordMetadataInstance`, `StandardMetadataType`, `PolicyConfiguration`, jne.
 
@@ -71,13 +73,12 @@ Kun valmis asiakirja merkitään ulkoiseen arkistoon vietäväksi, järjestelmä
 1. Haetaan asiakirjan tiedot tietokannasta
 2. Tarkistetaan, että asiakirja on arkistoitavissa (template.archiveExternally = true)
 3. Haetaan asiakirjaan liittyvät metatiedot ja lapsen tiedot
-4. Haetaan asiakirjan PDF-tiedosto S3:sesta
+4. Haetaan asiakirjan PDF-tiedosto S3:sta
 5. Muodostetaan XML-muotoinen metatieto
 6. Lähetetään asiakirja ja metatieto Särmä-järjestelmään
 7. Merkitään asiakirja arkistoiduksi asettamalla aikaleima tietokannan `child_document.archived_at` -kenttään, mikäli arkistointi onnistui
 
 ## Särmä API -kutsut
-
 Integraatio käyttää Särmä-järjestelmän HTTP API:a asiakirjojen arkistointiin. API-kutsu tehdään `SärmäHttpClient`-luokan kautta.
 
 ### HTTP POST-kutsu (operation_id PUT)
@@ -113,7 +114,7 @@ Vastauksen käsittelyssä tarkistetaan tilakoodi ja poimitaan instance_id lokitu
 
 ## Konfigurointi
 
-Särmä integraatio otetaan käyttöön eVaka servicen ympäristömuuttujalla:
+Särmä-integraatio otetaan käyttöön eVaka servicen ympäristömuuttujalla:
 
 | Ympäristömuuttuja | Kuvaus |
 | ----------------- | ------ |
@@ -142,3 +143,14 @@ Arkistointiprosessissa voi tapahtua virhetilanteita monessa eri vaiheessa:
 - Särmä-järjestelmä palauttaa virheen
 
 Virhetilanteissa arkistointiprosessi keskeytyy ja virhe lokitetaan. Arkistointia voidaan yrittää myöhemmin uudelleen. Kun arkistointiprosessi myöhemmin automatisoidaan `ScheduledTask` pohjaiseksi, se käynnistää `AsyncJobit` niin, että niissä on määritelty `retryCount`-parametri, jolloin arkistoon viemistä koitetaan uudestaan.
+
+## Toteutuksen yksityiskohdat
+
+- Arkistointiprosessi on toteutettu palveluluokassa `ArchiveChildDocumentService`, joka rekisteröi asynkronisen handlerin `AsyncJobRunner`iin.
+- Varsinainen arkistointilogiikka on funktiossa `uploadToArchive`, joka hakee tarvittavat tiedot, muodostaa metadatan ja lähettää asiakirjan Särmä-arkistoon.
+- Metadatan muodostus tapahtuu `createDocumentMetadata`-funktiolla, joka hyödyntää useita apufunktioita mm. salassapito-, säilytys- ja turvallisuussääntöjen muodostukseen.
+- Metadatan serialisointi XML:ksi tehdään `marshalMetadata`-funktiolla.
+- Virhetilanteissa prosessi keskeytyy ja virheestä heitetään poikkeus sekä kirjataan lokiin.
+- Onnistuneen arkistoinnin jälkeen asiakirja merkitään arkistoiduksi tietokantaan.
+
+Lisätietoja ja skeemakuvaukset löytyvät sarmamodel-moduulista ja sen XSD-tiedostoista.
