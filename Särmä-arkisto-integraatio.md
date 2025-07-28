@@ -66,6 +66,21 @@ Metatiedot sisältävät mm. seuraavat tiedot:
 
 Metadatan XML-muuntamiseen käytetään JAXB työkaluja: `marshalMetadata`-funktio käyttää `JAXBContext`ia muuttamaan Java-objektit XML-muotoon. Tässä hyödynnetään sarmamodel-moduulissa generoituja luokkia, kuten `RecordMetadataInstance`, `StandardMetadataType`, `PolicyConfiguration`, jne.
 
+## Asiakirjan tyypin ja säilytyssäännön valinta asiakirjatyypeittäin
+
+Arkistoon vietävän asiakirjan tyyppi ja säilytyssääntö määräytyy lomakepohjan tyypin perusteella `ChildDocumentType`.
+
+- Asiakirjan tyyppi (asiakirjatyyppi `documentType` / asiakirjatyypin tarkenne `documentTypeSpecifier`):
+  - VASU, MIGRATED_VASU: "Suunnitelma" / "Varhaiskasvatussuunnitelma"
+  - LEOPS, MIGRATED_LEOPS: "Suunnitelma" / "Lapsen esiopetuksen oppimissuunnitelma LEOPS"
+  - HOJKS: "Suunnitelma" / "Henkilökohtaisen opetuksen järjestämistä koskeva suunnitelma HOJKS"
+  - PEDAGOGICAL_ASSESSMENT: "Arvio" / "Pedagoginen arvio"
+  - PEDAGOGICAL_REPORT: "Selvitys" / "Pedagoginen selvitys"
+
+- Säilytyssääntö `RetentionPolicy`:
+  - PEDAGOGICAL_ASSESSMENT, PEDAGOGICAL_REPORT: säilytysaika 28 vuotta lapsen syntymästä, `trigger` "YearsFromCustomerBirthDate", säilytysajan peruste `annotation` "Perusopetuslaki (628/1998) 16 a §"
+  - Muut asiakirjatyypit: säilytysaika "InPerpetuity", säilytysajan peruste `annotation` "KA/13089/07.01.01.03.01/2018"
+
 ## Arkistointiprosessi
 
 Kun valmis asiakirja merkitään ulkoiseen arkistoon vietäväksi, järjestelmä luo asynkronisen tehtävän (`AsyncJob.ArchiveChildDocument`), joka hoitaa asiakirjan arkistoinnin Särmä-järjestelmään. Arkistointiprosessi sisältää seuraavat vaiheet:
