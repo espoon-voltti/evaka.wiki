@@ -5,9 +5,11 @@ eVaka-järjestelmä voidaan asettaa arkistoimaan lapsen asiakirjoja Espoon Särm
 ## Arkistointi käyttöliittymässä
 
 Asiakirjan ulkoiseen arkistointiin voi vaikuttaa dokumenttipohjan luonnin ja muokkauksen yhteydessä. Dokumenttipohjaan voidaan asettaa seuraavat arkistointiin vaikuttavat kentät:
+- Siirrettävä ulkoiseen arkistoon ennen poistoa (archiveExternally)
+- Asiakirjan tyyppi. Tästä johdetaan Särmään tallannettava asiakirjan tyyppi ja säilytyssääntö
 - Prosessitunnus (processDefinitionNumber)
 - Arkistointiaika kuukausissa (archiveDurationMonths)
-- Asiakirja arkistoitavissa ulkoiseen arkistoon (archiveExternally)
+- Salassapitosäännöt
 <img width="456" alt="image" src="https://github.com/user-attachments/assets/aa32f4fc-0bec-45db-99c3-adc60b6b1d33" />
 
 
@@ -17,9 +19,9 @@ Työntekijäkäyttöliittymässä arkistointitoiminto näkyy asiakirjan lukutila
 1. Front-endin feature flag `archiveIntegrationEnabled` on asetettu käyttöön
 2. Käyttäjällä on oikeus arkistoida kyseinen asiakirja (`ARCHIVE`-oikeus)
 3. Asiakirjaa ei ole jo arkistoitu
-4. Asiakirja on merkattu ulkoisesti arkistoitavaksi
+4. Asiakirja on merkattu ulkoisesti arkistoitavaksi "Siirrettävä ulkoiseen arkistoon ennen poistoa"
 
-Arkistointipainikkeen kautta asiakirja merkitään arkistoitavaksi, minkä jälkeen arkistointi tapahtuu asynkronisesti taustaprosessina.
+Arkistointipainikkeen kautta asiakirja merkitään arkistoitavaksi, minkä jälkeen arkistointi tapahtuu asynkronisesti taustaprosessina. Kun asiakirja on onnistuneesti arkistoitu, "Arkistoi"-painikkeen yhteydessä näytetään arkistoonvientiaika. Jos arkistointi epäonnistuu, virheen yksityiskohdat löytyvät eVaka servicen logeilta.
 
 <img width="1581" alt="image" src="https://github.com/user-attachments/assets/2ac10c65-af38-4c0b-97a4-bf4260bf0ba2" />
 
@@ -57,7 +59,7 @@ Metatiedot sisältävät mm. seuraavat tiedot:
 - Tehtäväluokitustunnus: poimitaan lomakepohjan tiedoista
 - Asiakirjan tyyppi ja kieli
 - Lapsen nimi, henkilötunnus ja syntymäaika
-- Asiakirjan salassapitosäännöt ja -aika: poimitaan lomakepohjan tiedoista
+- Asiakirjan salassapitosäännöt ja -aika: poimitaan lomakepohjalle kirjatuista tiedoista
 - Asiakirjan luonti- ja valmistumisaika: poimitaan asiakirjan created aikaleimasta sekä prosessihistorian valmistumismerkinnästä. Mikäli valmistumismerkintää ei löydy, poimitaan joko lomakepohjan viimeinen voimassaolopäivä tai ensimmäinen 31.7. päivämäärä joka on created aikaleman jälkeen.
 - Prosessitunnus: Poimitaan lomakepohjan tiedoista
 - Asiakirjan käsittelijät: Poimitaan [tilahistoriasta](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit%2C-metatiedot-ja-arkistointi)
