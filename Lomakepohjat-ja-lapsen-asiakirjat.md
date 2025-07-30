@@ -31,11 +31,11 @@ Tämän tyyppiset lomakkeet siirretään automaattisesti Valmis-tilaan ja julkai
 
 Tilat: Luonnos, Valmis
 
-## Kuntalaisen lomake - perus
+## Huoltajan kanssa täytettävä asiakirja
 
 Tilat: Luonnos, Täytettävänä huoltajalla, Valmis
 
-Kuntalaisen lomake avataan henkilöstön toimesta, jonka huoltaja voi täyttää vahvasti tunnistautuen ja lähettää takaisin henkilöstölle. Kyseisiä lomakkeita voivat olla esimerkiksi: medialupalomake ja varhaiskasvatuksen aloituskeskustelulomake.
+Kuntalaisen asiakirja avataan henkilöstön toimesta, jonka huoltaja voi täyttää vahvasti tunnistautuen ja lähettää takaisin henkilöstölle. Kyseisiä lomakkeita voivat olla esimerkiksi: medialupalomake ja varhaiskasvatuksen aloituskeskustelulomake.
 
 _TODO_
 
