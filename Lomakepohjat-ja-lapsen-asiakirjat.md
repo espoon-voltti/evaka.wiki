@@ -35,7 +35,9 @@ Tilat: Luonnos, Valmis
 
 Tilat: Luonnos, Täytettävänä huoltajalla, Valmis
 
-Kuntalaisen asiakirja avataan henkilöstön toimesta, jonka huoltaja voi täyttää vahvasti tunnistautuen ja lähettää takaisin henkilöstölle. Kyseisiä lomakkeita voivat olla esimerkiksi: medialupalomake ja varhaiskasvatuksen aloituskeskustelulomake.
+Huoltajalle julkaistava asiakirja avataan henkilöstön toimesta, jonka huoltaja voi täyttää vahvasti tunnistautuen ja lähettää takaisin henkilöstölle. Kyseisiä lomakkeita voivat olla esimerkiksi: medialupalomake ja varhaiskasvatuksen aloituskeskustelulomake.
+
+Asiakirjan voi avata ja lähettää lapsen tiedoissa olevan Lapsen asiakirjat-välilehdestä. Asiakirjan voi lähettää myös useammalle lapsella yksikön ryhmät-välilehdeltä halutun ryhmän alaosasta. Asiakirjan voi lähettää vain, jos lapsella on olemassa oleva aktiivinen sijoitus.
 
 _TODO_
 
