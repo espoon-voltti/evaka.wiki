@@ -20,7 +20,7 @@
 - [[Laskujen muodostus|Laskujen-muodostus]]
 - [[Perhesuhteet-(laskutus)]]
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
-- [[Asianhallintaprosessit, metatiedot ja arkistointi]]
+- [[Asianhallintaprosessit ja metatiedot]]
 - [[Päätökset]]
 - [[Lomakepohjat ja lapsen asiakirjat]]
 - [[Viestintä]]
