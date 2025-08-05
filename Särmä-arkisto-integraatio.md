@@ -13,7 +13,7 @@ Asiakirjan ulkoiseen arkistointiin voi vaikuttaa dokumenttipohjan luonnin ja muo
 <img width="456" alt="image" src="https://github.com/user-attachments/assets/aa32f4fc-0bec-45db-99c3-adc60b6b1d33" />
 
 
-Kun lomakepohja on luotu "Siirrettävä ulkoiseen arkistoon ennen poistoa" -asetuksella, sillä luodut asiakirjat arkistoidaan Särmä-arkistoon ennen niiden poistamista järjestelmästä.
+Kun lomakepohja on luotu "Siirrettävä ulkoiseen arkistoon ennen poistoa" -asetuksella, sillä luodut asiakirjat arkistoidaan Särmä-arkistoon ennen niiden poistamista järjestelmästä. Asiakirjojen poistamistoimintoa ei ole vielä toteutettu.
 
 Työntekijäkäyttöliittymässä arkistointitoiminto näkyy asiakirjan lukutilassa "Arkistoi"-painikkeena, kun:
 1. Front-endin feature flag `archiveIntegrationEnabled` on asetettu käyttöön
