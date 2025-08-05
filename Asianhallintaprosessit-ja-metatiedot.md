@@ -1,4 +1,4 @@
-# Asianhallintaprosessit
+# # Asianhallintaprosessit
 
 Evakassa on toteutettu seuraavat asianhallintaprosessit:
 * Palvelun hakeminen (vaka-, esiopetus- tai kerhohakemus)
@@ -37,6 +37,3 @@ Tilaan `INITIAL` mennään kun päätösluonnos luodaan. Tilaan `PREPARATION` me
 
 ### Pedagogiset asiakirjat
 Tilaan `INITIAL` mennään kun asiakirja luodaan. Tilaan `COMPLETED` mennään kun asiakirja siirtyy valmis-tilaan. Jos valmis-tilassa oleva asiakirja palautetaan aiempaan tilaan, perutaan myös asianhallinnallinen tilasiirtymä `COMPLETED` tilaan.
-
-# Arkistointi
-todo
