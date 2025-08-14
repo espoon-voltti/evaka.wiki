@@ -20,6 +20,7 @@
 ## Kevytkirjautumistunnuksilla käytössä olevat toiminnallisuudet
  * Kevyesti kirjautuneena huoltaja voi:
  - Nähdä kalenterin ja lisätä läsnä- ja poissaoloja
+ - Hakea pitkää poissaoloa esiopetuksesta
  - Nähdä, varata ja perua keskusteluajan
  - Lukea ja lähettää viestejä (pl. arkaluontoisiksi merkityt) 
  - Tarkastella päivittäistä varhaiskasvatusaikaa ja tarkastella palveluntarpeen muutoshakemuksia
