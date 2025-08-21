@@ -39,8 +39,6 @@ Läsnäololeimaukset lähetetään kerran yössä ajanjaksolle kuluvasta päivä
 
 # Valvonta ja virhetilanteiden hallinta
 
-Linkity-integraation toimintaa voi seurata normaaleista evaka-servicen sovelluslokeista. Tuotannon virhetilanteista tulee viesti #evaka-alerts Slack-kanavalle.
-
 Ajastettujen ajojen päätyessä virhetilanteeseen ne on konfiguroitu yrittämään ajoa uudestaan viiden minuutin välein niin kauan, kunnes ajo onnistuu, tai koittaa hetki 24 tunnin päässä, jolloin on ajon seuraava ajastus. Työvuorojen haun viikkokohtaisissa ajoissa tapahtuva virhetilanne koskee vain kyseisen viikon ajoa, ja onnistuneiden viikkokohtaisten ajojen työvuorot luetaan sisään eVakaan.
 
 Linkityn tuen sähköposti: support@linkity.net
