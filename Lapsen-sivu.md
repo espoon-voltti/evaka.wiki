@@ -74,9 +74,14 @@ Pedagogiset asiakirjat:
 
 Muut päätökset:
 
-- Kehityksessä...
+Muut päätökset pitää sisällään kuntakohtaisia päätöksiä, joita kunnassa on otettu käyttöön. Yleisimpiä päätöksiä ovat lapsen tukea koskevat päätökset, esim.
+- Päätös tuesta varhaiskasvatuksessa
+- Päätös tuesta esiopetuksessa
+- Päätös pidennetystä oppivelvollisuudesta
+- Päätös muista opetuspalveluista
+- Päätös esiopetuksen poikkeavasta järjestämisestä lapsen terveydentilasta johtuvasta syystä
 
-Pääkäyttäjä luo lomakepohjat.
+Pääkäyttäjä luo asiakirjapohjat.
 
 Lomakkeen tilat ovat luonnos (ei näy huoltajalle), julkaise huoltajalle (luonnos/muutokset näkyvät huoltajalle) ja julkaise valmis- tilassa (tila, jonka jälkeen ei voi enää kirjata ja asiakirja on julkaistu huoltajalle).
 
