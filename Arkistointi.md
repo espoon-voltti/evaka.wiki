@@ -7,11 +7,20 @@ Arkistointi-integraation toteutukset ovat lähtökohtaisesti dokumenttityyppikoh
 
 ## Lasten asiakirjojen arkistointi
 
-Lasten asiakirjakokonaisuuden arkistointikohtaiset metatiedot syötetään luotaviin asiakirjapohjiin. Pohjaan merkitään myös arkistointitarve. Lähtökohtaisesti kaikki arkistointitarpeellisiksi merkittyjen pohjien asiakirjat arkistoidaan integraation avulla. Pohjiin syötetyt tiedot mahdollistavat suoraviivaisemman arkistointimateriaalin kokoamisen ja tavan hallita arkistointitarvetta.
+Kun asiakirjapohja asetetaan arkistoitavaksi siihen tulee syöttää arkistoinnin metatiedot: asiatunnus, salassapidettävyystiedot ja säilytysaika. 
 
-Arkistointia varten kerätään asiakirjan metatiedot mukaanlukien asiatunnus, säilytysaika ja salassapitoluokitus. Lisäksi saatavilla on asianhallintaprosessin tiedot `case_process` taulusta. Asianhallintarakenteen perusteella arkistoitavalle dokumentille voidaan määritellä yksilöivä tunniste koostuen asiatunnuksesta, asiakirjan vuodesta ja näiden yhdistelmälle ylläpidettävästä juoksevasta numerosta.
+Ensisijaisesti lasten asiakirjoista arkistoidaan seuraavat:
+- Vasu (Varhaiskasvatussuunnitelma) 
+- Leops (Lapsen esiopetuksen oppimissuunnitelma) 
+- Hojks (Henkilökohtaisen opetuksen järjestämistä koskeva suunnitelma) 
+- pedagoginen arvio 
+- pedagoginen selvitys
 
-Mukautuskohtaiselle toteutukselle tarjotaan asiakirjapohjan, asianhallintarakenteen, asiakirjaan liittyvän henkilön ja dokumenttisisällön tiedot. Lisäksi tarjotaan arkistointiprosessin laukaisseen tahon identifioiva tunnus, jolla voidaan erotella automaattiset ja käsin käynnistetyt arkistointioperaatiot. Näiden avulla mukautuskohtaisen integraation tulee koostaa arkistointirajapintaansa vastaava metatietodokumentaatio ja toimittaa eteenpäin PDF-dokumenttisisältö.
+Systemaattisen integraation kautta tehtävän arkistoinnin piirissä ovat kuitenkin kaikki arkistointitarpeellisiksi merkittyjen pohjien asiakirjat. Pohjiin syötetyt tiedot mahdollistavat yhtenäisen ja suoraviivaisemman arkistointimateriaalin kokoamisen kaikille asiakirjapohjamallilla luoduille dokumenteille.
+
+Pohjaan kirjattujen metatietojen lisäksi arkistointi-integraation saataville tuodaan asianhallintaprosessin tiedot `case_process` taulusta. Asianhallintarakenteen perusteella arkistoitavalle dokumentille voidaan määritellä yksilöivä tunniste koostuen asiatunnuksesta, asiakirjan vuodesta ja näiden yhdistelmälle ylläpidettävästä juoksevasta numerosta.
+
+Näiden lisäksi tarjolle nostetaan asiakirjaan liittyvän henkilön ja dokumenttisisällön tiedot. Lisäksi tarjotaan arkistointiprosessin laukaisseen tahon identifioiva tunnus, jolla voidaan erotella automaattiset ja käsin käynnistetyt arkistointioperaatiot. Näiden avulla mukautuskohtaisen integraation tulee koostaa arkistointirajapintaansa vastaava metatietodokumentaatio ja toimittaa eteenpäin PDF-dokumenttisisältö.
 
 ## Muiden dokumenttien arkistointi
 
