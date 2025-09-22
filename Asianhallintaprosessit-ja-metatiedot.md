@@ -1,4 +1,4 @@
-# # Asianhallintaprosessit
+# Asianhallintaprosessit
 
 Evakassa on toteutettu seuraavat asianhallintaprosessit:
 * Palvelun hakeminen (vaka-, esiopetus- tai kerhohakemus)
