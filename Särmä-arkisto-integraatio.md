@@ -55,14 +55,14 @@ Metatietojen päärakenne on seuraava:
     - CaseFile (prosessitiedot)
 
 Metatiedot sisältävät mm. seuraavat tiedot:
-- Asiakirjan yksilöivät tunnisteet: uniikki [tehtävänumero](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit%2C-metatiedot-ja-arkistointi) ja eVakan sisäinen asiakirjan UUID
+- Asiakirjan yksilöivät tunnisteet: uniikki [tehtävänumero](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit-ja-metatiedot) ja eVakan sisäinen asiakirjan UUID
 - Tehtäväluokitustunnus: poimitaan lomakepohjan tiedoista
 - Asiakirjan tyyppi ja kieli
 - Lapsen nimi, henkilötunnus ja syntymäaika
 - Asiakirjan salassapitosäännöt ja -aika: poimitaan lomakepohjalle kirjatuista tiedoista
 - Asiakirjan luonti- ja valmistumisaika: poimitaan asiakirjan created aikaleimasta sekä prosessihistorian valmistumismerkinnästä. Mikäli valmistumismerkintää ei löydy, poimitaan joko lomakepohjan viimeinen voimassaolopäivä tai ensimmäinen 31.7. päivämäärä joka on created aikaleman jälkeen.
 - Prosessitunnus: Poimitaan lomakepohjan tiedoista
-- Asiakirjan käsittelijät: Poimitaan [tilahistoriasta](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit%2C-metatiedot-ja-arkistointi)
+- Asiakirjan käsittelijät: Poimitaan [tilahistoriasta](https://github.com/espoon-voltti/evaka/wiki/Asianhallintaprosessit-ja-metatiedot)
 - Säilytyssääntö: määräytyy asiakirjan tyypin mukaan
 - Turvallisuussääntö ja suojeluluokka: kiinteät arvot
 
