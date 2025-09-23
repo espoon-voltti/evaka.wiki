@@ -38,6 +38,13 @@ Toiminto on oletuksena käytettävissä pääkäyttäjän roolilla.
 
 ### Turku
 
+Turussa esiopetuspaikka määräytyy oppilaaksiottoprosessin mukaisesti. Käytännössä periaatteet ovat seuraavat:
+
+1. Esiopetuspaikka osoitetaan lapsen kotiosoitteen mukaisen oppilasalueen esiopetusyksiköstä, joka sijaitsee Turun kaupungin ylläpitämässä peruskoulussa tai Turun kaupungin ylläpitämän peruskoulun yhteydessä tai pihapiirissä sijaitsevassa päiväkodissa, taikka oppilasalueen muusta erillisestä Turun kaupungin ylläpitämästä esiopetusyksiköstä.
+2. Esiopetuspaikka osoitetaan kunnallisesta päiväkodista.
+3. Esiopetuspaikka osoitetaan Turun kaupungin kulloinkin voimassa olevan päätöksen mukaisesta yksityisestä esiopetusyksiköstä.
+Lähtökohtana on, ettei laste siirretä esiopetusta varten päiväkodista toiseen.
+
 Turussa esiopetuspaikkojen järjestämiseen käytetään ulkoista optimointityökalua. eVakasta otetaan yllä olevat raportit, jotka ajetaan optimointityökaluun. Kun optimointi on tehty, tiedot siirretään eVakan pääkäyttäjän toimesta takaisin eVakaan, jossa tiedoista tulee eVakan esiopetushakemuksia. Hakemusten käsittelyprosessi menee kunnan toimintatavan mukaisesti.
 
 ### Tampere
