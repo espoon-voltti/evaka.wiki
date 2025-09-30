@@ -38,6 +38,7 @@
   - [[Nekku ruokatilausintegraatio|Nekku ruokatilausintegraatio]]
   - [[Arkistointi|Arkistointi]]
     - [[Särmä-arkisto-integraatio|Särmä-arkisto-integraatio]]
+  - [[BI|BI-integraatio]]
 - Tarkempi tekninen dokumentaatio:
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
