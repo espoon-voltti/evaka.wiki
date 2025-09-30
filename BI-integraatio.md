@@ -2,7 +2,7 @@ eVaka luo ja lähettää säännöllisesti Business Intelligence -raportit (BI).
 
 ## Lähetettävät tiedot
 
-Loogisella tasolla lähetetään seuraavat tiedot kukin omana csv-tyyppisenä tiedostonaan:
+BI:hin lähetään tiedot mm:
 
 * Sijoitukset ja palveluntarpeet
 * Poissaolot
@@ -15,4 +15,4 @@ Ajantasainen tarkka lista raporteista löytyy täältä: https://github.com/espo
 
 ## Tekninen toteutus
 
-Ajastettu kutsu `EspooBiJob.sendBiTable`-funktioon luo kaikista lähetettävistä raporteista kustakin muistinvaraisen CSV-tiedoston ja lähettää sen http `text/csv` -tyyppisenä REST kutsuna BI-palveluun. Lokeille tulostetaan teksti `Sending BI CSV file <tiedoston nimi>`. Onnistuneesta lähetyksestä tulostetaan tiedoston nimi ja koko,  esimerkiksi `Sent BI CSV file evaka_assistance_need_preschool_decisions_1759180282875.csv successfully (40984 bytes)`.
+Ajastettu kutsu `EspooBiJob.sendBiTable`-funktioon luo kaikista lähetettävistä raporteista kustakin muistinvaraisen CSV-tiedoston ja lähettää sen BI-palveluun http `text/csv` -tyyppisenä REST -kutsuna. Lokeille tulostetaan teksti `Sending BI CSV file <tiedoston nimi>`. Onnistuneesta lähetyksestä tulostetaan tiedoston nimi ja koko,  esimerkiksi `Sent BI CSV file evaka_assistance_need_preschool_decisions_1759180282875.csv successfully (40984 bytes)`.
