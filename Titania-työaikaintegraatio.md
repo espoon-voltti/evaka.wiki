@@ -13,6 +13,8 @@ Syykoodit ovat seuraavat:
 - Perusteltu muutos - lasketaan käyttöasteeseen
 - Työasia - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa
 - Koulutus - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa
+- Muu syy (oma) - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa
+- Muu syy (lapsi) - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa 
 
 Työaikaleimaukset haetaan eVakasta Titaniaan manuaalisesti Titanian toiminnanohjausliittymästä.
 
