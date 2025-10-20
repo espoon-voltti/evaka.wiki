@@ -8,7 +8,12 @@ Ruoat tilataan läsnäolojen perusteella. Tarkemmat tiedot kohdasta 'Läsnäoloj
 eVakaan asetetaan ryhmälle Nekku asiakasnumero. Tilaus tehdään maanantaina aamuyöstä aina kahden viikon päähän. Tilaukset tehdään ryhmittäin ja asiakasnumeroittain perustuen lasten läsnäolotietoihin. Tarkempi päättely kohdassa `Läsnäolojen päättely`.
 
 # Tilauksen tarkentaminen Nekkuun
-eVaka tarkentaa tilausta joka päivä seuraavalle päivälle ryhmäkohtaisesti. Tällöin keittiö tietää, että mitä ruokia sulatetaan seuraavalle päivälle. Tarkennukset eVaka muodostaa klo 9:30 mennessä joka aamu.
+
+eVaka tekee kaksi erilaista tarkentavaa tilausta Nekkuun. Molemmat tarkentavat tilaukset tehdään ryhmäkohtaisesti.
+
+1) Ensimmäinen tarkentava tilaus tapahtuu neljä päivää ennen tilaushetkeä. Ensimmäinen tarkentava tilaus tehdään aamuyöstä klo 5. 
+
+2) Toinen tarkentava tilaus tapahtuu päivää ennen. Toinen tarkentava tilaus tehdään klo 9:30. Tällöin keittiö tietää, että mitä ruokia sulatetaan seuraavalle päivälle.
 
 # Erityisruokavalioiden tilaaminen
 Koska Nekku rakentuu verkkokauppa-alustan päälle, siinä ei ole mitään yksikäsitteistä rajapintaa erityisruokavalioiden tilaamiseen. Sen sijaan se osaa kuvata eVakalle erityisruokavalioihin liittyvät kentät ja vaihtoehdot, jotka aterioiden tilaussivulla olisi niitä varten. Tämä data ei itsessään ole millään tavalla koneluettavaa, vaan sen perusteella kasataan käyttöliittymään dynaamisesti oikeanlaiset kentät Nekusta saatuine selitteineen. Niihin syötetyt arvot puolestaan tallennetaan muodossa, jossa Nekku haluaa ne tilauksen yhteydessä ottaa vastaan.
@@ -35,6 +40,8 @@ Tilausraportilla näkyy tiedot tehdyistä tilauksista Nekkuun. Tämä vastaa eVa
 
 Tilausraportilta päiväkodin johtaja ja henkilökunta voivat tarkastaa Nekkuun menneet tilaukset.
 ![img_2.png](images/NekkuTilausraportti.png)
+
+
 
 # Asetukset
 * Ryhmäkohtainen Nekku asiakasnumero
@@ -65,3 +72,7 @@ Asettamalla front-end feature flag `nekkuIntegration` `true`ksi voidaan näyttä
 - `evaka.integration.nekku.url`: Nekku-rajapinnan URL "...wp-json/wc-ceepos-nekku/v1/ asti"`
 - `evaka.integration.nekku.apikey`: API Key
 - `nekkuMealDeductionFactor`: FeatureConfigiin lisäys, jos halutaan vähentää automaattisesti esim. (nekkuMealDeductionFactor = 0.9) 10% ei erityisruokavalion tilauksista 
+
+# Yleisesti tunnetut virheet
+
+
