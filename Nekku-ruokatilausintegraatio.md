@@ -1,15 +1,17 @@
 # Yleiskuvaus
-Ruokatilausintegraatio tekee läsnäolovarauksiin perustuvat ruokatilaukset käyttäen Nekku-rajapintaa. Tilattavia ruokia ovat: aamupala, lounas, välipala, päivällinen ja iltapala. Lisää tietoa kohdista `Tilauksen tekeminen Nekkuun` ja `Tilauksen tarkentaminen Nekkuun`. 
+Ruokatilausintegraatio tekee läsnäolovarauksiin perustuvat ruokatilaukset käyttäen Nekku-rajapintaa. Mahdollisia tilattavia ruokia ovat: aamupala, lounas, välipala, päivällinen ja iltapala. Lisää tietoa kohdista `Tilauksen tekeminen Nekkuun` ja `Tilauksen tarkentaminen Nekkuun`. 
 
 Ruoat tilataan läsnäolojen perusteella. Tarkemmat tiedot kohdasta 'Läsnäolojen päättely'.
 
 
 # Tilauksen tekeminen Nekkuun
-eVakaan asetetaan ryhmälle Nekku asiakasnumero. Tilaus tehdään maanantaina aamuyöstä aina kahden viikon päähän. Tilaukset tehdään ryhmittäin ja asiakasnumeroittain perustuen lasten läsnäolotietoihin. Tarkempi päättely kohdassa `Läsnäolojen päättely`.
+eVakaan asetetaan ryhmälle Nekku asiakasnumero. Tämä käynnistää ryhmälle tehtävän tilauksen.
+
+Viikkotilaus tehdään 11 arkipäivää ennen, eli perjantaina aamuyöstä aina kahden viikon päähän. Tilaukset tehdään ryhmittäin ja asiakasnumeroittain perustuen lasten läsnäolotietoihin. Viikkotilaukset tehdään viikko kerrallaan. Tarkempi päättely kohdassa `Läsnäolojen päättely`.
 
 # Tilauksen tarkentaminen Nekkuun
 
-eVaka tekee kaksi erilaista tarkentavaa tilausta Nekkuun. Molemmat tarkentavat tilaukset tehdään ryhmäkohtaisesti.
+eVaka tekee kaksi erilaista tarkentavaa tilausta Nekkuun. Molemmat tarkentavat tilaukset tehdään ryhmäkohtaisesti. Tarkentavat tilaukset ovat päiväkohtaisia.
 
 1) Ensimmäinen tarkentava tilaus tapahtuu neljä päivää ennen tilaushetkeä. Ensimmäinen tarkentava tilaus tehdään aamuyöstä klo 5. 
 
@@ -35,13 +37,27 @@ Lapselle tilataan päiväkodin esiopetusaikana tarjottavat ruoat.
 
 # Tilausraportti
 Tilausraportilla näkyy tiedot tehdyistä tilauksista Nekkuun. Tämä vastaa eVakan tekemiä Nekku-tilauksia.
-* Viikkotilaus tehdään 3vk päähän. Viikkotilaus tehdään 11 arkipäivää ennen perjantaisin aamuyöstä.
-* Päivittäistä tilausta tarkennetaan edellisenä päivänä
 
-Tilausraportilta päiväkodin johtaja ja henkilökunta voivat tarkastaa Nekkuun menneet tilaukset.
+Tilausraportilta päiväkodin johtaja ja henkilökunta voivat tarkastaa Nekkuun menneet tilaukset. Tilausraportilta voidaan myös ladata tilausraportti exceliin.
 ![img_2.png](images/NekkuTilausraportti.png)
 
+Tilausraportille tulee myös tilausvirheet. Katso kohta `Yleisesti tunnetut virheet`
 
+# Yleisesti tunnetut virheet
+
+Tilausraportille tulee päiväkohtaisesti tilaukset, mutta myös tilausvirheet. Alla on listattu yleisesti tunnettuja virheitä ja niiden korjausehdotuksia.
+
+_Could not find any customer with given date: DATE groupId=GUID_
+- Nekkuun ei ole määritetty yhtään asiakasta ryhmään syötetylle asiakasnumerolle kyseisellä tilauspäivällä. Ota yhteyttä Nekku-ylläpitäjään.
+- Yleensä tällainen ongelma tulee, jos esim. yritetään tilata ruokaa viikonlopulle esim. jatketun yksikön päiväkodille.
+
+_Found too many Nekku Products from database with customertype=CUSTOMERTYPE optionsId= mealtype=VEGETABLE mealtime=BREAKFAST_
+- Nekku "Customer type"-tiedossa on kaksi samanlaista tuoteriviä, eikä eVaka osaa päätellä kumman se valitsee
+- Tuoterivillä pitää olla vain yksi esiintymä kombolla: meal_type, meal_time, options_id
+- Voit hakea kaikki asiakastyyppiin sidotut tuotteet seuraavalla SQL lauseella: SELECT * FROM nekku_product WHERE 'CUSTOMERTYPE' = ANY(customer_types) ORDER BY meal_time;
+
+_Failed to send meal order to Nekku: date=DATE, groupId=GUID,error=${e.localizedMessage}_
+- Nekkuun ei saada yhteyttä eVakan suunnalta. Ota yhteyttä Nekku-ylläpitäjään.
 
 # Asetukset
 * Ryhmäkohtainen Nekku asiakasnumero
@@ -72,7 +88,3 @@ Asettamalla front-end feature flag `nekkuIntegration` `true`ksi voidaan näyttä
 - `evaka.integration.nekku.url`: Nekku-rajapinnan URL "...wp-json/wc-ceepos-nekku/v1/ asti"`
 - `evaka.integration.nekku.apikey`: API Key
 - `nekkuMealDeductionFactor`: FeatureConfigiin lisäys, jos halutaan vähentää automaattisesti esim. (nekkuMealDeductionFactor = 0.9) 10% ei erityisruokavalion tilauksista 
-
-# Yleisesti tunnetut virheet
-
-
