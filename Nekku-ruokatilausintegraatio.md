@@ -43,6 +43,61 @@ Tilausraportilta päiväkodin johtaja ja henkilökunta voivat tarkastaa Nekkuun 
 
 Tilausraportille tulee myös tilausvirheet. Katso kohta `Yleisesti tunnetut virheet`
 
+# eVakan Nekku asetukset
+* Ryhmäkohtainen Nekku asiakasnumero
+* Päiväkodin ruokailuajat
+* Päiväkodin aukiolopäivät
+* Päiväkodin esiopetusaika
+* Esiopetuksen toimintakaudet
+* Lapsen ruokavalio (Seka/Kasvis/Vegaani)
+* Lapsen erityisruokavalio
+* Lapsen "Syö aamupalaa"- tieto
+
+# Nekku-järjestelmästä eVakaan synkronoitavat tiedot
+eVaka hakee nämä tiedot 10 minuutin välein Nekku rajapinnasta.
+* Erityisruokavaliot
+* Asiakastiedot
+* Tuotteet
+
+## Nekku-järjestelmästä eVakaan synkronoitavat tiedot - Erityisruokavaliot
+eVakan lapsen sivulle tuodaan Nekku-järjestelmästä erityisruokavaliovaihtoehdot. Näitä tietoja ylläpidetään Nekkussa ja jos niitä muutetaan, eli lisätään tai poistetaan, tulevat myös nuo tiedot muuttumaan. 
+
+eVaka lähettää sähköpostia päiväkodin johtajalle, jos tiedot ovat muuttuneet Nekku-järjestelmässä siten, että lapselle aiemmin laitettu erityisruokavalio on poistunut. Tällöin päiväkodin johtaja osaa reagoida muutoksiin ja tarkastaa lapsen erityisruokavaliot.
+
+Viestin sisältö:
+- **Otsikko:** Muutoksia Nekku-allergiatietoihin
+- **Viestin sisältö:** Seuraavilta lapsilta on poistunut allergiatietoja koska kyseinen kenttä on poistunut Nekusta. Tässä viestissä on lasten alkuperäiset allergiatiedot. Varmista että lasten tiedot päivitetään uusien Nekku-kenttien mukaisiksi. (Lapsien ID-tiedot, Erityisruokavalio) -tietopari.
+
+## Nekku-järjestelmästä eVakaan synkronoitavat tiedot - Asiakastiedot
+eVakaan ryhmän tietoihin tuodaan asiakasnumero. Asiakasnumeron syöttämisestä tarkemmat ohjeet kohdassa `Tilauksen tekeminen Nekkuun`. 
+
+Asiakasnumeroita ylläpidetään Nekku-järjestelmässä ja näitä tietoja vain synkronoidaan eVakaan. Jos asiakasnumero poistuu Nekku-järjestelmästä, ilmoittaa eVaka siitä päiväkodin johtajalle sähköpostiviestillä.
+
+Viestin sisältö:
+- **Otsikko:** Muutoksia Nekku-asiakasnumeroihin
+- **Viestin sisältö:** Seuraavien ryhmien asiakasnumerot on poistettu johtuen asiakasnumeron poistumisesta Nekusta: (Ryhmien nimet)
+
+## Nekku-järjestelmästä eVakaan synkronoitavat tiedot - Tuotteet
+eVakaan synkronoidaan tuotteita Nekku-järjestelmästä. Tuotteita ylläpidetään Nekku-järjestelmässä. 
+
+Tuotteiden tietojen perusteella tehdään tilaukset Nekkuun. 
+
+Tuotteista pitää huomioida se, että tuotteilla on kolme erilaista tietoa syötettynä:
+- Ruokatyyppi (meal_type)
+- Ruoka-aika (meal_time) -- yhdellä tuotteella voi olla monia ruoka-aikoja, kuten (BREAKFAST, LUNCH, SNACK,...), jolloin tuote tilataan pakettina.
+- Tieto onko erityisruokavaliotuote vaiko ei (options_id)
+
+Näiden lisäksi tuotteet liitetään asiakasnumeroon liittyvään asiakastyyppiin. Tieto ei näy asiakastyypistä eVakassa mitenkään muuten kuin asikasnumeron tasolla. Näitä tietoja ylläpidetään Nekku-järjestelmässä. Jokaisessa asiakastyypissä, jotka yleensä viittaavat päiväkodin kokoluokkaan voi olla maksimissaan kuusi erityyppistä tuotetta, joilla on ruoka-aika (meal_time): aamupalaa(BREAKFAST), lounasta(LUNCH), välipalaa(SNACK), päivällistä(DINNER) tai iltapalaa(SUPPER). 
+Näitä vaihtoehtoja ovat:
+- Sekaruokavalio (meal_type = tyhjä, options_id = tyhjä),
+- Sekaruokavalio erityisruokavaliotiedolla (meal_type = tyhjä, options_id = ei tyhjä)
+- Kasvisruokavalio (meal_type = VEGETABLE, options_id = tyhjä)
+- Kasviserityisruokavalio (meal_type = VEGETABLE, options_id = ei tyhjä)
+- Vegaani ruokavalio (meal_type = VEGAN, options_id = tyhjä)
+- Vegaani erityisruokavalio (meal_type = VEGETABLE, options_id = ei tyhjä)
+
+(Kirjoitushetkellä 22.10.2025 Vegaani erityisruokavaliota ei ole määritelty Nekku-järjestelmään, joten näille ei tilata ruokaa)
+
 # Yleisesti tunnetut virheet
 
 Tilausraportille tulee päiväkohtaisesti tilaukset, mutta myös tilausvirheet. Alla on listattu yleisesti tunnettuja virheitä ja niiden korjausehdotuksia.
@@ -58,22 +113,6 @@ _Found too many Nekku Products from database with customertype=CUSTOMERTYPE opti
 
 _Failed to send meal order to Nekku: date=DATE, groupId=GUID,error=${e.localizedMessage}_
 - Nekkuun ei saada yhteyttä eVakan suunnalta. Ota yhteyttä Nekku-ylläpitäjään.
-
-# Asetukset
-* Ryhmäkohtainen Nekku asiakasnumero
-* Päiväkodin ruokailuajat
-* Päiväkodin aukiolopäivät
-* Päiväkodin esiopetusaika
-* Esiopetuksen toimintakaudet
-* Lapsen ruokavalio (Seka/Kasvis/Vegaani)
-* Lapsen erityisruokavalio
-* Lapsen "Syö aamupalaa"- tieto
-
-# Nekkusta eVakaan synkronoitavat tiedot
-eVaka hakee nämä tiedot 10 minuutin välein Nekku rajapinnasta.
-* Erityisruokavaliot
-* Asiakastiedot
-* Tuotteet
 
 # Feature-flagit
 Asettamalla front-end feature flag `nekkuIntegration` `true`ksi voidaan näyttää henkilökuntanäkymästä kaikki ruokatilauksiin liittyvät osiot; esim. päiväkodin ruokailuajat, ryhmän Nekku asiakasnumero, tilausraportti ja lapsen sivun ruokavalio ja "Syö aamupalaa"-tieto.
