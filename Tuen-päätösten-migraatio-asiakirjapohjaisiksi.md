@@ -11,7 +11,7 @@ Muutos [#7355](https://github.com/espoon-voltti/evaka/pull/7355) lisäsi eVakaan
 | 3. | Määrien tarkastus | [migrate_assistance_decision_counts.sql](https://github.com/espoon-voltti/evaka/blob/master/service/src/main/resources/db/scripts/migrate_assistance_decision_counts.sql) | Ylläpitötiimi |
 | 4. | Katselmointi | Manuaalinen tarkastus esim. satunnaisotannalla | Pääkäyttäjä |
 
-1. Template JSONi on luotu vastaamaan Espoon tuen päätöksiä, joten niihin täytyy mahdollisesti tehdä pieniä muutoksia muissa kunnissa. 
+1. Template JSONi on luotu vastaamaan Espoon tuen päätöksiä, joten niihin täytyy mahdollisesti tehdä pieniä muutoksia muissa kunnissa. Kysymyksiä ei saa lisätä/poistaa, ainoastaan muokata niiden tekstejä.
 2. Laittaa ajoon async jobit jotka tekevät itse migraation. Seurattava logeilta, ettei tapahdu mitään odottamattomia virheitä.
 3. Tarkastetaan, että vanhanmuotoisia päätöksiä ja migratoituja päätöksiä löytyy yhtä paljon.
 4. Tarkastetaan, että etenkin kuntakohtaiset erikoisuudet näkyvät OK ja PDF-lataus toimii.
