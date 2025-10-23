@@ -3,6 +3,7 @@ Ruokatilausintegraatio tekee läsnäolovarauksiin perustuvat ruokatilaukset käy
 
 Ruoat tilataan läsnäolojen perusteella. Tarkemmat tiedot kohdasta 'Läsnäolojen päättely'.
 
+![img_3.png](images/eVakaNekku.png)
 
 # Tilauksen tekeminen Nekkuun
 eVakaan asetetaan ryhmälle Nekku asiakasnumero. Tämä käynnistää ryhmälle tehtävän tilauksen.
