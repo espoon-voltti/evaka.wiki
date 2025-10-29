@@ -101,6 +101,22 @@ Näitä vaihtoehtoja ovat:
 
 (Kirjoitushetkellä 22.10.2025 Vegaani erityisruokavaliota ei ole määritelty Nekku-järjestelmään, joten näille ei tilata ruokaa)
 
+# Retkipäivien vähennykset ruokatilauksiin
+
+Päiväkodin kalenteriin voi lisätä retkipäiviä. Toiminnallisuutta ollaan laajennettu siten, että siihen voi lisätä tiedon ko. päivälle tiedon siitä, mitä aterioita ei tilata. eVaka tekee automaattisen vähennyksen valituille ruoille retkipäiväksi. HUOM! Jos retkipäivä syötetään viikkotilauksen jälkeen, kannattaa ko. päivälle tehdä `Manuaalinen tarkennustilaus`. 
+
+![img_4.png](images/eVakaNekkuRetki.png)
+
+# Manuaalinen tarkennustilaus
+
+Ryhmälle, jolle on tallennettu Nekku-asiakasnumero, voidaan myös tehdä manuaalinen tilaus. Manuaalista tilausta voidaan käyttää, jos esim. varasijoitetaan lapsia toiseen ryhmään/yksikköön, ja halutaan tehdä tarkennustilaus Nekku-järjestelmään heti sijoitusten jälkeen. Toinen esimerkki voi olla sellainen, että tilausta ei olla onnistuttu tekemään esim. järjestelmäintegraation katkon takia. Tällöin kannattaa ajaa ryhmän tilaus manuaalisesti.
+
+![img.png](images/eVakaNekkuManualOrder.png) 
+
+Valitsemalla Nekku-tilaus ryhmältä, avautuu päiväkohtainen manuaalisen tarkennustilauksen mahdollisuus. Valitse päivä, jolle haluat manuaalisen tilauksen tehdä ja klikkaa Vahvista-nappia. Tämän jälkeen manuaalinen tarkennustilaus on mennyt Nekku-järjestelmään. Tilauksen voit tarkistaa `Tilausraportti`-kohdasta.
+
+![img.png](images/eVakaNekkuManualOrder1.png)
+
 # Yleisesti tunnetut virheet
 
 Tilausraportille tulee päiväkohtaisesti tilaukset, mutta myös tilausvirheet. Alla on listattu yleisesti tunnettuja virheitä ja niiden korjausehdotuksia.
