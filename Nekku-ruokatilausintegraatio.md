@@ -1,5 +1,5 @@
 # Yleiskuvaus
-Ruokatilausintegraatio tekee läsnäolovarauksiin perustuvat ruokatilaukset käyttäen Nekku-rajapintaa. Mahdollisia tilattavia ruokia ovat: aamupala, lounas, välipala, päivällinen ja iltapala. Lisää tietoa kohdista `Tilauksen tekeminen Nekkuun` ja `Tilauksen tarkentaminen Nekkuun`. 
+Ruokatilausintegraatio tekee läsnäolovarauksiin perustuvat ruokatilaukset käyttäen Nekku-rajapintaa. Mahdollisia tilattavia ruokia ovat: aamupala, lounas, välipala, päivällinen ja iltapala. Lisää tietoa kohdista `Tilauksen tekeminen Nekkuun` ja `Tilauksen tarkentaminen Nekkuun`. Tällä hetkellä iltapalaa ei tilata eVakan kautta, vaan manuaalisesti elintarvikkeina suoraan Nekku-järjestelmästä. Mahdollisuus laajentaa iltapalan tilaamista myös eVakan kautta on olemassa.
 
 Ruoat tilataan läsnäolojen perusteella. Tarkemmat tiedot kohdasta 'Läsnäolojen päättely'.
 
@@ -16,7 +16,9 @@ eVaka tekee kaksi erilaista tarkentavaa tilausta Nekkuun. Molemmat tarkentavat t
 
 1) Ensimmäinen tarkentava tilaus tapahtuu neljä päivää ennen tilaushetkeä. Ensimmäinen tarkentava tilaus tehdään aamuyöstä klo 5. 
 
-2) Toinen tarkentava tilaus tapahtuu päivää ennen. Toinen tarkentava tilaus tehdään klo 9:30. Tällöin keittiö tietää, että mitä ruokia sulatetaan seuraavalle päivälle.
+2) Toinen tarkentava tilaus tapahtuu edellisenä arkipäivänä. Toinen tarkentava tilaus tehdään klo 9:30. Tällöin keittiö tietää, että mitä ruokia sulatetaan seuraavalle päivälle.
+
+Halutessaan voidaan luopua toisesta tarkennustilauksesta, kääntämällä tarkennustilaus pois päältä `Ympäristömuuttujat / Spring propertyt`- kohdan ohjeiden mukaisesti.
 
 # Erityisruokavalioiden tilaaminen
 Koska Nekku rakentuu verkkokauppa-alustan päälle, siinä ei ole mitään yksikäsitteistä rajapintaa erityisruokavalioiden tilaamiseen. Sen sijaan se osaa kuvata eVakalle erityisruokavalioihin liittyvät kentät ja vaihtoehdot, jotka aterioiden tilaussivulla olisi niitä varten. Tämä data ei itsessään ole millään tavalla koneluettavaa, vaan sen perusteella kasataan käyttöliittymään dynaamisesti oikeanlaiset kentät Nekusta saatuine selitteineen. Niihin syötetyt arvot puolestaan tallennetaan muodossa, jossa Nekku haluaa ne tilauksen yhteydessä ottaa vastaan.
@@ -39,7 +41,7 @@ Lapselle tilataan päiväkodin esiopetusaikana tarjottavat ruoat.
 # Tilausraportti
 Tilausraportilla näkyy tiedot tehdyistä tilauksista Nekkuun. Tämä vastaa eVakan tekemiä Nekku-tilauksia.
 
-Tilausraportilta päiväkodin johtaja ja henkilökunta voivat tarkastaa Nekkuun menneet tilaukset. Tilausraportilta voidaan myös ladata tilausraportti exceliin.
+Tilausraportilta päiväkodin johtaja ja henkilökunta tulee tarkastaa Nekkuun menneet tilaukset. Tilausraportilta voidaan myös ladata tilausraportti exceliin.
 ![img_2.png](images/NekkuTilausraportti.png)
 
 Tilausraportille tulee myös tilausvirheet. Katso kohta `Yleisesti tunnetut virheet`
@@ -72,14 +74,13 @@ Viestin sisältö:
 ## Nekku-järjestelmästä eVakaan synkronoitavat tiedot - Asiakastiedot
 eVakaan ryhmän tietoihin tuodaan asiakasnumero. Asiakasnumeron syöttämisestä tarkemmat ohjeet kohdassa `Tilauksen tekeminen Nekkuun`. 
 
-Asiakasnumeroita ylläpidetään Nekku-järjestelmässä ja näitä tietoja vain synkronoidaan eVakaan. Jos asiakasnumero poistuu Nekku-järjestelmästä, ilmoittaa eVaka siitä päiväkodin johtajalle sähköpostiviestillä.
-
+Asiakasnumeroita synkronoidaan eVakaan Nekku-järjestelmän rajapinnan kautta. Jos asiakasnumeron tieto muuttuu synkronoinnin yhteydessä, ilmoittaa eVaka siitä päiväkodin johtajalle sähköpostiviestillä.
 Viestin sisältö:
-- **Otsikko:** Muutoksia Nekku-asiakasnumeroihin
-- **Viestin sisältö:** Seuraavien ryhmien asiakasnumerot on poistettu johtuen asiakasnumeron poistumisesta Nekusta: (Ryhmien nimet)
+- **Otsikko:** Muutoksia eVakassa Nekku-asiakasnumeroihin
+- **Viestin sisältö:** Seuraavien ryhmien Nekku-asiakasnumerot on poistettu eVakasta asiakasnumeron Nekku-tietojen muuttumisen takia. Tarkista ryhmät: (Ryhmien nimet)
 
 ## Nekku-järjestelmästä eVakaan synkronoitavat tiedot - Tuotteet
-eVakaan synkronoidaan tuotteita Nekku-järjestelmästä. Tuotteita ylläpidetään Nekku-järjestelmässä. 
+eVakaan synkronoidaan tuotteita Nekku-järjestelmän rajapinnan kautta. Tuotteita ylläpidetään Nekku-järjestelmän taustajärjestelmässä Ceepoksessa. 
 
 Tuotteiden tietojen perusteella tehdään tilaukset Nekkuun. 
 
@@ -88,7 +89,8 @@ Tuotteista pitää huomioida se, että tuotteilla on kolme erilaista tietoa syö
 - Ruoka-aika (meal_time) -- yhdellä tuotteella voi olla monia ruoka-aikoja, kuten (BREAKFAST, LUNCH, SNACK,...), jolloin tuote tilataan pakettina.
 - Tieto onko erityisruokavaliotuote vaiko ei (options_id)
 
-Näiden lisäksi tuotteet liitetään asiakasnumeroon liittyvään asiakastyyppiin. Tieto ei näy asiakastyypistä eVakassa mitenkään muuten kuin asikasnumeron tasolla. Näitä tietoja ylläpidetään Nekku-järjestelmässä. Jokaisessa asiakastyypissä, jotka yleensä viittaavat päiväkodin kokoluokkaan voi olla maksimissaan kuusi erityyppistä tuotetta, joilla on ruoka-aika (meal_time): aamupalaa(BREAKFAST), lounasta(LUNCH), välipalaa(SNACK), päivällistä(DINNER) tai iltapalaa(SUPPER). 
+Näiden lisäksi tuotteet liitetään asiakasnumeroon liittyvään asiakastyyppiin. Tieto ei näy asiakastyypistä eVakassa mitenkään muuten kuin asikasnumeron tasolla. Näitä tietoja ylläpidetään Nekku-järjestelmässä. Jokaisessa asiakastyypissä, jotka yleensä viittaavat päiväkodin kokoluokkaan voi olla maksimissaan kuusi erityyppistä tuotetta, joilla on ruoka-aika (meal_time): aamupalaa(BREAKFAST), lounasta(LUNCH), välipalaa(SNACK), päivällistä(DINNER) tai iltapalaa(SUPPER). Tällä hetkellä iltapalatilauksia ei tehdä eVakan Nekku integraation kautta.
+
 Näitä vaihtoehtoja ovat:
 - Sekaruokavalio (meal_type = tyhjä, options_id = tyhjä),
 - Sekaruokavalio erityisruokavaliotiedolla (meal_type = tyhjä, options_id = ei tyhjä)
@@ -119,8 +121,9 @@ _Failed to send meal order to Nekku: date=DATE, groupId=GUID,error=${e.localized
 Asettamalla front-end feature flag `nekkuIntegration` `true`ksi voidaan näyttää henkilökuntanäkymästä kaikki ruokatilauksiin liittyvät osiot; esim. päiväkodin ruokailuajat, ryhmän Nekku asiakasnumero, tilausraportti ja lapsen sivun ruokavalio ja "Syö aamupalaa"-tieto.
 
 # Ympäristömuuttujat / Spring propertyt
-- `evaka.job.send_nekku_order.enabled = true` Tilataan Nekku tilaus 1 viikoksi kerrallaan.
-- `evaka.job.send_nekku_daily_order.enabled = true` Tilataan tarkennustilaus edellisenä päivänä
+- `evaka.job.send_nekku_order.enabled = true` Tilataan Nekku tilaus 1 viikoksi kerrallaan
+- `evaka.job.evaka_send_nekku_specify_orders.enabled = true` Tilataan tarkennustilaus neljä päivää ennen
+- `evaka.job.send_nekku_daily_order.enabled = true` Tilataan tarkennustilaus edellisenä arkipäivänä
 - `evaka.job.sync_nekku_customers.enabled = true` Synkataan Nekku asiakkaat eVakaan
 - `evaka.job.sync_nekku_products.enabled = true` Synkataan Nekku tuotteet eVakaan
 - `evaka.job.sync_nekku_special_diets.enabled = true` Synkataan Nekku erityisruokavaliot eVakaan
