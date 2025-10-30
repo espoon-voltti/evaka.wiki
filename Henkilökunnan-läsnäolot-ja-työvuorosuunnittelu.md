@@ -43,7 +43,7 @@ Järjestelmä vertaa kirjautumista mahdolliseen työvuorosuunnitelmaan, ja työv
 - Jos henkilö kirjautuu sisään korkeintaan 5 minuuttia ennen suunnitellun työvuoron alkua tai sen jälkeen, läsnäolo merkitään normaalisti ilman erityistä läsnäolotyyppiä.
 - Jos henkilö kirjautuu sisään yli 5 minuuttia ennen suunnitellun työvuoron alkua, täytyy merkitä ylityö (OVERTIME).
 - Jos henkilö kirjautuu sisään myöhemmin kuin 5 minuuttia suunnitellun työvuoron alun jälkeen, voidaan merkitä perusteltu muutos (JUSTIFIED_CHANGE), koulutus (TRAINING) tai muu työ (OTHER_WORK).
-- Jos henkilö kirjautuu ulos ennen suunnitellun työvuoron päättymistä, voidaan merkitä koulutus (TRAINING) tai muu työ (OTHER_WORK).
+- Jos henkilö kirjautuu ulos ennen suunnitellun työvuoron päättymistä, voidaan merkitä koulutus (TRAINING), muu työ (OTHER_WORK), Muu syy (oma) SICKNESS tai Myy syy (lapsi) CHILD_SICKNESS. (Sairauteen liittyvät poissaolosyyt eivät näy käyttöliittymällä)
 - Jos henkilö kirjautuu ulos yli 5 minuuttia suunnitellun työvuoron päättymisen jälkeen, täytyy merkitä ylityö (OVERTIME).
 
 Jos henkilöllä ei ole työvuorosuunnitelmaa kyseiselle päivälle, merkitään läsnäolo tyypillä PRESENT ilman erityisiä tarkistuksia.
