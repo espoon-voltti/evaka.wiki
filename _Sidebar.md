@@ -23,6 +23,7 @@
 - [[Asianhallintaprosessit ja metatiedot]]
 - [[Päätökset]]
 - [[Lomakepohjat ja lapsen asiakirjat]]
+- [[Toimintojen avaukset]]
 - [[Viestintä]]
 - [[Ehdottava esiopetusprosessi]]
 - Integraatiot:
