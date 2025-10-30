@@ -25,6 +25,10 @@
 
 Huoltaja voi ehdottaa muutosta lapsen palveluntarpeeseen. Huoltajan ehdottaessa uutta palveluntarvetta, eVaka tarkistaa huoltajan ehdottamasta päivämäärästä mahdollisen voimassa olevan sijoituksen. Kun palveluntarve-ehdotus on lähetetty, yksikönjohtaja tarkistaa lapsen tiedoista onko palveluntarvemuutos mahdollinen. Mikäli yksikönjohtaja hyväksyy palveluntarpeenmuutoshakemuksen, menee uusi palveluntarve suoraan lapsen sijoitustietoon. Yksikönjohtajan hylätessä palveluntarpeenmuutoshakemuksen, mitään muutosta sijoitukseen/palveluntarpeeseen ei tule. Sekä hylätystä että hyväksytystä palveluntarpeemuutoshakemuksen vastauksesta menee huoltajalle sähköpostinotifikaatio.
 
+## Esiopetuksen poissaolohakemus
+
+eVaka ohjaa huoltajan tekemään lapselle, jolla on esiopetus- tai perusopetuksen valmistavan opetuksen sijoitus, esiopetuksen poissaolohakemuksen kun huoltaja suunnittelee lapselle vähintään viiden päivän poissaolon. Huoltajan lähettäessä esiopetuksen poissaolohakemuksen, yksikönjohtaja hyväksyy/hylkää hakemuksen lapsen tiedoissa. Vastauksesta lähtee huoltajalle sähköpostinotfikaatioa. Mikäli yksikönjohtaja hyväksyy hakemuksen, poissolohakemuksen päivämäärät asettuvat niin huoltajan kuin yksikön kalenteriin poissaoloina. eVaka tunnistaa mikäli poissaolohakemus osuu opetustauoille, jotka pääkäyttäjä on määritellyt.
+
 ## Tapaukset, jolloin huoltaja ei pysty kirjautumaan evakaan vahvasti tunnistautuneena (eikä näin ollen käyttämään myöskään kevytkirjautumista):
 - Huoltajalla ei ole henkilötunnusta
 - Lapsella ei ole henkilötunnusta
