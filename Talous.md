@@ -198,6 +198,17 @@ Uusi palvelusetelin arvopäätösluonnos syntyy automaattisesti, jos
 
 - [Prosessikaavio](https://github.com/espoon-voltti/evaka/wiki/Prosessikaaviot)
 
+## Palvelusetelien automaattinen maksatus
+
+Palvelusetelien automaattinen maksatus on kuntakohtainen toiminnallisuus, jossa Palveluseteliyksiköt-raportin aineistosta muodostuu palvelusetelien maksatusaineisto. Palveluseteliyksiköt-raporttiin muodostuu aineistoa lähetettyjen arvopäätösten mukaisesti. Raportissa on asetettu lukkiutumispäivämäärä, mikä on kuntakohtaisesti määritettävissä. Maksatusaineisto siirretään kunnna prosessien mukaisesti integraation välityksellä kunnan talousjärjestelmään.
+Siirto tapahtuu eVakan Talous-välilehden Maksatus-kohdasta ja se toimii samalla tavalla kuin laskujen siirto.
+
+Maksatusaineiston tilat ovat seuraava:
+
+- Luonnos
+- Tarkastettu
+- Siirretty
+
 # Laskutus
 
 Laskutukseen vaikuttaa talouspäätös ja lapsen poissaolot.
