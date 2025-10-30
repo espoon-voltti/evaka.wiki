@@ -17,6 +17,8 @@ Eri työvuorotyypit ovat:
 - OTHER_WORK - Muu työ
 - OVERTIME - Ylityö
 - JUSTIFIED_CHANGE - Perusteltu muutos
+- SICKNESS - Muu syy (oma)
+- CHILD_SICKNESS - Muu syy (lapsi)
 
 Työvuorosuunnittelu toimii pohjana henkilökunnan läsnäolojen merkitsemiselle. Työvuorosuunnitelman mukaisesta työvuorosta voidaan poiketa erityistilanteissa. Poikkeamien syitä voidaan merkitä läsnäolotyypin avulla.
 
@@ -29,6 +31,8 @@ Henkilökunnan kirjautuessa sisään tai ulos voidaan merkitä läsnäolon tyypp
 - OTHER_WORK - Muu työ (työntekijää ei lasketa käyttöasteeseen, esim. työpalaveri talon ulkopuolella)
 - OVERTIME - Ylityö (työntekijä lasketaan käyttöasteeseen)
 - JUSTIFIED_CHANGE - Perusteltu muutos (työntekijä lasketaan käyttöasteeseen)
+- SICKNESS - Muu syy (oma)
+- CHILD_SICKNESS - Muu syy (lapsi)
 
 ## Henkilökunnan sisään- ja uloskirjautuminen
 
