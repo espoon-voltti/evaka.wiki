@@ -21,6 +21,10 @@
 - Lapsen pedagogisten asiakirjojen tarkasteleminen
 - Lapsen esiopetus-, varhaiskasvatus- tai kerhopaikan irtisanominen (jos toiminto on lapsen yksikössä päällä)
 
+## Palveluntarpeen muutoshakemus (käytössä osassa eVaka-kunnissa)
+
+Huoltaja voi ehdottaa muutosta lapsen palveluntarpeeseen. Huoltajan ehdottaessa uutta palveluntarvetta, eVaka tarkistaa huoltajan ehdottamasta päivämäärästä mahdollisen voimassa olevan sijoituksen. Kun palveluntarve-ehdotus on lähetetty, yksikönjohtaja tarkistaa lapsen tiedoista onko palveluntarvemuutos mahdollinen. Mikäli yksikönjohtaja hyväksyy palveluntarpeenmuutoshakemuksen, menee uusi palveluntarve suoraan lapsen sijoitustietoon. Yksikönjohtajan hylätessä palveluntarpeenmuutoshakemuksen, mitään muutosta sijoitukseen/palveluntarpeeseen ei tule. Sekä hylätystä että hyväksytystä palveluntarpeemuutoshakemuksen vastauksesta menee huoltajalle sähköpostinotifikaatio.
+
 ## Tapaukset, jolloin huoltaja ei pysty kirjautumaan evakaan vahvasti tunnistautuneena (eikä näin ollen käyttämään myöskään kevytkirjautumista):
 - Huoltajalla ei ole henkilötunnusta
 - Lapsella ei ole henkilötunnusta
