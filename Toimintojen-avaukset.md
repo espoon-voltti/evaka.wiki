@@ -1,0 +1,13 @@
+Toimintojen avauksissa pääkäyttäjä voi avata erilaisia toiminnallisuuksia käyttöön yksiköittäin.
+- Viestintä: avaa viestinnän mahdollisuuden kuntalaisten ja yksikön välillä
+- Mobiili: mobiili- toiminnallisuus mahdollistaa lasten kirjaamisen mobiilissa 
+- Kuntalaisen kalenteri: avaa kuntalaiselle mahdollisuuden ilmoittaa lapsen läsnä- ja poissaoloja eVakassa
+- Pedagogiset asiakirjat ja pedagoginen dokumentointi: avaa mahdollisuuden tallentaa yksikön lapsille vasuja ja leopseja yms.
+- Muut päätökset: avaa muut kuntakohtaiset päätökset (esim. tuen päätös) yksiköiden asiakkaille
+- Huoltajien täydennettävät dokumentit: avaa kuntalaiselle lähetettävät täydennettävät lomakkeet esim. medialuvan
+- Mobiiliviestintä: 
+- Paikan irtisanominen: avaa kuntalaiselle mahdollisuuden irtisanoa paikan eVakassa (ei käytetä esim. palveluseteliyksiköissä, joissa irtisanomisaika voi olla erikseen määritelty)
+- Henkilökunnan reaaliaikainen läsnäolo: mahdollistaa henkilökunnan läsnäolojen kirjaamisen eVakassa. Vaikuttaa käyttöasteeseen. Ei käytetä esim. yksityisissä yksiköissä, joissa on oma läsnäolokirjausjärjestelmä/useita toimintamuotoja.
+- Mobiilinotifikaatiot: avaa yksikölle mahdollisuuden ottaa viestiherätteet käyttöön ryhmittäin
+- Palveluntarpeen muutoshakemukset: avaa yksikön huoltajille mahdollisuuden ilmoittaa palveluntarpeen muutostoiveesta.
+- Työvuorosuunnitteluintegraatio: avataan, kun integroitutyövuorojärjestelmä otetaan käyttöön yksikössä. Tuo ja vie henkilökunnan työvuorosuunnitelmat ja - toteumat järjestelmästä.
