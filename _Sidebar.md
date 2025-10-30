@@ -14,6 +14,7 @@
   - [[Keskusteluaikavaraukset (työntekijät)]]
   - [[Käyttöoikeudet]]
   - [[Esiopetuksen poissaolohakemus]]
+  - [[Johtajan poissaoloilmoitus]]
 - Huoltajan evaka:
   - [[Huoltajan kirjautuminen]]
   - [[Huoltajan toiminnot kevytkirjautuneena]]
@@ -25,6 +26,7 @@
 - [[Päätökset]]
 - [[Lomakepohjat ja lapsen asiakirjat]]
 - [[Toimintojen avaukset]]
+- [[Mobiililaitteiden liittäminen]]
 - [[Viestintä]]
 - [[Ehdottava esiopetusprosessi]]
 - Integraatiot:
