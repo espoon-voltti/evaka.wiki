@@ -1,0 +1,1 @@
+Johtaja voi omien tietojensa alta lisätä poissaoloilmoituksen, joka näkyy huoltajalle heti, kun huoltaja valitsee viestin vastaanottajaksi henkilön, jolla on poissaoloilmoitus. Syytä ei tietosuojasyistä kirjata, joten lisätä voi vain poissaolon aikajakson.
