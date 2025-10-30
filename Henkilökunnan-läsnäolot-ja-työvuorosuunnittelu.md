@@ -59,7 +59,7 @@ Yksikön johtajat, pääkäyttäjät yms. voivat hallinnoida henkilökunnan läs
 3. Muuttaa ryhmää, johon läsnäolo on kirjattu
 4. Korjata automaattisesti katkaistuja läsnäoloja
 
-Tämä voidaan tehdä yksikön kalenterin henkilökuntanäkymässä.
+Tämä voidaan tehdä yksikön kalenterin henkilökuntanäkymässä. Henkilökunta voi muokata vain omia työvuorototeumamerkintöjään.
 
 ## Henkilökunnan läsnäolojen automaattinen katkaiseminen
 
