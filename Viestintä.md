@@ -121,10 +121,6 @@ Sovelluksessa ei voi:
 - Hallita viestikansioita.
 - Käyttää kaikkia suodatusmahdollisuuksia.
 
-# Push-notifikaatiot
-
-eVaka lähettää push-notifikaatioita uusista viesteistä mobiilisovellukseen, jos käyttäjä on ottanut ne käyttöön. Notifikaatioissa ei näytetä viestin sisältöä, vaan ilmoitetaan uudesta viestistä.
-
 # Tekniset yksityiskohdat
 
 ## Viestien tallennus
