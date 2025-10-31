@@ -16,7 +16,7 @@ Kalenterista voidaa tarkastella myös viikko- tai kuukausitasolla ryhmien ja las
 
 Ryhmät-välilehdellä voidaan tarkastella ja muokata ryhmiä sekä niissä olevia lapsia.
 
-Kun lapsi sijoitetaan yksikköön, tulee hänet myös ryhmittää haluttuun ryhmään. Ryhmittämättömät lapset näkyvät "Ryhmää odottavat lapset" listassa. Lapsi tulee ryhmitettäväksi kuusi kuukautta ennen sijoituksen alkua, jos lapsen sijoitusta muutetaan, ryhmittäminen perutaan tai jos lapsi on varasijoitettu yksikköön.
+Kun lapsi sijoitetaan yksikköön, tulee hänet myös ryhmittää haluttuun ryhmään. Ryhmittämättömät lapset näkyvät "Ryhmää odottavat lapset" listassa. Lapsi tulee ryhmitettäväksi seitsemän kuukautta ennen sijoituksen alkua, jos lapsen sijoitusta muutetaan, ryhmittäminen perutaan tai jos lapsi on varasijoitettu yksikköön.
 
 Toimipisteen ryhmiä ja niiden tietoja voidaan tarkastella halutulla päivämäärällä ja ajankohtana. Ryhmien tietoja (ryhmän perustiedot, henkilökunnan määrä) voidaan muokata ja lapsia voidaan siirtää ryhmästä toiseen ryhmän toiminnoissa. Ryhmien täyttöaste määräytyy henkilökunnan määrän, lasten määrän ja kertoimen mukaan. Lapsen kertoimeen vaikuttaa iän, tuen ja sijoitusmuodon kertoimet. Henkilökunnan määrä voi olla muutakin kuin kokonaisluku.
 
