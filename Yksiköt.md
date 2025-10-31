@@ -16,9 +16,9 @@ Kalenterista voidaa tarkastella myös viikko- tai kuukausitasolla ryhmien ja las
 
 Ryhmät-välilehdellä voidaan tarkastella ja muokata ryhmiä sekä niissä olevia lapsia.
 
-Kun lapsi sijoitetaan yksikköön, tulee hänet myös ryhmittää haluttuun ryhmään. Ryhmittämättömät lapset näkyvät "Ryhmää odottavat lapset" listassa.
+Kun lapsi sijoitetaan yksikköön, tulee hänet myös ryhmittää haluttuun ryhmään. Ryhmittämättömät lapset näkyvät "Ryhmää odottavat lapset" listassa. Lapsi tulee ryhmitettäväksi kuusi kuukautta ennen sijoituksen alkua, jos lapsen sijoitusta muutetaan, ryhmittäminen perutaan tai jos lapsi on varasijoitettu yksikköön.
 
-Toimipisteen ryhmiä ja niiden tietoja voidaan tarkastella halutulla päivämäärällä ja ajankohtana. Ryhmien tietoja (ryhmän perustiedot, henkilökunnan määrä) voidaan muokata ja lapsia voidaan siirtää ryhmästä toiseen ryhmän toiminnoissa. Ryhmien täyttöaste määräytyy henkilökunnan määrän, lasten määrän ja kertoimen mukaan. Lapsen kertoimeen vaikuttaa tuen ja sijoitusmuodon kertoimet. Henkilökunnan määrä voi olla muutakin kuin kokonaisluku.
+Toimipisteen ryhmiä ja niiden tietoja voidaan tarkastella halutulla päivämäärällä ja ajankohtana. Ryhmien tietoja (ryhmän perustiedot, henkilökunnan määrä) voidaan muokata ja lapsia voidaan siirtää ryhmästä toiseen ryhmän toiminnoissa. Ryhmien täyttöaste määräytyy henkilökunnan määrän, lasten määrän ja kertoimen mukaan. Lapsen kertoimeen vaikuttaa iän, tuen ja sijoitusmuodon kertoimet. Henkilökunnan määrä voi olla muutakin kuin kokonaisluku.
 
 <img width="448" alt="Ryhmät" src="https://github.com/user-attachments/assets/d5d6eead-747c-478c-a274-ed5585ef933c" />
 
@@ -27,11 +27,12 @@ Toimipisteen ryhmiä ja niiden tietoja voidaan tarkastella halutulla päivämä�
 
 Hakuprosessissa voidaan tarkastella ja käsitellä seuraavia tietoja:
 
+- Esiopetuksen poissaolohakemukset
 - Käsittelyä odottavat palveluntarpeen muutoshakemukset
 - Varhaiskasvatus ja esiopetuspaikkojen huoltajien vahvistamiset (Hyväksymisen voi tehdä myös yksikön johtaja/palveluohjaaja kunnan prosessin mukaisesti)
 - Sijoitusehdotukset
 - Yksikköön tulleet hakemukset ja niiden tilat
-- Siirtoa muualle hakevat lapset
+- Siirtoa muualle hakevat lapset 
 
 <img width="452" alt="Hakemus" src="https://github.com/user-attachments/assets/9afb1d88-0180-4192-8d3e-911bb169d71e" />
 
