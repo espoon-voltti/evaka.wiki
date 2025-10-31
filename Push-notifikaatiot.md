@@ -57,7 +57,7 @@ REST-rajapinnat (mobiililaite-autentikoitu):
 
 Toteutus on standardi Web Push + Service Worker, joten se toimii moderneissa selaimissa. eVakassa se on kuitenkin käytössä vain työntekijöiden mobiilikäyttöliittymässä.
 
-## Esimerkkien otsikkorakenne
+## Ilmoitusten otsikkorakenne
 
 - Viesti: `Uusi viesti ryhmälle {Ryhmän nimi} ({Lähettäjä})`  
   (Lähettäjä näytetään jos saatavilla)
