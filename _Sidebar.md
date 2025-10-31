@@ -50,4 +50,3 @@
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
   - [[Kevytkirjautuminen|Kevytkirjautuminen]]
   - [[Tuen päätösten migraatio|Tuen-päätösten-migraatio-asiakirjapohjaisiksi]]
-- [[Yksiköt]]
