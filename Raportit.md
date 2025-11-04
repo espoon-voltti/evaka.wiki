@@ -109,6 +109,10 @@ Jos siivoaminen ei onnistu, datan siivoaminen pitää tehdä kehittäjien puoles
 
 Jos on monistunut kuntalainen, niin lasku muodostuu vain toiselle.
 
+## Palveluntarpeen ylitykset
+
+Raportti listaa lapset, joiden palveluntarpeen tunnit on ylitetty. Palveluntarpeille on määritelty ns. enimmäistuntimäärä, mistä eVaka tarkistaa mahdollisen palveluntarpeen ylityksen. Palveluntarpeen enimmäistuntimäärä voi olla kuntakohtainen. Palveluntarpeen ylityksistä yksikön johtaja ja asiakasmaksutiimi tarkistaa onko syytä laskuttaa huoltajaa kunnan prosessien mukaisesti.
+
 ## Palveluseteliyksiköt
 
 Palveluseteliyksiköt-raportti listaa palveluseteliyksiköille maksettavia palveluseteleiden arvoja kuukausittain. Raportilla on 2 tasoa: koontinäkymä listaa yksiköiden yhteenlaskettuja summia, ja yksikkökohtainen raportti näyttää tarkempia lapsikohtaisia tietoja.
