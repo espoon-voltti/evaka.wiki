@@ -1,3 +1,0 @@
-Huoltaja voi tehdä eVakassa poissaolohakemuksen lapselleen ja se tulee johtajalle hyväksyttäväksi. Poissaolohakemus tehdään, kun poissaolo kestää yli viikon. Vasta, kun johtaja/varajohtaja hyväksyy hakemuksen lapsen sivulla "Esiopetuksen poissaolohakemukset" tulee lapsen tietoihin poissaolomerkintä. Johtaja voi myös hylätä poissaolohakemuksen ja perustella hylkäyksen syyn. Kun hakemus on käsitelty huoltaja saa asiasta sähköposti-ilmoituksen ja voi tarkastella hakemuksen tilaa eVakassa.
-
-Yksikön johtaja voi tarkastella Esiopetusen poissaolot-raportilta esioppilaiden poissaoloja.
