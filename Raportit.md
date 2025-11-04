@@ -2,6 +2,8 @@
 
 ## Asiakasmaksut
 
+Raportti lapsikohtaisten asiakasmaksujen summista, jossa voidaan hakea eri hakuvaihtoehdoilla tietoa lapsikohtaisista asiakasmaksuista.
+
 ## Ehdottava EO-raportti
 
 Raportti liittyy ehdottavaan esiopetusprosessiin. Raportti näyttää ehdottavat EO-sijoitushahmotelmat esiopetusyksiköihin VTJ:stä haetun osoitetiedon perusteella sen jälkeen, kun pääkäyttäjä on tallentanut muussa järjestelmässä sortatun CSV-tiedoston eVakaan. Raportti on tarkoitettu varhaiskasvatusyksiköiden johtajille sijoitushahmotelmaehdotusten tarkistamiseen. 
@@ -119,6 +121,11 @@ Tampereella palvelusetelin arvo määräytyy suoraan tuen tarpeen kertoimesta.
 
 ## Pedagogiset asiakirjat
 
+Raportti näyttää pedagogisten asiakirjojen tämänhetkisen tilanteen valitsemissasi yksiköissä.
+
+Luvut kertovat moneltako lapselta löytyy joku valituista dokumenteista kyseisessä tilassa.
+"Ei asiakirjoja" ja "Lapsia yhteensä" sarakkeisiin lasketaan vain ne lapset, joille on mahdollista luoda joku valituista asiakirjoista.
+
 ## Perhekonfliktit
 
 - Palveluohjaus, Talous, Yksikön johtaja
@@ -201,11 +208,15 @@ Tampereen seutuselvitys on Tampereen seudulla vuosittain tehtävä raportointi n
 
 ## Titania-virheet
 
+Titaniasta tuoduista vuorolistoista löydetyt virheet.
+
 ## Tuen päätökset
 
 Tuen päätöksien käsittelyraportti. Pääsy on kaikilla, jotka merkitään päättäjäksi päätökselle.
 
 ## Tulevat esikoululaiset
+
+Tulevat esikoululaiset raportti on ns. ehdottavaa esiopetusta varten. Raportti listaa tulevat esioppilaat, seuraavan lukukauden esiopetusta järjestävät yksiköt sekä tulevien esioppilaiden nykyiset yksiköt. Raportti käytössä ainakin Turussa.
 
 ## Täyttö- ja käyttöasteet
 
