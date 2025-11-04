@@ -27,7 +27,7 @@ Huoltaja voi ehdottaa muutosta lapsen palveluntarpeeseen. Huoltajan ehdottaessa 
 
 ## Esiopetuksen poissaolohakemus
 
-eVaka ohjaa huoltajan tekemään lapselle, jolla on esiopetus- tai perusopetuksen valmistavan opetuksen sijoitus, esiopetuksen poissaolohakemuksen kun huoltaja suunnittelee lapselle vähintään viiden päivän poissaolon. Huoltajan lähettäessä esiopetuksen poissaolohakemuksen, yksikönjohtaja hyväksyy/hylkää hakemuksen lapsen tiedoissa. Vastauksesta lähtee huoltajalle sähköpostinotfikaatioa. Mikäli yksikönjohtaja hyväksyy hakemuksen, poissolohakemuksen päivämäärät asettuvat niin huoltajan kuin yksikön kalenteriin poissaoloina. eVaka tunnistaa mikäli poissaolohakemus osuu opetustauoille, jotka pääkäyttäjä on määritellyt.
+eVaka ohjaa huoltajan tekemään lapselle, jolla on esiopetus- tai perusopetuksen valmistavan opetuksen sijoitus, esiopetuksen poissaolohakemuksen kun huoltaja suunnittelee lapselle vähintään viiden päivän poissaolon. Huoltajan lähettäessä esiopetuksen poissaolohakemuksen, yksikönjohtaja hyväksyy/hylkää hakemuksen lapsen tiedoissa. Vastauksesta lähtee huoltajalle sähköpostinotfikaatioa. Mikäli yksikönjohtaja hyväksyy hakemuksen, poissolohakemuksen päivämäärät asettuvat niin huoltajan kuin yksikön kalenteriin poissaoloina. eVaka tunnistaa mikäli poissaolohakemus osuu opetustauoille, jotka pääkäyttäjä on määritellyt. Yksikön johtaja voi tarkastella Esiopetusen poissaolot-raportilta esioppilaiden poissaoloja.
 
 ## Tapaukset, jolloin huoltaja ei pysty kirjautumaan evakaan vahvasti tunnistautuneena (eikä näin ollen käyttämään myöskään kevytkirjautumista):
 - Huoltajalla ei ole henkilötunnusta
