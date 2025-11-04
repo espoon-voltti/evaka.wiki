@@ -13,7 +13,6 @@
   - [[Mobiili (ryhmän henkilökunta)]]
   - [[Keskusteluaikavaraukset (työntekijät)]]
   - [[Käyttöoikeudet]]
-  - [[Esiopetuksen poissaolohakemus]]
   - [[Johtajan poissaoloilmoitus]]
 - Huoltajan evaka:
   - [[Huoltajan kirjautuminen]]
