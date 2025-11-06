@@ -26,11 +26,30 @@ Jokaisella vardapäivityksellä
 - Haetaan kaikki eVakan lapset jotka eivät löydy vielä `varda_state` -taulusta joilla on vakasijoitus ja lisätään ne sinne
 - Käydään läpi kaikki `varda_state`-taulusta löytyvät lapset. Jokaiselle lapselle haetaan vardaan vietävä data ja jos `varda_state`-taulusta löytyy jo olemassaoleva tila verrataan tähän. Jos tila on muuttunut tai sitä ei löydy viedään muutokset vardaan. Onnistuneen operaation lopuksi tila talletetaan `varda_state` -tauluun
 
-## Varda virhetiedot
+## Varda-virheet
 
-Varhan virheet löytyvät pääkäyttäjän Vardavirheet -raportista. Raportista voi myös valita lapsen tietojen uudelleenalustus (kts alla), ja uudelleenalustuksen ajo vardaan. 
+Vardan tietojenviennissä syntyneet virheet näkyvät Varda lapsivirhe- ja yksikkövirhe -raporteissa.
 
-### Varda-virheet
+### Varda-lapsivirheet -raportti
+
+Raportti löytyy pääkäyttäjän Raportit-välilehdeltä
+
+* ikä: Kuinka kauan virheen syntymisestä on 
+* lapsi: Linkki lapsen profiilisivulle
+* virhe: Vardaan tehdyn HTTP-kutsu ja virhepaluusanoma
+* päivitetty viimeksi: Koska tietojen päivitystä on yritetty viimeksi
+
+Näiden lisäksi rivillä on _uudelleenvie_-nappi joka ajastaa kyseisen lapsen tietojen uudelleenviennin eVakaan. Tämä tapahtuu eräajona muutaman minuutin sisällä napin painalluksesta.
+
+### Varda yksikkövirheet
+
+Raportti löytyy pääkäyttäjän Raportit-välilehdeltä
+
+* Virheen ikä (päivää): Kuinka kauan virheen syntymisestä on
+* Yksikkö: Linkki yksikön profiilisivulle
+* Virhe: Vardaan tehdyn kutsun virhepaluusanoma
+
+### Virheiden kuvaus
 
 Virheiden kuvaus löytyy rajapintakuvauksesta: https://virkailija.testiopintopolku.fi/varda/julkinen/koodistot/vardavirheviestit.
 
