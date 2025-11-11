@@ -94,3 +94,5 @@ Ympäristömuuttujat / Spring propertyt:
 - `evaka.integration.aromi.sftp.host_keys` - SFTP hostin julkiset avaimet
 - `evaka.integration.aromi.sftp.username` - SFTP käyttäjänimi
 - `evaka.integration.aromi.sftp.password` - SFTP salasana
+- `evaka.integration.aromi.window_start_offset` - läsnäolotietojen poimintaikkunan alku suhteessa ajopäivään (päiviä)
+- `evaka.integration.aromi.window_end_offset` - läsnäolotietojen poimintaikkunan loppu suhteessa ajopäivään (päiviä)
