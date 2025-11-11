@@ -142,7 +142,7 @@ Kunta voi sopia; esim. Espoossa Talous näkee raportin, mutta ei käytä. Pääk
 
 Raportti näyttää perhepäivähoidossa olevien lasten ateriat läsnäolojen toteumatietojen perusteella. Raporttia voidaan hyödyntää perhepäivähoidon kustannuskorvausten laskemiseen. Kustannuskorvaukset tallennetaan ja maksetaan muussa järjestelmässä. Raportin taustalle on asetettu aamupalalle, lounaalle ja välipalalle kellonaika välykset, jotka sisältyessään toteumaan automaattisesti laskevat aterian syödyksi. 
 
-##Poissaolokyselyraportti
+## Poissaolokyselyraportti
 
 Raportti listaa poissaolokyselyyn (esim. maksuton poissaolo) vastanneiden lasten läsnä- ja poissaolotiedot sekä kyselyyn vastaamattomien tiedot. Raportti näyttää myös tuen tarpeessa olevien lasten läsnäolon sekä tarvittavan henkilöstömäärän ko. päivänä tai ajanjaksolla suhteessa laskennallisten lasten määrään. 
 
@@ -231,6 +231,16 @@ Päivitetty viimeksi: Koska tietojen päivitystä on yritetty viimeksi
 Näiden lisäksi rivillä on uudelleen vie-nappi joka ajastaa kyseisen lapsen tietojen uudelleenviennin eVakaan. Tämä tapahtuu eräajona muutaman minuutin sisällä napin painalluksesta.
 
 ## Varda-yksikkövirheet
+
+Virheen ikä (päivää): Kuinka kauan virheen syntymisestä on
+Yksikkö: Linkki yksikön profiilisivulle
+Virhe: Vardaan tehdyn kutsun virhepaluusanoma
+Virheiden kuvaus
+Virheiden kuvaus löytyy rajapintakuvauksesta: https://virkailija.testiopintopolku.fi/varda/julkinen/koodistot/vardavirheviestit.
+
+Yleisimmät virheet:
+
+MA003. eVakan lähettämässä varhaiskasvatusmaksussa on mukana tämän hetken huoltajat. Varda validoi että eVakasta tulevat huoltajat ovat VTJ:n mukaiset huoltajat. Vardalla kestää 24-48 tuntia ensimmäisestä lähetysyrityksestä hakea lapsen huoltajatiedot. Tästä johtuen pitää operaatiota yrittää uudelleen kunnes Vardan päässä on haettu VTJ tiedot ja validointi onnistuu. Huom. eVaka ei lähetä maksun syntymisen aikaisia huoltajatietoja koska eVakassa on vain tämän hetken huoltajat.
 
 ## Varhaiskasvatuksessa aloittavat lapset
 
