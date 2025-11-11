@@ -223,6 +223,14 @@ eVakassa on yksi yhteinen laskenta käytössä, laskentaa korjattu 7.2.2023
 TODO: kaavan dokumentointi
 
 ## Varda-lapsivirheet
+          
+Ikä: Kuinka kauan virheen syntymisestä on
+Lapsi: Linkki lapsen profiilisivulle
+Virhe: Vardaan tehdyn HTTP-kutsu ja virhepaluusanoma
+Päivitetty viimeksi: Koska tietojen päivitystä on yritetty viimeksi
+Näiden lisäksi rivillä on uudelleen vie-nappi joka ajastaa kyseisen lapsen tietojen uudelleenviennin eVakaan. Tämä tapahtuu eräajona muutaman minuutin sisällä napin painalluksesta.
+
+## Varda-yksikkövirheet
 
 ## Varhaiskasvatuksessa aloittavat lapset
 
