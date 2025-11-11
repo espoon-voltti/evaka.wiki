@@ -28,7 +28,7 @@ Jokaisella Vardapäivityksellä
 
 ## Varda-virheet
 
-Vardan tietojenviennissä syntyneet virheet näkyvät Varda lapsivirhe- ja yksikkövirhe -raporteissa.
+Vardan tietojenviennissä syntyneet virheet näkyvät Varda lapsivirhe- ja yksikkövirhe -raporteissa. Tarkemmat kuvaukset Raportit- otsikon alla.
 
 ## Lapsen tietojen vieminen uudelleen Vardaan
 
