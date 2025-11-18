@@ -8,7 +8,7 @@ Alla kuvattavat oletuskäyttöoikeudet ovat vain suuntaa antavia. Niiden oikeell
 
 Järjestelmän järjestelmäroolien ja luvitusten avulla työntekijöille annetaan oikeudet eri toimintoihin ja näkymiin. Järjestelmärooleja ja luvituksia hallitaan käyttäjäkohtaisesti käyttöliittymän Käyttäjät-osiossa.
 
-Käyttöoikeus deaktivoituu, jollei käyttäjä käy evakassa deskarilla/pin-koodia käyttäen 60 päivään. Deaktivoinnin voi purkaa pääkäyttäjä Käyttäjät- näkymässä.
+Käyttöoikeus deaktivoituu, jollei käyttäjä käy evakassa deskarilla/pin-koodia käyttäen 56 päivään. Deaktivoinnin voi purkaa pääkäyttäjä Käyttäjät- näkymässä.
 
 ## Mitä tietoja näen eri järjestelmärooleilla koko järjestelmässä:
 | Järjestelmäroolit              | Pääkäyttäjä   | Palveluohjaus   | Talous   | Talouden työntekijä (ulkoinen)   | Raportointi   | Hallinto   | Viestintä   |
