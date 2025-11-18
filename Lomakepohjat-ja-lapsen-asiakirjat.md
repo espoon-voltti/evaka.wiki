@@ -8,14 +8,14 @@ Lomakepohjaa luotaessa asetetaan:
 * Lomakkeen tyyppi (esim Pedagoginen arvio, HOJKS tai Muu päätös - kuvattu tarkemmin alempana)
 * Käytössä sijoituksilla (avattavissa vain lapselle jonka sijoitusmuoto on joku valituista)
 * Lomakkeen kieli (sisällön kieli ja rajaus lapsen sijoitusyksikön kielen mukaan?)
-* Tehtäväluokka (TOS-numero, täytyy syöttää jos lomakkeesta tulee kerätä asianhallinnan metatiedot)
-* Salassapidettävyys, ym. lakiteknisiä yksityiskohtia
+* Tehtäväluokka (TOS-numero, täytyy syöttää jos lomakkeesta tulee kerätä asianhallinnan metatiedot ja asiakirja halutaan siirtää sähköiseen arkistoon)
+* Salassa pidettävyys, ym. lakiteknisiä yksityiskohtia
 
-Seuraavaksi lomakepohjalle lisätään osioita ja niiden alle erilaisia kysymyksiä ja tekstikappaleita. Erikseen avattavat infotekstit näkyvät vain henkilökunnalle, ei huoltajille. Lomakepohja tallennetaan luonnoksena tallenna napista. Kun lomake on valmis käyttöön, raksi "Valmis julkaistavaksi" ja paina tallenna. Julkaistua pohjaa ei voi enää muokata kuin voimassaoloajan osalta.
+Seuraavaksi lomakepohjalle lisätään osioita ja niiden alle erilaisia kysymyksiä ja tekstikappaleita. Erikseen avattavat infotekstit näkyvät vain henkilökunnalle, ei huoltajille. Lomakepohja tallennetaan luonnoksena tallenna napista. Kun lomake on valmis käyttöön, raksitaan "Valmis julkaistavaksi" ja painetaan tallenna. Julkaistua pohjaa ei voi enää muokata kuin voimassaoloajan osalta. Arkistoon siirrettävät lomakepohjat tulee julkaista joka vuosi uudelleen.
 
 # Julkaisu huoltajalle
 
-Useimmat lomakkeet (pois lukien Kuntalaisen lomake ja Muu päätös) voidaan julkaista lapsen huoltajille nähtäväksi koska vain. Tällöin sen hetkinen versio ilmestyy kuntalaiselle nähtäväksi ja kuntalainen saa sähköpostiin tiedon julkaisusta. Sen jälkeiset muutokset eivät päivity huoltajalle ennen uutta julkaisua. Lomake julkaistaan automaattisesti myös aina seuraavaan tilaan siirryttäessä.
+Useimmat lomakkeet (pois lukien Kuntalaisen lomake ja Muu päätös) voidaan julkaista lapsen huoltajille nähtäväksi koska vain. Tällöin sen hetkinen versio ilmestyy kuntalaiselle nähtäväksi ja kuntalainen saa sähköpostiin tiedon julkaisusta. Julkaisun jälkeiset muutokset eivät päivity huoltajalle ennen uutta julkaisua. Lomake julkaistaan automaattisesti myös aina seuraavaan tilaan siirryttäessä.
 
 # Lomaketyypit
 
@@ -27,9 +27,12 @@ Tilat: Luonnos, Laadittu, Valmis
 
 Tämän tyyppiset lomakkeet siirretään automaattisesti Valmis-tilaan ja julkaistaan niiden lomakepohjan voimassaolon päätyttyä. Pohjan voimassaolo on näissä tarkoitus asettaa aina lukukaudeksi.
 
-## Pedagoginen selvitys, Pedagoginen arvio, Muu lomake
+## Muut päätökset
 
-Tilat: Luonnos, Valmis
+Näitä päätöksiä ovat esim. tuen hallintopäätös tai kuljetuspäätös
+
+Tilat: Luonnos, Päätösesitys, Valmis (hyväksytty/hylätty/mitätöity)
+
 
 ## Huoltajan kanssa täytettävä asiakirja
 
@@ -37,16 +40,9 @@ Tilat: Luonnos, Täytettävänä huoltajalla, Valmis
 
 Huoltajalle julkaistava asiakirja avataan henkilöstön toimesta, jonka huoltaja voi täyttää vahvasti tunnistautuen ja lähettää takaisin henkilöstölle. Kyseisiä lomakkeita voivat olla esimerkiksi: medialupalomake ja varhaiskasvatuksen aloituskeskustelulomake.
 
-Asiakirjan voi avata ja lähettää lapsen tiedoissa olevan Lapsen asiakirjat-välilehdestä. Asiakirjan voi lähettää myös useammalle lapsella yksikön ryhmät-välilehdeltä halutun ryhmän alaosasta. Asiakirjan voi lähettää vain, jos lapsella on olemassa oleva aktiivinen sijoitus.
+Asiakirjan voi avata ja lähettää lapsen tiedoissa olevan Lapsen asiakirjat-välilehdestä. Asiakirjan voi lähettää myös useammalle lapsella yksikön ryhmät-välilehdeltä halutun ryhmän alaosasta. Asiakirjan voi lähettää vain, jos lapsella on olemassa oleva aktiivinen sijoitus ryhmään.
 
-_TODO_
-
-## Muu päätös (nimi muuttuu Päätösasiakirja)
-
-Tilat: Luonnos, Päätösesitys, Valmis (hyväksytty/hylätty/mitätöity)
-
-Tällainen lomake on virallinen päätös, jolla toteutetaan esimerkiksi tuen päätökset.
-
+## Päätösten tilat
 ### Luonnos
 
 Luonnos-tilassa tyypillisesti esimerkiksi VEO tai yksikön johtaja valmistelee päätöksen täyttämällä lomakkeen. Lomaketta voi vuorotellen muokata useampi henkilö ja kirjata esim omat lausuntonsa. Kun lomake on valmis päätöksen tekoa varten, valitaan päätöksen tekijä ja painetaan Lähetä päättäjälle.
@@ -59,19 +55,19 @@ Päätöksen tekijäksi valittu virkailija näkee navigaatiopalkissa Raportit ko
 
 Kun päätös on hyväksytty tai hylätty, julkaistaan se huoltajalle nähtäväksi sekä lähetetään muodostettu pdf-tiedosto suomi.fi viestillä. Tämän tyyppistä lomaketta ei voi julkaista muissa vaiheissa.
 
-Mikäli päätös on hyväksytty, voi päätöksen tekijä tai pääkäyttäjä myöhemmin merkitä sen mitätöidyksi.
+Mikäli päätös on hyväksytty, voi päätöksen tekijä tai pääkäyttäjä myöhemmin merkitä sen mitätöidyksi. Mitätöidylle päätökselle lisätään aina myös mitätöinnin syy.
 
-# Yhtäaikainen muokkaus
+# Asiakirjojen yhtäaikainen muokkaus
 
 Lomakkeita ei voi muokata yhtä aikaa. Kun käyttäjä avaa lomakkeen muokkaustilassa sen muokkaus lukitaan muilta käyttäjiltä. Lukitus vapautuu kun lomakkeen muokkaamisen lopettaa joksikin aikaa (15min?).
 
-# Päätösten voimassaolon katkaisu
+## Päätösten voimassaolon katkaisu
 
-Päätöstyyppisillä lomakkeilla on voimassaoloaika. Päätöstä hyväksyttäessä päättymisajan voi asettaa tai jättää toistaiseksi voimassa olevaksi. Tietyissä tapauksissa esim sijoituksen muuttuessa päätöksen voimassaolo päättyy kuitenkin jo aiemmin.
+Päätöstyyppisillä lomakkeilla on voimassaoloaika. Päätöstä hyväksyttäessä päättymisajan voi asettaa tai jättää toistaiseksi voimassa olevaksi. Tietyissä tapauksissa esim. sijoituksen muuttuessa päätöksen voimassaolo päättyy kuitenkin jo aiemmin.
 
 ## Automaattikatkaisu yöllisessä ajossa
 
-Yöllisessä ajossa keskiyön jälkeen tunnistetaan voimassa olevat päätökset, joiden ei enää kuuluisi olla voimassa ja asetetaan niille päättymispäiväksi eilinen päivä. Katkaisu perustuu seuraaviin sääntöihin.
+Yöllisessä ajossa keskiyön jälkeen tunnistetaan voimassa olevat päätökset, joiden ei enää kuuluisi olla voimassa ja asetetaan niille päättymispäiväksi eilinen päivä. Katkaisu perustuu seuraaviin sääntöihin. Se, päättyykö lomake sijoituksen vaihtuessa määritellään lomakepohjaa tehtäessä.
 
 ### Sääntö 1: sijoituksen on oltava voimassa ja sijoitusmuodon on oltava yhteensopiva lomakepohjan kanssa
 
