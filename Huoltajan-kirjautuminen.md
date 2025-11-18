@@ -28,7 +28,7 @@
  - Säätää sitä, mistä asioista haluaa sähköpostiin ilmoituksen
 
 ## Vahvan tunnistautumisen takana olevat toiminnallisuudet
- * Vahvasti tunnistautuneena huoltaja voi:
+ * Vahvasti Suomi.fi- tunnistautuneena huoltaja voi:
  - Muokata omia tietojaan
  - Tarkastella päätöksiä
  - Ilmoittaa tulotietonsa
