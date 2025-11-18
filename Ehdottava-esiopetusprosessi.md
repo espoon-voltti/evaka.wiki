@@ -45,7 +45,13 @@ Turussa esiopetuspaikka määräytyy oppilaaksiottoprosessin mukaisesti. Käytä
 3. Esiopetuspaikka osoitetaan Turun kaupungin kulloinkin voimassa olevan päätöksen mukaisesta yksityisestä esiopetusyksiköstä.
 Lähtökohtana on, ettei laste siirretä esiopetusta varten päiväkodista toiseen.
 
-Turussa esiopetuspaikkojen järjestämiseen käytetään ulkoista optimointityökalua. eVakasta otetaan yllä olevat raportit, jotka ajetaan optimointityökaluun. Kun optimointi on tehty, tiedot siirretään eVakan pääkäyttäjän toimesta takaisin eVakaan, jossa tiedoista tulee eVakan esiopetushakemuksia. Hakemusten käsittelyprosessi menee kunnan toimintatavan mukaisesti.
+Turussa esiopetuspaikkojen järjestämiseen käytetään ulkoista optimointityökalua. eVakasta otetaan yllä olevat raportit, jotka ajetaan optimointityökaluun. Kun optimointi on tehty, tiedot siirretään eVakan pääkäyttäjän toimesta takaisin eVakaan, jossa tiedoista tulee eVakan esiopetushakemuksia. Hakemusten käsittelyprosessi menee kunnan toimintatavan mukaisesti. Turussa esiopetus- ja VALMO-päätökset menevät suoraan "paikka otettu vastaan"-tilaan, koska esiopetuspaikka osoitetaan.
+
+Huomioitavia asioita liittyen esiopetusaineiston lataamiseen eVakaan:
+
+Koska esiopetuksen järjestäminen tehdään eVakassa etupainotteisesti, on esiopetuksen hakukaudella merkitystä mm. seuraaviin asioihin:
+- esiopetushakemusten muokkaus
+- sijoitusehdotusten hyväksyminen
 
 ### Tampere
 
