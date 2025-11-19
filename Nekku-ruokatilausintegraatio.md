@@ -130,7 +130,7 @@ _Found too many Nekku Products from database with customertype=CUSTOMERTYPE opti
 - Tuoterivillä pitää olla vain yksi esiintymä kombolla: meal_type, meal_time, options_id
 - Voit hakea kaikki asiakastyyppiin sidotut tuotteet seuraavalla SQL lauseella: SELECT * FROM nekku_product WHERE 'CUSTOMERTYPE' = ANY(customer_types) ORDER BY meal_time;
 
-_Failed to send meal order to Nekku: date=DATE, groupId=GUID,error=${e.localizedMessage}_
+_Failed to send meal order to Nekku: date=DATE, groupId=GUID,error=VIRHEILMOITUS_
 - Nekkuun ei saada yhteyttä eVakan suunnalta. Ota yhteyttä Nekku-ylläpitäjään.
 
 # Feature-flagit
