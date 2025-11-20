@@ -1,5 +1,9 @@
+## Huoltajan määritelmä eVakassa
+-eVakassa huoltajia ovat DVV:n vahvistamat huoltajat, esim. vanhemmilla, joilla on vain tiedonsaantioikeus, ei ole mahdollisuutta asioida eVakassa
+- Sijaishuoltajiksi merkityillä henkilöillä on samat eVaka-oikeudet kuin DVV-huoltajilla ja heitä käsitellään eVakassa samalla tavalla
+
 ## Kirjautumisaika
-- Järjestelmä aikakatkaisee huoltajan kirjautumisen (sekä vahvalla että kevyellä tunnistautumisella) tietoturvasyistä 32 minuutin jälkeen
+- Järjestelmä katkaisee huoltajan kirjautumisen (sekä vahvalla että kevyellä tunnistautumisella) tietoturvasyistä 32 minuutin jälkeen
 ## Suomi.fi- kirjautuminen
  * Suomi.fi- kirjautumiseen vaaditaan vahva tunnistautuminen, eikä se onnistu esim. hetuttomilta käyttäjiltä
  * Suomi.fi tunnistautumista käyttäen huoltaja voi käyttää kaikki evakan toiminnallisuuksia mobiilissa ja deskarilla
