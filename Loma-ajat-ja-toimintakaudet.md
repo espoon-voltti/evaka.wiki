@@ -17,4 +17,9 @@ Poissaolokyselyyn luodaan seuraavat määritelmät:
 
 <img width="503" height="403" alt="image" src="https://github.com/user-attachments/assets/e5a35aca-290d-45f6-8764-ff3e9b97cf99" />
 
+## Kerhojen ja esiopetuksen lukukaudet
+
+eVakassa pääkäyttäjä luo avoimen varhaiskasvatuksen ja esiopetuksen osalta lukukaudet ja mahdolliset opetustauot. Lukukausi määrittelee miten kyseisen sijoitustyypin sijoituspäivämäärät asettuvat eVakassa. Opetustauoilla on merkitystä erityisesti esiopetuksessa, esim. esiopetuksen poissaololaskennassa.
+
+<img width="749" height="299" alt="image" src="https://github.com/user-attachments/assets/36cc8ed6-99e4-4ab5-be75-4187934a8457" />
 
