@@ -11,7 +11,7 @@ eVakassa on erilaisia viestintätilityyppejä. Työntekijä voi käyttää viest
 - **Henkilökohtaiset tilit (PERSONAL)**: Yksittäisten työntekijöiden henkilökohtaiset tilit.
 - **Ryhmätilit (GROUP)**: Päiväkotiryhmien tilit, joita ryhmän henkilökunta käyttää yhdessä.
 - **Kuntatili (MUNICIPAL)**: Kuntatason viestintätili, jota käytetään laajempaan tiedottamiseen.
-- **Kuntalaistili (CITIZEN)**: Huoltajien viestintätilit.
+- **Kuntalaistili (CITIZEN)**: Huoltajien ja sijaishuoltajien viestintätilit. Sijaishuoltajat rinnastetaan huoltajiin viestinnässä.
 - **Palveluohjaustili (SERVICE_WORKER)**: Palveluohjauksen tili, jota käytetään hakemuksiin liittyvässä viestinnässä.
 - **Taloushallinnon tili (FINANCE)**: Taloushallinnon tili, jota käytetään laskutukseen liittyvässä viestinnässä.
 
@@ -47,12 +47,12 @@ Työntekijä voi lähettää viestejä seuraavilla tavoilla:
 
 1. **Viesti yksittäiselle lapselle tai perheelle**:
 
-   - Vastaanottajaksi valitaan lapsi, jolloin viesti menee kaikille huoltajille.
+   - Vastaanottajaksi valitaan lapsi, jolloin viesti menee kaikille huoltajille ja tai sijaishuoltajille.
    - Viestiin voi lisätä arkaluontoisuus-merkinnän, jos se lähetetään henkilökohtaiselta tililtä.
 
 2. **Viesti ryhmälle**:
 
-   - Vastaanottajaksi valitaan ryhmä, jolloin viesti menee kaikille ryhmän lasten huoltajille.
+   - Vastaanottajaksi valitaan ryhmä, jolloin viesti menee kaikille ryhmän lasten huoltajille ja sijaishuoltajille.
 
 3. **Viesti yksikölle**:
 
