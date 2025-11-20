@@ -13,5 +13,6 @@ Poissaolokyselyyn luodaan seuraavat määritelmät:
 • Poissaolokauteen liittyvät asiat
 • Mahdolliset lisätiedot
 
-<img width="973" height="779" alt="image" src="https://github.com/user-attachments/assets/f8f46f90-3d78-4ccf-b297-5e372cc7d51d" />
+<img width="503" height="403" alt="image" src="https://github.com/user-attachments/assets/e5a35aca-290d-45f6-8764-ff3e9b97cf99" />
+
 
