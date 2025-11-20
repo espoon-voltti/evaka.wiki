@@ -29,6 +29,7 @@
 - [[Mobiililaitteiden liittäminen]]
 - [[Viestintä]]
 - [[Ehdottava esiopetusprosessi]]
+- [[Loma-ajat ja toimintakaudet]]
 - [[Yksikkö]]
 - Integraatiot:
   - [[VTJ|VTJ-integraatio]]
