@@ -8,11 +8,12 @@ eVakassa voidaan luoda poissaolokysely, jolla voidaan tiedustella esim. tietty m
 
 Poissaolokyselyyn luodaan seuraavat määritelmät:
 
-• Voimassaolo 
-• Vaatiiko huoltajalta vahvan tunnistautumisen
-• Kyselyn perustiedot
-• Poissaolokauteen liittyvät asiat
-• Mahdolliset lisätiedot
+- Voimassaolo
+- Vaatiiko huoltajalta vahvan tunnistautumisen vastatessa kyselyyn
+- Kyselyn perustiedot
+- Poissaolokauteen liittyvät asiat
+- Mahdolliset lisätiedot
+
 
 <img width="503" height="403" alt="image" src="https://github.com/user-attachments/assets/e5a35aca-290d-45f6-8764-ff3e9b97cf99" />
 
