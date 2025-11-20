@@ -23,6 +23,9 @@
 * Jos päätös tehdään hetuttomalle huoltajalle, tulee päätös merkitä myös postitetuksi, ennen kuin paikka voidaan ottaa vastaan.
 * Huoltaja voi ottaa paikan vastaan/hylätä sen järjestelmässä tai tulostamalla päätöksen liitteenä tulevan lomakkeen ja postittamalla sen. Silloin yksikön johtaja voi merkitä paikan vastaanotetuksi kuntalaisen puolesta.
 
+## Palveluohjauksen työpöytä
+Palveluohjaus voi käsitellä yksikön hakemuksia myös työpöydällään. Työpöytä näkyy, kun on valittu yksikkö/alue jota halutaan käsitellä ja Odottaa sijoitusta- tilaiset hakemukset. Työpöydällä hakemuksia voi koesijoittaa yksiköihin ennen varsinaista sijoittamista ja pystyy tarkastelemaan hakijatilannetta yhdellä silmäyksellä.
+
 Tietosuojahuomioita:
 - Huoltaja/sijaishuoltaja näkee vain lyhyet tiedot toisen huoltajan tekemästä hakemuksesta
 - Huoltaja ei näe toisen huoltajan henkilökohtaisia tietoja järjestelmässä
