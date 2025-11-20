@@ -7,7 +7,8 @@ Loma-ajoista määritetään ns. loma-ajankyselyt, joita käytetään pääosin 
 eVakassa voidaan luoda poissaolokysely, jolla voidaan tiedustella esim. tietty maksuton kausi kunnan prosessin mukaisesti (maksuton kesäpoissaolo). Huoltajien vastatessa kyselyyn, eVaka luo yksikön päiväkirjalle maksuttoman kauden riippuen kyselyn kausista. 
 
 Poissaolokyselyyn luodaan seuraavat määritelmät:
-• Voimassaolo
+
+• Voimassaolo 
 • Vaatiiko huoltajalta vahvan tunnistautumisen
 • Kyselyn perustiedot
 • Poissaolokauteen liittyvät asiat
