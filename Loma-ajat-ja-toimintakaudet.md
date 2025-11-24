@@ -27,5 +27,7 @@ Poissaolokyselyyn luodaan seuraavat määritelmät:
 
 eVakassa pääkäyttäjä luo avoimen varhaiskasvatuksen ja esiopetuksen osalta lukukaudet ja mahdolliset opetustauot. Lukukausi määrittelee miten kyseisen sijoitustyypin sijoituspäivämäärät asettuvat eVakassa. Opetustauoilla on merkitystä erityisesti esiopetuksessa, esim. sijoituksen tekemisessä (esiopetuksen sijoituksen voi tehdä vain esiopetuskaudelle), laskutuksessa, Koski-tietojen merkitsemisessä sekä poissaololaskennassa.
 
+Hakuaika estää hakemusten tekemisen uudelle kaudelle ennen hakuajan alkamista.
+
 <img width="749" height="299" alt="image" src="https://github.com/user-attachments/assets/36cc8ed6-99e4-4ab5-be75-4187934a8457" />
 
