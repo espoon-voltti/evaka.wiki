@@ -22,7 +22,7 @@ Raportti on oletuksena käytettävissä pääkäyttäjän roolilla.
 
 ## Esiopetusaineiston lukeminen
 
-Esiopetusaineisto voidaan lukea eVakaan ulkoisesta lähteestä tuotavana CSV-tiedostona. Tiedoston tulee muodostua otsikkorivistä sekä listasta lapsi - yksikkö pareja. Parin lapsitieto voi olla joko henkilötunnus tai eVaka ID, yksikön tulee olla aina eVaka ID. Työkalu ei ota kantaa millä tavalla tiedosto on muodostettu (koneellisesti, käsin, tms.) kunhan muoto oikea ja sisällöt valideja.
+Esiopetusaineisto voidaan lukea eVakaan ulkoisesta lähteestä tuotavana CSV-tiedostona, mikä sisältää Lapsi ID:n ja yksikkö ID:n. Tiedoston tulee muodostua otsikkorivistä sekä listasta lapsi - yksikkö pareja. Parin lapsitieto voi olla joko henkilötunnus tai eVaka ID, yksikön tulee olla aina eVaka ID. Työkalu ei ota kantaa millä tavalla tiedosto on muodostettu (koneellisesti, käsin, tms.) kunhan muoto oikea ja sisällöt valideja.
 
 Tiedoston syöttämisen yhteydessä tarkistetaan perustiedot, kuten tulevan esiopetuskauden olemassaolo, sekä lasketaan luotavien ja yliajettavien hakemusten määrät. Tallentamisen yhteydessä jokaisesta tiedoston parista muodostetaan paperihakemus ja viedään se konfiguraatiomuuttujassa määritettyyn tavoitetilaan. Mikäli lapsen tietona on henkilötunnus, tarkistetaan ensin lapsen olemassaolo eVakassa ja lapsen puuttuessa haetaan tiedot VTJ:stä.
 
