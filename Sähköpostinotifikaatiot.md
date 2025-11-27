@@ -1,7 +1,14 @@
-# Sähköpostinotifikaatiot eVakassa
+## Sähköposti-ilmoitukset eVakassa
 
+Järjestelmä lähettää sähköposti-ilmoituksia erilaisista toiminnoista. Korkealla tasolla viestit voi jaotella dynaamisesti ja ajastetusti lähetettäviin, sekä vastaanottajatyypin mukaan (kuntalainen tai työntekijä). Dynaamiset viestit asetetaan lähetettäväksi mahdollisimman pian tietyn toiminnon jälkeen. Ajastetut viestit ovat esimerkiksi muistutuksia tulevista tapahtumista. Sähköposteja on myös luokiteltu tyypin mukaan, [selitykset alempana](#sähköpostityyppien-selitykset). Kuntalainen voi [Omat tiedot -sivulla](Huoltajan-toiminnot-vahvan-tunnistautumisen-takana.md#omat-tiedot) muokata [ilmoitusasetuksia](#ilmoitusasetukset-omat-tiedot--sivulla), ja valita millaisista toiminnoista haluaa vastaanottaa sähköposti-ilmoituksia.
 
-### Dynaamiset viestit kuntalaisille (lähetetään toiminnon yhteydessä)
+### Vastaanottajamalli (kuntalainen vs. työntekijä)
+
+- Kuntalaisille lähtevät viestit lähetetään `Email.create`-kutsulla ja luokitellaan `EmailMessageType`-tyypillä. Näihin sovelletaan vastaanottajan ilmoitusasetuksia (poikkeus: `TRANSACTIONAL` lähetetään aina).
+- Työntekijöille lähtevät viestit lähetetään `Email.createForEmployee`-kutsulla ilman `EmailMessageType`-luokitusta; ne ovat operatiivisia varoituksia.
+- Osoitekohtaiset transaktionaaliset viestit (esim. vahvistuskoodi, ilmoitus vanhaan sähköpostiin) lähetetään `Email.createForAddress`-kutsulla, myös ilman tyyppiluokitusta.
+
+#### Dynaamiset viestit kuntalaisille (lähetetään toiminnon yhteydessä)
 
 | Toiminto | Tekninen nimi | Sähköpostityyppi |
 |---|---|---|
@@ -25,7 +32,7 @@
 
 \* Viestiketjun tyypistä ja lähettäjästä riippuen: kunnallisen tilin lähettämä tiedote on `BULLETIN_NOTIFICATION`, muut viestit `MESSAGE_NOTIFICATION`.
 
-### Ajastetut viestit kuntalaisille (lähde: ```ScheduledJobs```)
+#### Ajastetut viestit kuntalaisille (lähde: ```ScheduledJobs```)
 
 | Toiminto | Ajastus | Tekninen nimi | Sähköpostityyppi |
 |---|---|---|---|
@@ -38,7 +45,7 @@
 | Ilmoitus uusille asiakkaille tuloselvityksestä | Kuukauden 1. päivä klo 6:45 | `SendNewCustomerIncomeNotificationEmail` | `INCOME_NOTIFICATION` |
 | Ilmoitus vanhentuneista tuloselvityksistä | Päivittäin klo 6:45 | `SendOutdatedIncomeNotificationEmail` | `INCOME_NOTIFICATION` |
 
-### Ajastetut viestit työntekijöille
+#### Ajastetut viestit työntekijöille
 
 | Toiminto | Ajastus | Tekninen nimi |
 |---|---|---|
@@ -63,3 +70,5 @@
 | `DISCUSSION_TIME_NOTIFICATION` | Keskusteluajan (vanhempien–henkilöstön tapaamiset) liittyvät ilmoitukset. |
 
 Huom: `TRANSACTIONAL` on aina käytössä (ohitettava ilmoitusasetuksista), ks. `EmailMessageType.alwaysEnabled`.
+
+### Ilmoitusasetukset Omat tiedot -sivulla
