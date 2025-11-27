@@ -47,9 +47,7 @@
 | Varoitus erityisruokavalion poistosta Nekkussa | Päivittäin (ma–su) klo 7–17, 10 min välein | `SendNekkuSpecialDietRemovalWarningEmail` |
 | Varoitus erityisruokavalion poistosta Jamixissa | Päivittäin (ma–su) klo 7–17, 10 min välein | `SendSpecialDietNullificationWarningEmail` |
 
-### Sähköpostityyppien selitykset (`EmailMessageType`)
-
-Lähde: `service/src/main/kotlin/fi/espoo/evaka/pis/PersonalData.kt` (kommentit enum-arvojen yläpuolella)
+### Sähköpostityyppien selitykset
 
 | Sähköpostityyppi | Tarkoitus |
 |---|---|
