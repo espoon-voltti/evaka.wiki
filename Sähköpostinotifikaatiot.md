@@ -71,4 +71,5 @@ Järjestelmä lähettää sähköposti-ilmoituksia erilaisista toiminnoista. Kor
 
 Huom: `TRANSACTIONAL` on aina käytössä (ohitettava ilmoitusasetuksista), ks. `EmailMessageType.alwaysEnabled`.
 
-### Ilmoitusasetukset Omat tiedot -sivulla
+### Ilmoitusasetukset kuntalaisen Omat tiedot -sivulla
+<img width="1344" height="707" alt="Ilmoitusasetukset Omat tiedot -sivulla" src="https://github.com/user-attachments/assets/b974eabe-25fc-4328-a5ee-fe2a83d96d47" />
