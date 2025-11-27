@@ -1,14 +1,14 @@
 ## Sähköposti-ilmoitukset eVakassa
 
-Järjestelmä lähettää sähköposti-ilmoituksia erilaisista toiminnoista. Korkealla tasolla viestit voi jaotella dynaamisesti ja ajastetusti lähetettäviin, sekä vastaanottajatyypin mukaan (kuntalainen tai työntekijä). Dynaamiset viestit asetetaan lähetettäväksi mahdollisimman pian tietyn toiminnon jälkeen. Ajastetut viestit ovat esimerkiksi muistutuksia tulevista tapahtumista. Sähköposteja on myös luokiteltu tyypin mukaan, [selitykset alempana](#sähköpostityyppien-selitykset). Kuntalainen voi [Omat tiedot -sivulla](Huoltajan-toiminnot-vahvan-tunnistautumisen-takana#omat-tiedot) muokata [ilmoitusasetuksia](#ilmoitusasetukset-omat-tiedot--sivulla), ja valita millaisista toiminnoista haluaa vastaanottaa sähköposti-ilmoituksia.
+Järjestelmä lähettää sähköposti-ilmoituksia erilaisista toiminnoista. Korkealla tasolla viestit voi jaotella dynaamisesti ja ajastetusti lähetettäviin, sekä vastaanottajatyypin mukaan (kuntalainen tai työntekijä). Dynaamiset, toimintojen yhteydessä muodostetut ilmoitukset asetetaan lähetettäväksi mahdollisimman pian. Ajastetut viestit ovat esimerkiksi muistutuksia tulevista tapahtumista. Sähköposteja on myös luokiteltu tyypin mukaan, [selitykset alempana](#sähköpostityyppien-selitykset). Kuntalainen voi [Omat tiedot -sivulla](Huoltajan-toiminnot-vahvan-tunnistautumisen-takana#omat-tiedot) muokata [ilmoitusasetuksia](#ilmoitusasetukset-omat-tiedot--sivulla), ja valita millaisista toiminnoista haluaa vastaanottaa sähköposti-ilmoituksia.
 
 ### Vastaanottajamalli (kuntalainen vs. työntekijä)
 
-- Kuntalaisille lähtevät viestit lähetetään `Email.create`-kutsulla ja luokitellaan `EmailMessageType`-tyypillä. Näihin sovelletaan vastaanottajan ilmoitusasetuksia (poikkeus: `TRANSACTIONAL` lähetetään aina).
+- Kuntalaisille lähtevät viestit lähetetään `Email.create`-kutsulla ja luokitellaan `EmailMessageType`-tyypillä. Näihin sovelletaan vastaanottajan [ilmoitusasetuksia](#ilmoitusasetukset-omat-tiedot--sivulla) (poikkeus: `TRANSACTIONAL` lähetetään aina).
 - Työntekijöille lähtevät viestit lähetetään `Email.createForEmployee`-kutsulla ilman `EmailMessageType`-luokitusta; ne ovat operatiivisia varoituksia.
 - Osoitekohtaiset transaktionaaliset viestit (esim. vahvistuskoodi, ilmoitus vanhaan sähköpostiin) lähetetään `Email.createForAddress`-kutsulla, myös ilman tyyppiluokitusta.
 
-#### Dynaamiset viestit kuntalaisille (lähetetään toiminnon yhteydessä)
+#### Toimintojen yhteydessä lähetettävät viestit kuntalaisille
 
 | Toiminto | Tekninen nimi | Sähköpostityyppi |
 |---|---|---|
