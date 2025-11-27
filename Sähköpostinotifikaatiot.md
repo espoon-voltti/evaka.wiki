@@ -1,0 +1,67 @@
+# Sähköpostinotifikaatiot eVakassa
+
+
+### Dynaamiset viestit kuntalaisille (lähetetään toiminnon yhteydessä)
+
+| Toiminto | Tekninen nimi | Sähköpostityyppi |
+|---|---|---|
+| Poissaolohakemus on hyväksytty tai hylätty | `SendAbsenceApplicationDecidedEmail` | `DECISION_NOTIFICATION` |
+| _Varhaiskasvatuksen tukipäätös tehty_ | `SendAssistanceNeedDecisionEmail` | `DECISION_NOTIFICATION` |
+| _Esiopetuksen tukipäätös tehty_ | `SendAssistanceNeedPreschoolDecisionEmail` | `DECISION_NOTIFICATION` |
+| Uusi päätös tehty | `SendNewDecisionEmail` | `DECISION_NOTIFICATION` |
+| Uusi maksupäätös tehty | `SendNewFeeDecisionEmail` | `DECISION_NOTIFICATION` |
+| Uusi palvelusetelipäätös tehty | `SendNewVoucherValueDecisionEmail` | `DECISION_NOTIFICATION` |
+| Ilmoitus palvelutarpeen hakemuksen päätöksestä | `SendServiceApplicationDecidedEmail` | `DECISION_NOTIFICATION` |
+| Vahvistus keskusteluajan varauksesta | `SendDiscussionSurveyReservationEmail` | `DISCUSSION_TIME_NOTIFICATION` |
+| Ilmoitus keskusteluajan peruutuksesta | `SendDiscussionSurveyReservationCancellationEmail` | `DISCUSSION_TIME_NOTIFICATION` |
+| Ilmoitus uudesta asiakirjasta/dokumentista (esim. VASU, pedagoginen dokumentti) | `SendChildDocumentNotificationEmail` | `DOCUMENT_NOTIFICATION` |
+| Ilmoitus uudesta pedagogisesta dokumentista | `SendPedagogicalDocumentNotificationEmail` | `INFORMAL_DOCUMENT_NOTIFICATION` |
+| Ilmoitus uudesta viestistä | `SendMessageNotificationEmail` | `MESSAGE_NOTIFICATION` / `BULLETIN_NOTIFICATION`* |
+| Hakemus lähetetty (varhaiskasvatus, kerho, esiopetus) | `SendApplicationEmail` | `TRANSACTIONAL` |
+| Ilmoitus uudella selaimella kirjautumisesta | `SendNewBrowserLoginEmail` | `TRANSACTIONAL` |
+| Ilmoitus salasanan muutoksesta | `SendPasswordChangedEmail` | `TRANSACTIONAL` |
+| Sähköpostiosoitteen vahvistuskoodi | `SendConfirmationCodeEmail` | — |
+| Ilmoitus sähköpostiosoitteen muutoksesta (vanhaan osoitteeseen) | `SendEmailChangedEmail` | — |
+
+\* Viestiketjun tyypistä ja lähettäjästä riippuen: kunnallisen tilin lähettämä tiedote on `BULLETIN_NOTIFICATION`, muut viestit `MESSAGE_NOTIFICATION`.
+
+### Ajastetut viestit kuntalaisille (lähde: ```ScheduledJobs```)
+
+| Toiminto | Ajastus | Tekninen nimi | Sähköpostityyppi |
+|---|---|---|---|
+| Muistutus puuttuvista lomavarauksista | Yöllä (nightly) | `SendMissingHolidayReservationsReminder` | `ATTENDANCE_RESERVATION_NOTIFICATION` |
+| Muistutus puuttuvista läsnäolovarauksista | Sunnuntaisin klo 18:00 | `SendMissingReservationsReminder` | `ATTENDANCE_RESERVATION_NOTIFICATION` |
+| Kalenteritapahtumien yhteenveto | Päivittäin klo 18:00 | `SendCalendarEventDigestEmail` | `CALENDAR_EVENT_NOTIFICATION` |
+| Muistutus odottavista päätöksistä | Yöllä (nightly) | `SendPendingDecisionEmail` | `DECISION_NOTIFICATION` |
+| Muistutus keskusteluajasta | Päivittäin klo 19:00 (2 päivää ennen tapahtumaa) | `SendDiscussionReservationReminderEmail` | `DISCUSSION_TIME_NOTIFICATION` |
+| Ilmoitus uudesta keskustelukyselystä | Päivittäin klo 18:00 | `SendDiscussionSurveyCreationNotificationEmail` | `DISCUSSION_TIME_NOTIFICATION` |
+| Ilmoitus uusille asiakkaille tuloselvityksestä | Kuukauden 1. päivä klo 6:45 | `SendNewCustomerIncomeNotificationEmail` | `INCOME_NOTIFICATION` |
+| Ilmoitus vanhentuneista tuloselvityksistä | Päivittäin klo 6:45 | `SendOutdatedIncomeNotificationEmail` | `INCOME_NOTIFICATION` |
+
+### Ajastetut viestit työntekijöille
+
+| Toiminto | Ajastus | Tekninen nimi |
+|---|---|---|
+| Varoitus Nekku-asiakasnumeron poistosta | Päivittäin (ma–su) klo 7–17, 10 min välein | `SendNekkuCustomerNumberNullificationWarningEmail` |
+| Varoitus epäonnistuneesta Nekku-tilauksesta | Perjantaisin klo 3:00 | `SendNekkuOrderFailureWarningEmail` |
+| Varoitus erityisruokavalion poistosta Nekkussa | Päivittäin (ma–su) klo 7–17, 10 min välein | `SendNekkuSpecialDietRemovalWarningEmail` |
+| Varoitus erityisruokavalion poistosta Jamixissa | Päivittäin (ma–su) klo 7–17, 10 min välein | `SendSpecialDietNullificationWarningEmail` |
+
+### Sähköpostityyppien selitykset (`EmailMessageType`)
+
+Lähde: `service/src/main/kotlin/fi/espoo/evaka/pis/PersonalData.kt` (kommentit enum-arvojen yläpuolella)
+
+| Sähköpostityyppi | Tarkoitus |
+|---|---|
+| `TRANSACTIONAL` | Viestit, jotka lähetetään käyttäjän oman toiminnon seurauksena (esim. “hakemus vastaanotettu”); lähetetään aina vastaanottajalle. |
+| `MESSAGE_NOTIFICATION` | Ilmoitukset uusista eVaka-viesteistä varhaiskasvatuksen henkilöstöltä, mukaan lukien yksikönjohtajan lähettämät tiedotteet. |
+| `BULLETIN_NOTIFICATION` | Ilmoitukset kunnallisten tilien (kaupungin) yleisistä tiedotteista. |
+| `INCOME_NOTIFICATION` | Tulotietoihin liittyvät ilmoitukset, kuten muistutukset vanhentuvista tai puuttuvista tulotiedoista. |
+| `CALENDAR_EVENT_NOTIFICATION` | Ilmoitukset päiväkotiryhmien uusista kalenteritapahtumista. |
+| `DECISION_NOTIFICATION` | Ilmoitukset uusista päätöksistä (esim. varhaiskasvatuspäätös, tuen päätös, talouspäätökset). |
+| `DOCUMENT_NOTIFICATION` | Ilmoitukset virallisista asiakirjoista, jotka eivät ole päätöksiä (esim. VASU, pedagogiset arviot). |
+| `INFORMAL_DOCUMENT_NOTIFICATION` | Ilmoitukset epävirallisista dokumenteista (esim. lasten piirrosten valokuvat). |
+| `ATTENDANCE_RESERVATION_NOTIFICATION` | Muistutukset läsnäolovarauksien tekemisestä. |
+| `DISCUSSION_TIME_NOTIFICATION` | Keskusteluajan (vanhempien–henkilöstön tapaamiset) liittyvät ilmoitukset. |
+
+Huom: `TRANSACTIONAL` on aina käytössä (ohitettava ilmoitusasetuksista), ks. `EmailMessageType.alwaysEnabled`.
