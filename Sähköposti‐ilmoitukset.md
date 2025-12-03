@@ -37,7 +37,7 @@ Järjestelmä lähettää sähköposti-ilmoituksia erilaisista toiminnoista. Kor
 | Toiminto | Ajastus | Tekninen nimi | Sähköpostityyppi |
 |---|---|---|---|
 | Muistutus puuttuvista lomavarauksista | Yöllä (nightly) (2 päivää ennen varausajan sulkeutumista) | `SendMissingHolidayReservationsReminder` | `ATTENDANCE_RESERVATION_NOTIFICATION` |
-| Muistutus puuttuvista läsnäolovarauksista | Sunnuntaisin klo 18:00 | `SendMissingReservationsReminder` | `ATTENDANCE_RESERVATION_NOTIFICATION` |
+| Muistutus puuttuvista läsnäolovarauksista | Sunnuntaisin klo 18:00 - tarkasteltava puuttuva jakso riippuu asetuksesta `featureConfig.citizenReservationThresholdHours`, jonka perusteella haetaan seuraava varattavissa oleva maanantai. Perusasetuksella `150` tämä tarkoittaa "viikon kuluttua alkavaa seuraavaa viikkoa" | `SendMissingReservationsReminder` | `ATTENDANCE_RESERVATION_NOTIFICATION` |
 | Kalenteritapahtumien yhteenveto | Päivittäin klo 18:00 | `SendCalendarEventDigestEmail` | `CALENDAR_EVENT_NOTIFICATION` |
 | Muistutus odottavista päätöksistä | Yöllä (nightly) Muistutus lähetetään päätöksestä, joka on lähetetty yli viikko sitten, mutta alle kaksi kuukautta sitten. Yksi päätös voi saada enintään kaksi muistutusmailia, ja näiden välillä on vähintään viikko | `SendPendingDecisionEmail` | `DECISION_NOTIFICATION` |
 | Muistutus keskusteluajasta | Päivittäin klo 19:00 (2 päivää ennen tapahtumaa) | `SendDiscussionReservationReminderEmail` | `DISCUSSION_TIME_NOTIFICATION` |
