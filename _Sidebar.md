@@ -50,5 +50,5 @@
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
   - [[Kevytkirjautuminen|Kevytkirjautuminen]]
   - [[Push-notifikaatiot|Push-notifikaatiot]]
-  - [[Sähköposti-ilmoitukset|Sähköposti-ilmoitukset]]
+  - [[Sähköposti-ilmoitukset|Sähköposti‐ilmoitukset]]
   - [[Tuen päätösten migraatio|Tuen-päätösten-migraatio-asiakirjapohjaisiksi]]
