@@ -36,7 +36,7 @@ Järjestelmä lähettää sähköposti-ilmoituksia erilaisista toiminnoista. Kor
 
 | Toiminto | Ajastus | Tekninen nimi | Sähköpostityyppi |
 |---|---|---|---|
-| Muistutus puuttuvista lomavarauksista | Yöllä (nightly) | `SendMissingHolidayReservationsReminder` | `ATTENDANCE_RESERVATION_NOTIFICATION` |
+| Muistutus puuttuvista lomavarauksista | Yöllä (nightly) (2 päivää ennen varausajan sulkeutumista) | `SendMissingHolidayReservationsReminder` | `ATTENDANCE_RESERVATION_NOTIFICATION` |
 | Muistutus puuttuvista läsnäolovarauksista | Sunnuntaisin klo 18:00 | `SendMissingReservationsReminder` | `ATTENDANCE_RESERVATION_NOTIFICATION` |
 | Kalenteritapahtumien yhteenveto | Päivittäin klo 18:00 | `SendCalendarEventDigestEmail` | `CALENDAR_EVENT_NOTIFICATION` |
 | Muistutus odottavista päätöksistä | Yöllä (nightly) | `SendPendingDecisionEmail` | `DECISION_NOTIFICATION` |
