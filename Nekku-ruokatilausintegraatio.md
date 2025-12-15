@@ -124,6 +124,7 @@ Tilausraportille tulee päiväkohtaisesti tilaukset, mutta myös tilausvirheet. 
 _Could not find any customer with given date: DATE groupId=GUID_
 - Nekkuun ei ole määritetty yhtään asiakasta ryhmään syötetylle asiakasnumerolle kyseisellä tilauspäivällä. Ota yhteyttä Nekku-ylläpitäjään.
 - Yleensä tällainen ongelma tulee, jos esim. yritetään tilata ruokaa viikonlopulle esim. jatketun yksikön päiväkodille.
+- Voit saada myös samanlaisen virheen, jos eVakassa on päiväkodilla vahingossa jäänyt päälle "Vuorohoito on auki myös pyhäpäivinä" rasti, mutta tätä ei tarjota. Nekku asiakastyypin päivissä ei ole määriteltynä {WEEKDAYHOLIDAY}- tietoa ja eVaka yrittää tilata ruoan kyseiselle arkipäivälle ja tilaus epäonnistuu.
 
 _Found too many Nekku Products from database with customertype=CUSTOMERTYPE optionsId= mealtype=VEGETABLE mealtime=BREAKFAST_
 - Nekku "Customer type"-tiedossa on kaksi samanlaista tuoteriviä, eikä eVaka osaa päätellä kumman se valitsee
