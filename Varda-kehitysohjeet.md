@@ -1,5 +1,7 @@
 # Varda kehitysohjeet
 
+[Varda -järjestelmätoimittajaohjeet](https://wiki.eduuni.fi/spaces/ophPPK/pages/266411291/Ohjeet+j%C3%A4rjestelm%C3%A4toimittajille)
+
 Varda integraation toteutus on `VardaUpdateService` -luokassa joka päivittää yksiköiden ja lapsen tiedot Vardaan [vardan rajapintaa](https://virkailija.testiopintopolku.fi/varda/julkinen/swagger) vasten.
 
 ## Perusasetukset
