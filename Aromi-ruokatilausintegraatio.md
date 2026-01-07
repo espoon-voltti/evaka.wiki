@@ -17,6 +17,66 @@ Aromi-ruokapalvelun piirissä toimivat eVakan ryhmät merkitään Aromista toimi
 
 Koska erikoisruokavaliotietoja ei käsitellä eVakan puolella, tulee erikoisruokavaliota noudattavien lasten eVaka-tunnisteet yhdistää Aromin omiin ruokailijatunnisteisiin etukäteen. Tämä tapahtuu manuaalisesti järjestelmien pääkäyttäjien välisenä kommunikaationa, ja mahdolliset muutokset vaativat myös manuaalisia jatkotoimia uusien lasten tietojen yhdistämiseksi. Käytännössä Aromista on saatu erikoisruokavaliolasten lista, joka sisältää lapsen nimet, syntymäajan ja ruokailijatunnuksen. Tähän listaan on täydennetty nimen ja syntymäajan perusteella haettu lapsen eVaka-tunniste. Lapsen eVaka-tunniste lähetetään läsnäoloa vastaavalla CSV-rivillä yhdistämään lapsi mahdolliseen erikoisruokavalioon.
 
+##### Esim. Tampere
+
+```sql
+CREATE EXTENSION pg_trgm;
+
+CREATE TABLE aromi_ruokailijat_01_04_2025_paikalla
+(
+    AROMI_RUOKAILIJA_ID     TEXT,
+    RUOKAILIJA_KOODI        TEXT,
+    RUOKAILIJA_SUKUNIMI     TEXT,
+    RUOKAILIJA_ETUNIMET     TEXT,
+    RUOKAILIJA_SYNTYMAPAIVA TEXT,
+    YASIAKAS_NIMI           TEXT,
+    YASIAKAS_EVAKA          TEXT,
+    RUOKAILIJARYHMA         TEXT,
+    Alkaa                   TEXT,
+    Loppuu                  TEXT,
+    eVAKA_RUOKAILIJA_ID     TEXT
+);
+
+\copy aromi_ruokailijat_01_04_2025_paikalla FROM 'aromi_ruokailijat_01_04_2025_paikalla.csv' DELIMITER ',' CSV HEADER;
+
+WITH aromi_ruokailijat_unique AS (SELECT DISTINCT AROMI_RUOKAILIJA_ID           AS RUOKAILIJA_ID,
+                                                  trim(RUOKAILIJA_SUKUNIMI)     AS RUOKAILIJA_SUKUNIMI,
+                                                  trim(RUOKAILIJA_ETUNIMET)     AS RUOKAILIJA_ETUNIMET,
+                                                  RUOKAILIJA_SYNTYMAPAIVA::date AS RUOKAILIJA_SYNTYMAPAIVA
+                                  FROM aromi_ruokailijat_01_04_2025_paikalla),
+     aromi_ruokailijat_map AS (SELECT aromi.RUOKAILIJA_ID,
+                                      aromi.RUOKAILIJA_SUKUNIMI,
+                                      aromi.RUOKAILIJA_ETUNIMET,
+                                      aromi.RUOKAILIJA_SYNTYMAPAIVA,
+                                      array_remove(array_agg(coalesce(evaka.id, fuzzy.id)), NULL) AS evaka_person_ids
+                               FROM aromi_ruokailijat_unique aromi
+                                        LEFT JOIN public.person evaka
+                                                  ON similarity(evaka.last_name, aromi.RUOKAILIJA_SUKUNIMI) >= 0.33 AND
+                                                     (aromi.RUOKAILIJA_ETUNIMET = evaka.first_name OR
+                                                      aromi.RUOKAILIJA_ETUNIMET = ANY
+                                                      (regexp_split_to_array(evaka.first_name, ' '))) AND
+                                                     evaka.date_of_birth = aromi.RUOKAILIJA_SYNTYMAPAIVA AND
+                                                     evaka.duplicate_of IS NULL
+                                        LEFT JOIN public.person fuzzy
+                                                  ON evaka.id IS NULL AND
+                                                     similarity(fuzzy.last_name, aromi.RUOKAILIJA_SUKUNIMI) >= 0.33 AND
+                                                     word_similarity(aromi.RUOKAILIJA_ETUNIMET, fuzzy.first_name) >=
+                                                     0.33 AND
+                                                     fuzzy.date_of_birth = aromi.RUOKAILIJA_SYNTYMAPAIVA AND
+                                                     fuzzy.duplicate_of IS NULL
+                               GROUP BY aromi.RUOKAILIJA_ID,
+                                        aromi.RUOKAILIJA_SUKUNIMI,
+                                        aromi.RUOKAILIJA_ETUNIMET,
+                                        aromi.RUOKAILIJA_SYNTYMAPAIVA)
+UPDATE aromi_ruokailijat_01_04_2025_paikalla
+SET eVAKA_RUOKAILIJA_ID = aromi_ruokailijat_map.evaka_person_ids[1]
+FROM aromi_ruokailijat_map
+WHERE aromi_ruokailijat_01_04_2025_paikalla.AROMI_RUOKAILIJA_ID = aromi_ruokailijat_map.RUOKAILIJA_ID
+  AND array_length(aromi_ruokailijat_map.evaka_person_ids, 1) = 1;
+
+\copy aromi_ruokailijat_01_04_2025_paikalla TO 'aromi_ruokailijat_01_04_2025_paikalla_taydennetty.csv' DELIMITER ',' CSV HEADER;
+```
+
 ### Rajapinta
 
 #### CSV-tiedosto
