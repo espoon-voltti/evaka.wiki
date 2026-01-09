@@ -61,6 +61,8 @@ Työntekijä voi lähettää viestejä seuraavilla tavoilla:
 4. **Viesti aloittaville lapsille**:
 
    - Vastaanottajaksi valitaan yksikössä tai ryhmässä aloittavat lapset, jolloin viesti menee kaikille heidän huoltajilleen.
+   - Lapsi näkyy aloittavana heti kun hänellä on ryhmäsijoitus. Lapsen nimen perässä näytetään aloituspäivä ryhmässä.
+   - Huoltaja pystyy vastaamaan viesteihin ryhmityksen tekemisestä alkaen, mutta uusien viestien lähettäminen on huoltajalle mahdollista vasta kaksi viikkoa ennen aloituspäivää.
 
 5. **Tiedote**:
 
