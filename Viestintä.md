@@ -68,7 +68,7 @@ Työntekijä voi lähettää viestejä seuraavilla tavoilla:
 
    - Lähetetään tiedote valitulle kohderyhmälle.
    - Tiedotteeseen ei voi vastata.
-   - Tiedotteista lähetetään kopiot myös henkilökunnalle.
+   - Henkilökohtaisten viestitilien (johtaja, VEO ja vakasihteeri) lähettämät tiedotteet lähetetään kopiona yksikön henkilökunnalle ja ryhmiin.
 
 6. **Vastaus viestiin**:
    - Vastataan aiempaan viestiin, jolloin muodostuu viestiketju.
