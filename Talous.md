@@ -211,28 +211,18 @@ Maksatusaineiston tilat ovat seuraava:
 
 # Laskutus
 
-Laskutukseen vaikuttaa talouspäätös ja lapsen poissaolot.
+Laskutukseen vaikuttaa talouspäätös ja lapsen poissaolot. Laskujen muodostamisen yksityiskohdat on kuvattu sivulla [Laskujen muodostus](Laskujen-muodostus).
 
 Laskujen generointi on manuaalioperaatio:
 
 - Luo laskuluonnokset -toiminnolla luodaan uudet laskuluonnokset ja niitä tarkistellaan ja luodaan uusiksi
-- Lopulta tiettynä siirtopäivänä (Espoossa lähetetään tarkasti 14pv ennen kuukauden viimeistä päivää, sillä maksuehto ja eräpäivä tulee laskutusjärjestelmästä, ei eVakasta) kaikki luonnokset siirretään (Espoossa koordinaattorikohtaisesti alueittain) laskutusjärjestelmään (ESPi -> JoTo).
-
-Automaattista hyvityslaskutusta ei vielä 7.2.2023 ole. Automatiikka voisi tulla manuaaliprosessin tielle.
-
-- [Prosessikaavio](https://github.com/espoon-voltti/evaka/wiki/Prosessikaaviot)
-
-- TODO: Espoon laskutussäännöt tarkemmin
-
-- TODO: sopimuspäivälaskutus
-
-- HUOM: laskutuskoodi on aika monoliitti (7.2.2023), olisi pitänyt tehdä kuntakohtainen "laskutusmoottori".
+- Lopulta tiettynä siirtopäivänä kaikki luonnokset siirretään laskutusjärjestelmään.
 
 ## Laskujen siirtäminen laskutukseen
 
 [<img src="images/SiirraValitutLaskut.png" width="400"/>](images/SiirraValitutLaskut.png)
 
-Laskujen siirtäminen. Huom. Espoossa ESPi ja JoTo määrittelevät laskun päivän ja eräpäivän (tilanne 7.2.2023), joten niiden muuttaminen tässä dialogissa ei vaikuta mitään. Community on vuonna 2023 eläkkeelle jäänyt Espoon laskutusjärjestelmä.
+Laskujen siirtäminen tapahtuu dialogista, jossa valitaan laskun päivämäärä ja eräpäivä. Kunnan laskutusjärjestelmä voi kuitenkin yliajaa nämä päivämäärät omilla arvoillaan.
 
 ## Laskujen täsmäytys
 
@@ -269,7 +259,9 @@ Laskujen siirtäminen. Huom. Espoossa ESPi ja JoTo määrittelevät laskun päiv
 
 [<img src="images/HyvityksetJaKorotukset.png" width="800"/>](images/HyvityksetJaKorotukset.png)
 
-Koska hyvityslaskutoiminnallisuutta ei ole (7.2.2023), osa laskujen korjauksista tehdään syöttämällä kuukauden aikana hyvitys/korotusrivejä etukäteen päämiehen sivulla. eVaka osaa lisätä nämä korjausrivit automaattisesti tuleville laskuille, mahdollisesti jyvittäen (mikäli summa ei sovi yhdelle laskulle).
+Päämiehen sivulla voi syöttää manuaalisia hyvitys- ja korotusrivejä. eVaka lisää nämä korjausrivit automaattisesti tuleville laskuille. Jos hyvityksen summa ei mahdu yhdelle laskulle, jäljelle jäävä osuus siirtyy seuraaville kuukausille.
+
+Takautuvat laskutusperustemuutokset käsitellään oikaisulaskuilla, katso [Laskujen muodostus — Oikaisulaskut](Laskujen-muodostus#oikaisulaskut).
 
 # Raportit
 

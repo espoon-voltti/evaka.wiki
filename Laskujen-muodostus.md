@@ -1,12 +1,162 @@
-## Osakuun laskut
+# Laskujen muodostus
 
-Kun lapsi aloittaa tai lopettaa varhaiskasvatuksessa kesken kuukauden, lasketaan osakuun lasku. Tarkalleen ottaen osakuun lasku syntyy, mikäli kuussa on jokin arkipäivä, jolle lapsella ei ole voimassa olevaa maksupäätöstä.
+## Laskutettavat sijoitustyypit
 
-Osakuun laskutus perustuu päivähintaan. Päivähinta lasketaan jakamalla asiakasmaksu kuukauden arkipäivien määrällä, tai kuntakohtaisesti konfiguroitavalla kiinteällä jakajalla (`dailyFeeDivisorOperationalDaysOverride`). Jos kiinteä jakaja on asetettu, laskutus toimii kuin joka kuukaudessa olisi kyseinen määrä arkipäiviä.
+Kaikki sijoitukset eivät tuota laskuja. Seuraavat sijoitustyypit ovat laskutettavia:
 
-Päivähintoja peritään lapselta niin monta kuin kuukaudelle jää yksikön toimintapäiviä aloitus-/lopetuspäivä huomioonottaen. Jos yksikkö tarjoaa vuorohoitoa ja lapsen palveluntarpeessa on valittuna vuorohoito, peritään päivähintaa jokaiselta yksikön vuorohoidon toimintapäivältä, kuitenkin enintään 5 per viikko sekä enintään kuukauden arkipäivien määrä.
+| Sijoitustyyppi | Koodi |
+|---|---|
+| Varhaiskasvatus | `DAYCARE` |
+| Osapäiväinen varhaiskasvatus | `DAYCARE_PART_TIME` |
+| 5-vuotiaiden varhaiskasvatus | `DAYCARE_FIVE_YEAR_OLDS` |
+| 5-vuotiaiden osapäiväinen varhaiskasvatus | `DAYCARE_PART_TIME_FIVE_YEAR_OLDS` |
+| Esiopetus ja liittyvä varhaiskasvatus | `PRESCHOOL_DAYCARE` |
+| Esiopetuksen liittyvä varhaiskasvatus | `PRESCHOOL_DAYCARE_ONLY` |
+| Esiopetuksen kerho | `PRESCHOOL_CLUB` |
+| Valmistava opetus ja liittyvä varhaiskasvatus | `PREPARATORY_DAYCARE` |
+| Valmistavan opetuksen liittyvä varhaiskasvatus | `PREPARATORY_DAYCARE_ONLY` |
+| Tilapäinen kokopäiväinen varhaiskasvatus | `TEMPORARY_DAYCARE` |
+| Tilapäinen osapäiväinen varhaiskasvatus | `TEMPORARY_DAYCARE_PART_DAY` |
 
-Esimerkiksi jos kuun viimeinen päivä on sunnuntai ja lapsi aloittaa päiväyksikössä kuun viimeisen viikon tiistaina, häneltä peritään 4 päivähintaa (ti, ke, to, pe). Jos lapsi on vuoroyksikössä ja palveluntarpeessa on vuorohoito, häneltä peritään 5 päivähintaa (ti-la).
+Seuraavat sijoitustyypit **eivät** tuota laskuja:
+
+| Sijoitustyyppi | Koodi |
+|---|---|
+| Kerho | `CLUB` |
+| Esiopetus | `PRESCHOOL` |
+| Valmistava opetus | `PREPARATORY` |
+| Koululaisten vuorohoito | `SCHOOL_SHIFT_CARE` |
+
+Tilapäiset sijoitukset (`TEMPORARY_DAYCARE`, `TEMPORARY_DAYCARE_PART_DAY`) ovat laskutettavia, mutta niiden laskutus poikkeaa muista sijoituksista, katso [Tilapäiset sijoitukset](#tilapäiset-sijoitukset).
+
+## Laskun elinkaari
+
+Lasku kulkee seuraavien tilojen kautta:
+
+```
+Luonnos ──┬──> Siirretty ──> Oikaistu
+          │
+          └──> Siirretään manuaalisesti ──> Siirretty
+
+Oikaisuluonnos ──> Siirretty ──> Oikaistu
+```
+
+- **Luonnos**: Laskuluonnos, jota voi vielä muokata. Luonnokset luodaan uudelleen joka kerta kun "Luo laskuluonnokset" -toiminto ajetaan.
+- **Siirretään manuaalisesti**: Lasku, jota ei voitu lähettää automaattisesti integraation kautta (esim. puuttuva hetu). Käsitellään ja merkitään siirretyksi manuaalisesti.
+- **Siirretty**: Lasku on siirretty kunnan laskutusjärjestelmään.
+- **Oikaisuluonnos**: Oikaisulasku, joka odottaa käsittelyä. Syntyy automaattisesti kun laskutusperusteet muuttuvat jo siirretyn laskun osalta.
+- **Oikaistu**: Alkuperäinen lasku, joka on korvattu oikaisulaskulla.
+
+## Laskuluonnosten muodostaminen
+
+Laskuluonnosten luominen on manuaalinen operaatio, joka käynnistetään "Luo laskuluonnokset" -painikkeella. Toiminto luo laskuluonnokset valitulle kuukaudelle. Luonnokset voi luoda uudelleen niin monta kertaa kuin tarvitaan — jo siirrettyjä laskuja ei kosketa.
+
+Luonnosten muodostaminen etenee perheittäin:
+
+1. Haetaan päämiehen maksupäätökset ja lasten sijoitukset kuukauden ajalta.
+2. Perheen lapset järjestetään iän mukaan nuorimmasta vanhimpaan. Järjestystä käytetään sisaralennuksen laskemiseen.
+3. Jokaisen lapsen sijoitusajat leikataan maksupäätöksen voimassaolojaksoilla. Näin yhdelle lapselle voi syntyä useita laskurivejä, jos maksupäätös tai sijoitus vaihtuu kesken kuukauden.
+4. Kullekin jaksolle lasketaan kuukausimaksu tai päivähinta sijoituksen tyypin mukaan.
+
+Laskua ei luoda, jos sen loppusumma jää alle pienimmän perittävän summan.
+
+## Kanssavelallinen
+
+Laskulle merkitään kanssavelallinen (codebtor), kun seuraavat ehdot täyttyvät:
+
+- Kaikki päämiehen maksupäätökset laskutuskuukaudelta viittaavat samaan puolisoon.
+- Kyseinen puoliso on huoltaja vähintään yhdelle lapselle jokaisella maksupäätöksellä.
+
+## Kokonaisen kuukauden ja osakuun laskutus
+
+### Kokonainen kuukausi
+
+Kun lapsi on sijoitettuna koko kuukauden ajan ja maksupäätös on voimassa koko kuukauden, laskutetaan yksi rivi: määrä 1, yksikköhinta = kuukausimaksu.
+
+### Osakuukausi
+
+Kun lapsi aloittaa tai lopettaa varhaiskasvatuksessa kesken kuukauden, lasketaan osakuun lasku päivähinnoilla. Osakuun lasku syntyy myös silloin, kun maksupäätös vaihtuu kesken kuukauden.
+
+**Päivähinnan jakaja** on kuukauden arkipäivien lukumäärä. Jos kunnassa on otettu käyttöön sopimuspäivälaskutus (`useContractDaysAsDailyFeeDivisor`), jakajana käytetään lapsen sopimuspäivien määrää.
+
+Päivähinta = kuukausimaksu ÷ jakaja.
+
+Päivähintoja peritään niiltä päiviltä, jolloin lapsen yksikkö on toiminnassa ja lapsella on sijoitus voimassa.
+
+## Toimintapäivät
+
+Yksikön toimintapäivät määräytyvät seuraavasti:
+
+- Peruspäivät ovat yksikön määritellyt aukiolopäivät (tyypillisesti ma–pe).
+- Jos yksikkö tarjoaa vuorohoitoa ja lapsen palveluntarpeessa on vuorohoito, käytetään yksikön vuorohoidon toimintapäiviä, jotka voivat ulottua viikonloppuihin.
+- Vuorohoidossa peritään enintään 5 toimintapäivää viikossa.
+- Toimintapäivien kokonaismäärä kuukaudessa ei voi ylittää kuukauden arkipäivien määrää.
+
+## Maksumuutokset
+
+Maksupäätöksellä voi olla lapsikohtaisia maksumuutoksia (fee alteration): alennuksia, korotuksia tai huojennuksia. Kukin maksumuutos tuottaa laskulle oman rivin omalla tuotekoodillaan.
+
+Maksumuutos voi olla prosenttimääräinen tai absoluuttinen euromäärä. Alennukset ja huojennukset vähentävät laskun summaa, korotukset lisäävät.
+
+## Poissaolojen käsittely
+
+Poissaolot vaikuttavat laskuun kolmella mekanismilla, jotka käsitellään seuraavassa järjestyksessä:
+
+### 1. Sopimuspäivien ylitys
+
+Kun lapsella on sopimuspäivät ja hän on läsnä useampana päivänä kuin sopimus sallii, ylimääräisistä päivistä laskutetaan päivähintaa. Jos ylitys on niin suuri, että se ylittää konfiguroitavan kynnyksen (`maxContractDaySurplusThreshold`), peritään suoraan enimmäismaksu ylityksen erittelyn sijaan.
+
+Sopimuspäivien ylitystä ei sovelleta, jos lapsi on koko kuukauden sairaana tai poissaoloalennus on voimassa.
+
+### 2. Päiväkohtaiset hyvitykset
+
+Tietyistä poissaoloista hyvitetään päiväkohtaisesti:
+
+- **Force majeure** — hyvitetään aina.
+- **Maksuton poissaolo** — hyvitetään kun konfiguroitu käyttöön (`freeAbsenceGivesADailyRefund`).
+- **Vanhempainvapaa** — hyvitetään kun lapsi on enintään 2-vuotias.
+
+Hyvitys lasketaan: laskun summa ÷ jakaja × hyvityspäivien määrä. Jos kaikki toimintapäivät ovat hyvitettäviä poissaolopäiviä, hyvitetään koko laskun summa.
+
+### 3. Kuukausikohtaiset poissaoloalennukset
+
+Sovelletaan ensimmäinen täsmäävä sääntö:
+
+- Kaikki toimintapäivät sairauspoissaoloa → **100 % alennus**.
+- Vähintään 11 päivää sairauspoissaoloa → **50 % alennus**.
+- Kaikki toimintapäivät poissaoloa (mikä tahansa syy) → **50 % alennus**.
+
+## Maksuton heinäkuu ja maksuton kuukausi
+
+### Maksuton heinäkuu
+
+Heinäkuu on maksuton lapselle, jolla on ollut yhtäjaksoinen laskutettava sijoitus elo–kesäkuussa (edellisen vuoden elokuusta laskutusvuoden kesäkuuhun). Jos kunnassa on konfiguroitu `freeJulyStartOnSeptember`, yhtäjaksoisuus vaaditaan vasta syyskuusta alkaen.
+
+Tilapäiset sijoitukset eivät kerrytä oikeutta maksuttomaan heinäkuuhun.
+
+### Kuntakohtainen maksuton kuukausi
+
+Kunnat voivat toteuttaa oman logiikan maksuttomille kuukausille laajennuspisteen (`InvoiceGenerationLogicChooser`) kautta. Tämä mahdollistaa esimerkiksi muiden kuukausien maksuttomuuden omilla säännöillä.
+
+## Pyöristyskorjaus
+
+Kun lapsella on yksi maksupäätös mutta useita päivähinnoiteltuja rivejä (esimerkiksi yksikön vaihtuessa kesken kuukauden), päivähintojen pyöristyksistä voi kertyä pieni ero kuukausimaksuun verrattuna. Jos ero on alle 0,20 €, laskulle lisätään pyöristyskorjausrivi, joka tasoittaa summan vastaamaan kuukausimaksua.
+
+## Laskujen korjausrivit
+
+Päämiehen sivulla voi syöttää manuaalisia hyvitys- ja korotusrivejä. Nämä lisätään laskulle automaattisesti laskuluonnosten muodostamisen yhteydessä.
+
+- **Korotusrivit** lisätään laskulle sellaisenaan.
+- **Hyvitysrivit** käsitellään suurimmasta pienimpään. Kutakin hyvitystä sovelletaan enintään sen verran, ettei laskun loppusumma laske alle nollan.
+- Jos hyvitys ei mahdu kokonaan yhdelle laskulle, jäljelle jäävä osuus siirtyy seuraavan kuukauden laskulle.
+
+## Tilapäiset sijoitukset
+
+Tilapäisten sijoitusten laskutus poikkeaa muista sijoituksista:
+
+- Hinta määräytyy maksuasetuksista (FeeThresholds), ei maksupäätöksestä.
+- Hintaan vaikuttaa onko sijoitus kokopäiväinen vai osapäiväinen, sekä lapsen järjestysnumero perheen lasten joukossa (sisaralennus).
+- Jokaiselta läsnäolopäivältä muodostetaan oma laskurivi.
 
 ## Oikaisulaskut
 
@@ -16,7 +166,11 @@ Oikaisulaskujen muodostus on oletuksena pois päältä. Sen voi konfiguroida pä
 
 Muutoksia, jotka aiheuttavat oikaisulaskun, ovat kaikki laskuun vaikuttavat muutokset, eli uudet maksupäätökset, takautuvat muutokset päiväkirjamerkinnöissä ja muutokset hyvitys-korotusriveihin. Oikaisulasku muodostetaan aina, jos tällä hetkellä voimassa olevilla tiedoilla laskun loppusumma eroaa alkuperäisen laskun loppusummasta.
 
-Oikaisulaskut muodostetaan oikaisuluonnos-tilassa. Oikaisulasku merkitään käsitellyksi valitsemalla oikaisun syy, kirjoittamalla mahdollinen muistiinpano, lisäämällä oikaisuun liittyvät liitteet (jos niitä on), ja painamalla merkitse siirretyksi -painiketta. Tämän jälkeen oikaisulasku se siirtyy siirretty-tilaan, ja alkuperäinen lasku siirtyy oikaistu-tilaan. Jos laskutusperusteisiin tulee tulevaisuudessa uusia muutoksia, myös siirretylle oikaisulaskulle voi muodostua uusi oikaisulasku saman prosessin mukaan.
+Jos uudelleenlasketun laskun loppusumma on nolla mutta alkuperäinen lasku oli nollaa suurempi, muodostetaan nollasummainen oikaisulasku alkuperäisen laskun mitätöimiseksi.
+
+Oikaisulaskut muodostetaan oikaisuluonnos-tilassa. Oikaisulasku merkitään käsitellyksi valitsemalla oikaisun syy, kirjoittamalla mahdollinen muistiinpano, lisäämällä oikaisuun liittyvät liitteet (jos niitä on), ja painamalla merkitse siirretyksi -painiketta. Tämän jälkeen oikaisulasku siirtyy siirretty-tilaan, ja alkuperäinen lasku siirtyy oikaistu-tilaan.
+
+Jos laskutusperusteisiin tulee uusia muutoksia jo siirretyn oikaisulaskun jälkeen, muodostetaan uusi oikaisulasku, joka korvaa edellisen. Jokaisella oikaisulaskulla on kasvava versionumero, jolla oikaisuketju on seurattavissa.
 
 Oikaisulaskuja ei lähetetä laskutusjärjestelmään integraation kautta, vaan oikaisulaskut tulee käsitellä käsin. Suositeltavaa on hyvittää väärä lasku reskontrassa ja luoda kokonaan uusi lasku, mutta oikaisulaskut voi käsitellä myös luomalla asiakkaalla hyvitys/korotusrivejä, jolloin summan muutos otetaan huomioon seuraavissa laskuissa.
 
@@ -24,4 +178,4 @@ Oikaisulaskuja ei lähetetä laskutusjärjestelmään integraation kautta, vaan 
 
 Talous-roolin henkilö käsittelee maksu- ja arvopäätöksiä (kuntakohtaisia eroja voi olla), joista muodostuu laskutettavat tiedot. Varhaiskasvatusmaksuun vaikuttavat perhekoko, perheen aikuisten ja lasten tulot sekä lapsen varhaiskasvatuksen palveluntarve.
 
-Talous-välilehdellä olevasta laskut-kohdasta käyttäjä voi tarkastella laskuja eri tiloissa (luonnos, siirretään manuaalisesti, siirretty, oikaisuluonnos, oikaistu). Laskuluonnokset voidaan siirtää joko massana tai yksitellen ja ne siirtyvät seuraavaan tilaan. Laskutusaineisto lähtee integraatiossa kunnan talousjärjestelmään. Päämiehen laskuja voidaan tarkastella tarkemmin menemällä laskun tietoihin. Turvakiellollisten asiakkaiden laskut käsitellään kunnan prosessin mukaisesti. 
+Talous-välilehdellä olevasta laskut-kohdasta käyttäjä voi tarkastella laskuja eri tiloissa (luonnos, siirretään manuaalisesti, siirretty, oikaisuluonnos, oikaistu). Laskuluonnokset voidaan siirtää joko massana tai yksitellen ja ne siirtyvät seuraavaan tilaan. Laskutusaineisto lähtee integraatiossa kunnan talousjärjestelmään. Päämiehen laskuja voidaan tarkastella tarkemmin menemällä laskun tietoihin. Turvakiellollisten asiakkaiden laskut käsitellään kunnan prosessin mukaisesti.
