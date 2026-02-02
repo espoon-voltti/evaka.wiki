@@ -49,7 +49,7 @@ Oikaisuluonnos ──> Siirretty ──> Oikaistu
 
 ## Laskuluonnosten muodostaminen
 
-Laskuluonnosten luominen on manuaalinen operaatio, joka käynnistetään "Luo laskuluonnokset" -painikkeella. Toiminto luo laskuluonnokset valitulle kuukaudelle. Luonnokset voi luoda uudelleen niin monta kertaa kuin tarvitaan — jo siirrettyjä laskuja ei kosketa.
+Laskuluonnosten luominen on manuaalinen operaatio, joka käynnistetään "Luo laskuluonnokset" -painikkeella. Toiminto luo laskuluonnokset valitulle kuukaudelle. Luonnokset voi luoda uudelleen niin monta kertaa kuin tarvitaan — jo siirrettyihin laskuihin ei kosketa.
 
 Luonnosten muodostaminen etenee perheittäin:
 
@@ -112,8 +112,8 @@ Sopimuspäivien ylitystä ei sovelleta, jos lapsi on koko kuukauden sairaana tai
 
 Tietyistä poissaoloista hyvitetään päiväkohtaisesti:
 
-- **Force majeure** — hyvitetään aina.
-- **Maksuton poissaolo** — hyvitetään kun konfiguroitu käyttöön (`freeAbsenceGivesADailyRefund`).
+- **Maksuton päivä** — hyvitetään aina.
+- **Maksuton poissaolo** (kuntakohtaisesta poissaolokyselystä) — hyvitetään kun konfiguroitu käyttöön (`freeAbsenceGivesADailyRefund`).
 - **Vanhempainvapaa** — hyvitetään kun lapsi on enintään 2-vuotias.
 
 Hyvitys lasketaan: laskun summa ÷ jakaja × hyvityspäivien määrä. Jos kaikki toimintapäivät ovat hyvitettäviä poissaolopäiviä, hyvitetään koko laskun summa.
