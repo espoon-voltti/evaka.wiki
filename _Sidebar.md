@@ -22,7 +22,7 @@
   - [[Talouspäätökset|Talouspäätökset]]
   - [[Laskutus|Laskutus]]
   - [[Tuloselvitys ja tulotiedot|Tuloselvitys-ja-tulotiedot]]
-  - [[Perhesuhteet (laskutus)|Perhesuhteet-(laskutus)]]
+  - [[Perhesuhteet]]
   - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
 - Muita eVakan toiminnallisuuksia:
   - [[Asianhallintaprosessit ja metatiedot]]

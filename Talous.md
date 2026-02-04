@@ -5,7 +5,7 @@ eVakan taloustoiminnallisuudet kattavat talouspäätökset, laskutuksen, tulosel
 - [[Talouspäätökset]] — maksupäätökset ja palvelusetelien arvopäätökset
 - [[Laskutus]] — laskujen muodostus, siirto ja oikaisut
 - [[Tuloselvitys ja tulotiedot|Tuloselvitys-ja-tulotiedot]] — tuloselvitysten käsittely ja tulotietomuistutukset
-- [[Perhesuhteet (laskutus)|Perhesuhteet-(laskutus)]] — päämiehisyys, jääkaappipuoliso ja jääkaappilapset
+- [[Perhesuhteet]] — päämiehisyys, jääkaappipuoliso ja jääkaappilapset
 - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]] — tuntiperustaisen palveluntarpeen toteuman laskenta
 
 # Talousasetukset
