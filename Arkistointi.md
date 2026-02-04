@@ -30,6 +30,16 @@ Muokattaviin lomakepohjiin perustuvien lasten asiakirjojen ulkopuolella ei ole k
 
 Itse dokumenttien arkistointipoiminta on eriytetty instanssikohtaiseksi toteutukseksi, jotta eri toimijoilla olisi mahdollisuus päättää itse arkistoinnin laajuudesta ja varoajoista dokumenttityypin sisällä. Tarkempi asiakirjatyyppiin perustuva logiikka tuleekin toteuttaa erikseen esimerkiksi ajastettuun tausta-ajoon liittyvään funktioon.
 
+### Paikkapäätökset
+
+Paikkapäätösten arkistoinnissa on syytä huomata, että eVaka luo asianhallinta- ja metatietoja hakemuksille (`application`-taulu), ei itse päätöksille. Näin ollen päätös on asianhallinnan näkökulmasta vain hakemusprosessin viimeinen vaihe. Tämä tarkoittaa, että arkistoitavan paikkapäätöksen metatiedot tulee päätellä siihen liittyvän hakemuksen metatiedoista ja yleisestä `featureConfig` kokonaisuuden alla olevista metatietoasetuksista. Esimerkiksi esiopetushakemus voi tuottaa sekä esiopetus- että varhaiskasvatuspäätöksen (täydentävä), jolloin esiopetushakemukselle konfiguroitu tehtäväluokitus (process definition number) ei kuntakohtaisista vaatimuksista riippuen välttämättä kelpaa suoraan arkistoitaville päätösasiakirjalle.
+
+Paikkapäätöksen arkistointimerkintä (`archived_at`) tehdään suoraan päätökseen liittyen `decision`-tauluun.
+
+### Maksu- ja arvopäätökset
+
+Talouspäätökset ovat tyypillisesti toistuvasta automatisoidusta luonteestaan johtuen runsaslukuisin arkistoitava päätös. eVakan asianhallintaprosessi tuottaa metatiedot ja asianhallintahistorian suoraan talouspäätöksiin liittyen. Tällöin `case_process` viittaus (`process_id`) syntyy suoraan `fee_decision` ja `voucher_value_decision` -tauluihin. Myös arkistointimerkintä leimataan näiden taulujen `archived_at`-sarakkeeseen.
+
 ## Ajastettu massa-arkistointi
 
 Ajastettu dokumenttien arkistointi on toteutettu kuntakohtaisesti käyttäen eVakan tausta-ajo -mekanismia (`AsyncJob`). Yksittäisen dokumentin arkistointia varten, jokainen arkistointirajapinnan metodi on rekisteröity omaan asiakirjatyyppikohtaiseen tausta-ajoon. Näitä ajoja varten on käytössä erillinen `archival` niminen tausta-ajoallas. Tämän altaan ajojen rinnakkaisuutta ja taajuutta voidaan konfiguroida seuraavien ympäristömuuttujien avulla:
