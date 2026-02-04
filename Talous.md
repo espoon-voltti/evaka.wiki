@@ -73,29 +73,67 @@ Kehittäjät muuttavat näitä asetuksia.
 - Perhetiedot (saadaan pääasiassa automaattisesti DVV:ltä): puoliso, kotiosoite, lapset, MUTTA erityisesti tietoa samassa osoitteessa olevasta "ei-huoltajasta" ei saada
 - Perhetietoja muuttavat talous, päiväkoti ja palveluohjaus
 
+Perhekokoon lasketaan päämies, mahdollinen puoliso ja alle 18-vuotiaat lapset. Perhekoon on oltava vähintään 2 (päämies + vähintään yksi lapsi).
+
+Kun molemmat puolisot ovat eri lasten päämiehiä, perheet yhdistetään yhden päämiehen alle. Päämieheksi valitaan:
+
+1. Se kumman alaisuudessa on enemmän lapsia
+2. Tasatilanteessa se kumman nuorin lapsi on nuorempi
+3. Muuten puoliso
+
 ## Perheen tulotiedot
 
-- Kuntalainen toimittaa kaikkien perheen jäsenten tuloselvitykset, jotka käsitellään ja tulotiedot syötetään eVakaan käsin
-- Euroopan kemikaaliviraston (ECHA) korotus, käytössä vain Espoossa
+Kuntalainen toimittaa kaikkien perheen jäsenten tuloselvitykset, jotka käsitellään ja tulotiedot syötetään eVakaan käsin.
+
+Tulotiedoilla on neljä tyyppiä:
+
+- **Tulotiedot ilmoitettu** — varsinaiset tulotiedot, joiden perusteella maksu lasketaan
+- **Korkein maksuluokka hyväksytty** — perhe hyväksyy enimmäismaksun ilmoittamatta tuloja
+- **Tulotiedot puutteelliset** — tulotiedot ovat osittain puutteelliset
+- **Tulotietoja ei ole** — tulotietoja ei ole lainkaan
+
+Jos kenenkään perheen aikuisen tulotietoja ei ole ilmoitettu, peritään enimmäismaksu.
+
+Euroopan kemikaaliviraston (ECHA) korotus (käytössä vain Espoossa): Lapsen maksuun lisätään automaattisesti 93 €/kk, jos jompikumpi perheen aikuisista työskentelee Euroopan kemikaalivirastossa.
 
 ## Sijoitus
 
-- Käsitellyn hakemuksen perusteella
+Sijoitus syntyy käsitellyn hakemuksen perusteella. Talouspäätös edellyttää, että lapsi on sijoitettuna yksikköön jota laskutetaan eVakasta (maksupäätös) tai palveluseteliyksikköön (arvopäätös).
+
+Seuraavat sijoitustyypit eivät koskaan synnytä talouspäätöksiä: kerho, koululaisten vuorohoito ja tilapäiset sijoitukset.
+
+## Palveluntarve
+
+Palveluntarve kertoo lapsen hoitoajan laajuuden ja vaikuttaa maksun suuruuteen kerrointen kautta. Jos palveluntarvetta ei ole erikseen kirjattu, käytetään sijoitustyypin oletuspalveluntarvetta.
+
+Palveluntarpeeseen liittyy:
+
+- **Maksukerroin** (0–1): skaalaa maksua hoitotuntien mukaan (esim. osapäiväinen vs. kokopäiväinen)
+- **Sopimuspäivät kuukaudessa** (valinnainen)
+- Palvelusetelipäätöksiä varten lisäksi palvelusetelin arvo ja kerroin (erikseen alle 3-vuotiaille ja 3 vuotta täyttäneille)
 
 ## Alennukset, vapautukset ja korotukset
 
-- Erillinen päätös (lisätekstiä sisältävä päätöspohja, joka valitaan maksupäätöstä tehtäessä) alennuksesta tai vapautuksesta. Perheet saavat jopa hakematta, mutta yleensä hakemalla. Hakeminen ei mene eVakan kautta. Päätös tehdään eVakassa manuaalisesti maksupäätöksen tekemisen yhteydessä. Espoossa yksi henkilö tekee näitä. Saa jos perheellä on erityisen vaikea taloudellinen tilanne.
-- Korotuksia oli käytössä lähinnä käyttöönotossa, ei enää Espoossa (koska kemikaalivirasto käsitellään automaattisesti)
+Lapselle voidaan kirjata maksumuutoksia (alennuksia, vapautuksia tai korotuksia) tietyille ajanjaksoille. Maksumuutos voi olla euromääräinen tai prosenttipohjainen. Maksumuutokset lasketaan perusmaksun päälle järjestyksessä — alennukset pienentävät maksua, korotukset suurentavat. Maksu ei voi mennä alle nollan.
+
+## Tukikerroin (arvopäätökset)
+
+Arvopäätöksissä palvelusetelin perusarvoon voidaan soveltaa tukikerrointa, joka nostaa setelin arvoa erityistä tukea tarvitsevilla lapsilla. Oletusarvo on 1,0, mutta se voi olla suurempi (esim. 1,5 tai 3,0).
 
 # Talouspäätökset
 
-Talouspäätökset tarkoittavat maksupäätöksiä sekä palveluseteliyksiköiden arvopäätöksiä. Talouspäätösluonnokset generoidaan uudelleen kun niihin vaikuttavat tiedot muuttuvat sekä lisäksi joka yö.
+Talouspäätöksiä on kahdenlaisia:
+
+- **Maksupäätös**: perhekohtainen päätös varhaiskasvatusmaksun suuruudesta. Yksi päätös kattaa koko perheen (päämies, puoliso ja kaikki lapset, joilla on sijoitus). Maksupäätös on laskutuksen perusta.
+- **Arvopäätös** (palveluseteli): lapsikohtainen päätös palvelusetelin arvosta, joka maksetaan yksityiselle palveluntuottajalle. Arvopäätös sisältää myös perheen omavastuuosuuden.
+
+Talouspäätösluonnokset generoidaan uudelleen kun niihin vaikuttavat tiedot muuttuvat sekä lisäksi joka yö.
 
 ## Maksupäätökset
 
-Maksupäätökset ovat (jääkaappi)perhekohtaisia. Ne lähetetään kuntalaiselle ja hänen kanssavelalliselle puolisolleen. Päätöksessä kerrotaan varhaiskasvatusmaksun suuruus, ja sen perusteella eVaka muodostaa kuukausittain laskut.
+Maksupäätökset ovat perhekohtaisia. Ne lähetetään kuntalaiselle ja hänen kanssavelalliselle puolisolleen. Päätöksessä kerrotaan varhaiskasvatusmaksun suuruus, ja sen perusteella eVaka muodostaa kuukausittain laskut.
 
-Maksupäätös voidaan tehdä, kun on olemassa
+Maksupäätös voidaan tehdä, kun on olemassa:
 
 - maksuasetukset
 - perhe
@@ -103,8 +141,6 @@ Maksupäätös voidaan tehdä, kun on olemassa
 - yksikkö, johon on sijoitettu, on eVakasta laskutettava
 
 Maksupäätökset tehdään, vaikka päiväkodin johtaja ei olisi kirjannut palveluntarvetta eVakaan. Tällöin käytetään oletuspalveluntarvetta, jonka voi määrittää kuntakohtaisesti.
-
-TODO: kuva Maksupäätökset -sivulta selitettynä
 
 ### Maksupäätösluonnos
 
@@ -122,23 +158,51 @@ Uusi maksupäätösluonnos syntyy automaattisesti, jos
 
 (Isot kirjaimet yo. listassa näkyvät Muutos-ikoneina Talouden Maksupäätökset-sivulla.)
 
+### Maksun laskenta
+
+Maksu lasketaan jokaiselle perheen lapselle erikseen:
+
+1. **Perusmaksu**: `tulomaksuprosentti(perhekoko) × min(kokonaistulot − alaraja, yläraja − alaraja)`. Kokonaistulot = aikuisten tulot + kyseisen lapsen omat tulot (lapsen omat tulot vaikuttavat vain hänen omaan maksuunsa). Jos kenenkään aikuisen tulotietoja ei ole ilmoitettu, peritään enimmäismaksu. Tulos pyöristetään kokonaisiin euroihin.
+2. **Sisaralennus**: Lapset järjestetään syntymäajan mukaan nuorimmasta vanhimpaan (tasatilanteessa henkilötunnuksen ja tunnisteen mukaan). Nuorin lapsi maksaa täyden maksun. Toiseksi nuorin saa sisarusalennuksen ja kolmannesta lapsesta eteenpäin vielä suuremman alennuksen. Vain ne lapset, joilla on talouspäätöksen synnyttävä sijoitus kyseisellä ajanjaksolla, lasketaan mukaan järjestykseen.
+3. **Palveluntarpeen kerroin**: maksu kerrotaan palveluntarpeen kertoimella.
+4. **Vähimmäismaksutarkistus**: jos maksu jää alle pienimmän perittävän maksun, maksu nollautuu.
+5. **Maksumuutokset**: alennukset, vapautukset ja korotukset lasketaan järjestyksessä. Maksu ei voi mennä alle nollan.
+
 #### Nollapäätös
 
 [<img src="images/nollapaatos.png" width="800"/>](images/nollapaatos.png)
 
-- Kun päämiehellä ei enää generoidu laskuja (lapset eivät ole enää maksullisessa varhaiskasvatuksessa tai hänen maksupäätöksensä halutaan mitätöidä), generoituu hänelle viimeiseksi erityinen "nollapäätös", eli maksupäätös, jonka summa on nolla. Nollapäätös näkyy eVakassa luonnoksena, mutta kun se "lähetetään", se vain päättää voimassa olevan maksupäätöksen ja häviää näkyvistä (eikä asiakkaalle lähetetä mitään).
-
-#### Luo takautuvia maksupäätösluonnoksia
-
-eVaka luo muutoksien pohjalla uusia maksupäätösluonnoksia automaattisesti Espoossa menneisyyteen 1.3.2020 asti, mutta ei aikaisempiin (liittyy Espoon käyttöönottoon ja migraatioon). Tämän rajoituksen voi ohittaa päämiehen "Luo takautuvia maksupäätösluonnoksia" -toiminnallisuuden avulla.
+Kun päämiehelle ei enää generoidu laskuja (lapset eivät ole enää maksullisessa varhaiskasvatuksessa tai takautuva muutos aiheuttaa voimassa olevan maksupäätöksen mitätöitymisen kokonaan), generoituu hänelle viimeiseksi erityinen "nollapäätös", eli maksupäätös, jonka summa on nolla. Nollapäätös näkyy eVakassa luonnoksena, mutta kun se "lähetetään", se vain päättää voimassa olevan maksupäätöksen ja häviää näkyvistä (eikä asiakkaalle lähetetä mitään).
 
 ### Generointialgoritmi
 
 Uudet luonnokset muodostetaan tietylle päämiehelle seuraavan logiikan mukaisesti.
 
-#### Termimäärittelyt:
+#### Muutoksen vaikutusten selvitys
 
-- Atominen aikaväli: Useiden aikasarjojen lomittuessa atominen aikaväli on intersektio, jonka sisällä mikään tiedoista ei muutu.
+Kun jonkun henkilön tiedot muuttuvat, järjestelmä etsii kaikki muut henkilöt, joihin muutos mahdollisesti vaikuttaa:
+
+- Henkilön nykyiset ja entiset puolisot
+- Henkilön nykyiset ja entiset lapset
+- Kyseisten lasten muut päämiehet
+- Voimassa olevissa päätöksissä mainitut aikuiset ja lapset
+
+#### Aikavälijaottelu
+
+Algoritmin ydinajatus on jakaa aikajana jaksoihin, joiden sisällä mikään lähtötieto ei muutu (atomiset aikavälit). Jaon aiheuttavat kaikki päivämäärät, joissa mikä tahansa seuraavista alkaa, päättyy tai muuttuu:
+
+- Perhesuhteet
+- Tulotiedot
+- Sijoitukset
+- Palveluntarpeet
+- Maksuasetukset
+- Palveluntarpeiden maksutiedot
+- Maksumuutokset
+- Voimassa olevat päätökset
+- (Arvopäätöksissä) tukikerroin
+- (Arvopäätöksissä) lapsen 3-vuotispäivää seuraavan kuukauden ensimmäinen päivä
+
+Jokaiselle aikavälille kerätään kaikkien lähtötietojen sen hetkinen tilanne ja muodostetaan yksi päätösluonnos.
 
 #### Vaihe I, luonnosten muodostaminen
 
@@ -175,13 +239,14 @@ Suoritetaan jokaiselle vaiheessa I muodostetulle luonnokselle seuraavat askeleet
 
 ## Palvelusetelien arvopäätökset
 
-Palvelusetelien arvopäätökset ovat lapsikohtaisia.
+Palvelusetelien arvopäätökset ovat lapsikohtaisia. Ne koskevat lapsia, jotka on sijoitettu yksityiseen palveluseteliyksikköön. Arvopäätös kertoo palvelusetelin arvon, joka maksetaan palveluntuottajalle, sekä perheen omavastuuosuuden.
 
 Uusi palvelusetelin arvopäätösluonnos syntyy automaattisesti, jos
 
 - H)uoltajat: huoltaja tai puoliso on muuttunut
+- L)apset: lapset ovat muuttuneet
 - M)aksumuutos: lapsikohtainen alennus on muuttunut
-- PUUTTUU: MA)ksuasetusmuutos: maksuasetuksia on muutettu
+- MA)ksuasetusmuutos: maksuasetuksia on muutettu
 - O)mavastuuosuus: Omavastuuosuus on muuttunut
 - OM) Omavastuuosuus ennen lapsikohtaisia alennuksia on muuttunut
 - P)erhekoko: perhekoko on muuttunut
@@ -194,13 +259,20 @@ Uusi palvelusetelin arvopäätösluonnos syntyy automaattisesti, jos
 
 (Isot kirjaimet yo. listassa näkyvät Muutos-ikoneina Talouden Arvopäätökset-sivulla.)
 
-- TODO: kuva Arvopäätökset -sivulta selitettynä
-
 - [Prosessikaavio](https://github.com/espoon-voltti/evaka/wiki/Prosessikaaviot)
+
+### Arvopäätöksen laskenta
+
+1. **Omavastuuosuus** lasketaan samalla logiikalla kuin maksupäätöksen maksu (perusmaksu, sisaralennus, kerroin, maksumuutokset).
+2. **Palvelusetelin perusarvo** valitaan lapsen iän mukaan:
+   - Alle 3-vuotiaat: suurempi perusarvo (alle 3v -arvo)
+   - 3 vuotta täyttäneet: normaali perusarvo
+   - Ikäraja on lapsen 3-vuotispäivää seuraavan kuukauden ensimmäinen päivä (jos syntynyt kuukauden 1. päivänä, tasan 3 vuotta myöhemmin)
+3. **Palvelusetelin arvo** = palvelusetelin arvo × tukikerroin, pyöristettynä kokonaisiin euroihin.
 
 ## Palvelusetelien automaattinen maksatus
 
-Palvelusetelien automaattinen maksatus on kuntakohtainen toiminnallisuus, jossa Palveluseteliyksiköt-raportin aineistosta muodostuu palvelusetelien maksatusaineisto. Palveluseteliyksiköt-raporttiin muodostuu aineistoa lähetettyjen arvopäätösten mukaisesti. Raportissa on asetettu lukkiutumispäivämäärä, mikä on kuntakohtaisesti määritettävissä. Maksatusaineisto siirretään kunnna prosessien mukaisesti integraation välityksellä kunnan talousjärjestelmään.
+Palvelusetelien automaattinen maksatus on kuntakohtainen toiminnallisuus, jossa Palveluseteliyksiköt-raportin aineistosta muodostuu palvelusetelien maksatusaineisto. Palveluseteliyksiköt-raporttiin muodostuu aineistoa lähetettyjen arvopäätösten mukaisesti. Raportissa on asetettu lukkiutumispäivämäärä, mikä on kuntakohtaisesti määritettävissä. Maksatusaineisto siirretään kunnan prosessien mukaisesti integraation välityksellä kunnan talousjärjestelmään.
 Siirto tapahtuu eVakan Talous-välilehden Maksatus-kohdasta ja se toimii samalla tavalla kuin laskujen siirto.
 
 Maksatusaineiston tilat ovat seuraava:
@@ -208,6 +280,78 @@ Maksatusaineiston tilat ovat seuraava:
 - Luonnos
 - Tarkastettu
 - Siirretty
+
+## Päätöksen elinkaari
+
+### Tilat
+
+| Tila | Kuvaus |
+|------|--------|
+| Luonnos | Automaattisesti generoitu, odottaa taloushenkilöstön käsittelyä |
+| Ohitettu | Taloushenkilöstö on tietoisesti hylännyt luonnoksen — samansisältöistä luonnosta ei generoida uudelleen |
+| Odottaa lähetystä | Hyväksytty, jonossa automaattista Suomi.fi-lähetystä varten |
+| Odottaa manuaalista lähetystä | Hyväksytty, vaatii manuaalisen toimituksen |
+| Lähetetty | Toimitettu onnistuneesti |
+| Mitätöity | Peruttu päällekkäisyyden ratkaisun seurauksena |
+
+Voimassa olevia päätöksiä ovat tilassa Lähetetty, Odottaa lähetystä ja Odottaa manuaalista lähetystä olevat päätökset. Samalle päämiehelle (maksupäätös) tai lapselle (arvopäätös) voi olla vain yksi voimassa oleva päätös kullekin päivälle.
+
+### Päätöksen tyypit
+
+Sekä maksu- että arvopäätöksillä on tyyppi:
+
+- **Tavallinen** — normaali päätös
+- **Huojennushakemus hylätty** — huojennushakemus on hylätty
+- **Huojennushakemus hyväksytty osittain** — huojennus on myönnetty osittain
+- **Huojennushakemus hyväksytty** — huojennus on myönnetty kokonaan
+
+Tyyppiä voi muuttaa luonnos-tilassa.
+
+### Hyväksyminen ja lähettäminen
+
+1. Taloushenkilöstö tarkistaa luonnokset ja hyväksyy ne.
+2. Järjestelmä tarkistaa päällekkäisyydet voimassa olevien päätösten kanssa (katso alla).
+3. Tyhjät päätökset (ei lapsia maksupäätöksessä, setelin arvo 0 arvopäätöksessä) poistetaan lähettämisen sijaan.
+4. Lähetystapa määräytyy seuraavasti:
+   - Tavallinen päätös + yhteystiedot kunnossa → automaattinen lähetys Suomi.fi:n kautta
+   - Tavallinen päätös + puuttuvat yhteystiedot → manuaalinen lähetys
+   - Huojennuspäätökset → manuaalinen lähetys
+   - Henkilölle on merkitty pakollinen manuaalinen lähetys → manuaalinen lähetys
+5. Päätökselle annetaan päätösnumero.
+6. PDF-asiakirja luodaan.
+7. Päämiehelle lähetetään sähköposti-ilmoitus.
+
+### Päällekkäisyyksien ratkaisu hyväksyttäessä
+
+Hyväksyttäessä uusia päätöksiä järjestelmä ratkaisee päällekkäisyydet voimassa olevien päätösten kanssa.
+
+**Päällekkäisyyksien tunnistaminen:**
+
+- Maksupäätöksissä: aikavälit menevät päällekkäin ja jompikumpi aikuinen (päämies tai puoliso) esiintyy molemmissa päätöksissä
+- Arvopäätöksissä: aikavälit menevät päällekkäin ja sama lapsi esiintyy molemmissa päätöksissä
+
+**Lähetystä odottavien päätösten käsittely:**
+
+- Maksupäätöksissä: jos päällekkäinen päätös odottaa vielä lähetystä, kyseisen päämiehen luonnokset ohitetaan varoituksella
+- Arvopäätöksissä: jos päällekkäinen päätös odottaa vielä lähetystä, koko toiminto keskeytyy virheellä
+
+**Jo lähetettyjen päätösten käsittely:**
+
+Uudet luonnokset käsitellään aikajärjestyksessä (aikaisin ensin). Kukin uusi luonnos joko mitätöi tai lyhentää päällekkäisen lähetetyn päätöksen:
+
+- **Mitätöinti**: jos uuden luonnoksen alkupäivä on sama tai aikaisempi kuin vanhan päätöksen alkupäivä
+- **Lyhennys**: jos uuden luonnoksen alkupäivä on vanhan päätöksen alkupäivän jälkeen — vanhan päätöksen loppupäivä siirretään uuden alkupäivää edeltäväksi
+
+Esimerkki: Voimassa oleva päätös kattaa 1.1.–31.12. Hyväksytään kaksi uutta luonnosta: 1.3.–30.6. ja 1.7.–31.12.
+
+1. Käsitellään 1.3. luonnos: 1.3. > 1.1. → vanha päätös lyhennetään kattamaan 1.1.–28.2.
+2. Käsitellään 1.7. luonnos: vanha päätös päättyy jo 28.2. → ei enää päällekkäisyyttä, ei muutosta.
+
+### Takautuvat päätökset
+
+Päätös on takautuva, jos sen voimassaolon alkupäivä on ennen lähetyskuukauden 1. päivää. Takautuvat päätökset vaativat erillisen hyväksynnän.
+
+eVaka luo uusia luonnoksia automaattisesti kuntakohtaisesti määriteltyyn aikaisimpaan päivämäärään asti. Tämän rajoituksen voi ohittaa päämiehen "Luo takautuvia maksupäätösluonnoksia" -toiminnallisuuden avulla.
 
 # Laskutus
 

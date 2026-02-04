@@ -7,5 +7,7 @@ Virkailija tekee eVakassa virkamiespäätöksiä. Päätökset lähetetään pdf
 
 ## Maksupäätökset
 
-##  Tuen tarpeen päätökset 
+Maksupäätökset ja palvelusetelien arvopäätökset on kuvattu sivulla [[Talous|Talous#talouspäätökset]].
+
+## Tuen tarpeen päätökset
 Tämä sivu löytyy Lapsen tiedot- otsakkeen alta
