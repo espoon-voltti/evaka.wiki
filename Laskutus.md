@@ -1,4 +1,9 @@
-# Laskujen muodostus
+# Laskutus
+
+Laskutukseen vaikuttaa talouspäätös ja lapsen poissaolot. Laskujen generointi on manuaalioperaatio:
+
+- Luo laskuluonnokset -toiminnolla luodaan uudet laskuluonnokset ja niitä tarkistellaan ja luodaan uusiksi
+- Lopulta tiettynä siirtopäivänä kaikki luonnokset siirretään laskutusjärjestelmään.
 
 ## Laskutettavat sijoitustyypit
 
@@ -173,6 +178,45 @@ Oikaisulaskut muodostetaan oikaisuluonnos-tilassa. Oikaisulasku merkitään käs
 Jos laskutusperusteisiin tulee uusia muutoksia jo siirretyn oikaisulaskun jälkeen, muodostetaan uusi oikaisulasku, joka korvaa edellisen. Jokaisella oikaisulaskulla on kasvava versionumero, jolla oikaisuketju on seurattavissa.
 
 Oikaisulaskuja ei lähetetä laskutusjärjestelmään integraation kautta, vaan oikaisulaskut tulee käsitellä käsin. Suositeltavaa on hyvittää väärä lasku reskontrassa ja luoda kokonaan uusi lasku, mutta oikaisulaskut voi käsitellä myös luomalla asiakkaalla hyvitys/korotusrivejä, jolloin summan muutos otetaan huomioon seuraavissa laskuissa.
+
+## Laskujen siirtäminen laskutukseen
+
+[<img src="images/SiirraValitutLaskut.png" width="400"/>](images/SiirraValitutLaskut.png)
+
+Laskujen siirtäminen tapahtuu dialogista, jossa valitaan laskun päivämäärä ja eräpäivä. Kunnan laskutusjärjestelmä voi kuitenkin yliajaa nämä päivämäärät omilla arvoillaan.
+
+## Laskujen täsmäytys
+
+[<img src="images/LaskujenTasmaytys.png" width="800"/>](images/LaskujenTasmaytys.png)
+
+- Tämä on yhteenveto laskuista, jotka on "Siirretty" -tilassa ja joiden luontipäivämäärä on sen kuukauden aikana, jolle päivämäärä on valittu. Siksi päivämäärä valinnan ei tarvitse olla tarkka.
+
+- Osoitteettomia: nämä on lähetetty laskutusjärjestelmään, mutta niihin on laitettu osoitteeksi Espoossa PL 30, 02070 ESPOON KAUPUNKI. Esim. Espoossa näitä on n. 30 per kk.
+
+- Nollalaskuja: Laskun summa on 0.00, eli merkattu eVakassa lähdetyksi, mutta koska rajapintaan ei lähetetä nollalaskuja, mitään ei ole lähetetty Communityyn / Jotoon. Esim. Espoossa näitä on puolenkymmentä / kk.
+
+- Hetuttomia on massasiirron jälkeen 0, koska hetuttomia ei voi lähettää integraatioon.
+
+- Manuaalisesti lähetettävätkin tulee tuolle raportille, jos ne merkataan lähetetyiksi.
+
+## Laskutuksen korjaus
+
+- Talous korjaa:
+
+  - tulotiedot
+
+- Päiväkodin johtaja korjaa:
+
+  - perhekoko
+  - perheen kokoonpano
+  - sijoitus tai palveluntarve
+  - päiväkirjatiedot
+
+- [Prosessikaavio](https://github.com/espoon-voltti/evaka/wiki/Prosessikaaviot)
+
+- korjauksista voi syntyä uusi maksupäätös; lähetetty lasku korjataan käsin laskutusjärjestelmään (ns. hyvityslasku liittyy erityisesti tähän) tai tehdään korjausrivejä
+
+Takautuvat laskutusperustemuutokset käsitellään [oikaisulaskuilla](#oikaisulaskut).
 
 ## Laskutusprosessi
 

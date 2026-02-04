@@ -6,7 +6,6 @@
 - Henkilökunnan eVaka:
   - [[Hakemukset]]
   - [[Lapsen sivu|Lapsen sivu]]
-  - [[Talous|Talous]]
   - [[Raportit|Raportit]]
   - [[Lapsen varaukset, läsnäolot ja poissaolot]]
   - [[Henkilökunnan läsnäolot ja työvuorosuunnittelu]]
@@ -18,10 +17,14 @@
   - [[Huoltajan kirjautuminen]]
   - [[Huoltajan toiminnot kevytkirjautuneena]]
   - [[Huoltajan toiminnot vahvan tunnistautumisen takana]]
-- Muita eVakan toiminnallisuuksia:
-  - [[Laskujen muodostus|Laskujen-muodostus]]
-  - [[Perhesuhteet-(laskutus)]]
+- Talous:
+  - [[Talous|Talous]]
+  - [[Talouspäätökset|Talouspäätökset]]
+  - [[Laskutus|Laskutus]]
+  - [[Tuloselvitys ja tulotiedot|Tuloselvitys-ja-tulotiedot]]
+  - [[Perhesuhteet (laskutus)|Perhesuhteet-(laskutus)]]
   - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
+- Muita eVakan toiminnallisuuksia:
   - [[Asianhallintaprosessit ja metatiedot]]
   - [[Päätökset]]
   - [[Lomakepohjat ja lapsen asiakirjat]]
