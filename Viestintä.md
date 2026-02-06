@@ -1,6 +1,6 @@
 # Johdanto
 
-eVakassa on viestintäominaisuus, jonka avulla henkilökunta voi olla yhteydessä huoltajiin. Myös huoltajat voivat lähettää viestejä henkilökunnalle. Viestintä tapahtuu eVakan sisällä viestintätilien kautta.
+eVakassa on viestintäominaisuus, jonka avulla henkilökunta voi olla yhteydessä huoltajiin. Myös huoltajat voivat lähettää viestejä henkilökunnalle. Viestintä tapahtuu eVakan sisällä viestintätilien kautta — sähköposti- ja push-ilmoitukset ainoastaan kertovat uudesta viestistä, mutta eivät näytä viestin sisältöä.
 
 Työntekijöillä on käytössään erilaisia viestintätilejä roolinsa mukaan, ja huoltajilla on omat tilinsä viestintää varten. Lisäksi järjestelmässä on erityistilejä, joita käytetään esimerkiksi taloushallinnon, palveluohjauksen ja kuntatason viestintään.
 
@@ -8,24 +8,24 @@ Työntekijöillä on käytössään erilaisia viestintätilejä roolinsa mukaan,
 
 eVakassa on erilaisia viestintätilityyppejä. Työntekijä voi käyttää viestintätilejä roolinsa ja kuntakohtaisesti säädettävien oikeuksien mukaan:
 
-- **Henkilökohtaiset tilit (PERSONAL)**: Yksittäisten työntekijöiden henkilökohtaiset tilit.
-- **Ryhmätilit (GROUP)**: Päiväkotiryhmien tilit, joita ryhmän henkilökunta käyttää yhdessä.
-- **Kuntatili (MUNICIPAL)**: Kuntatason viestintätili, jota käytetään laajempaan tiedottamiseen.
-- **Kuntalaistili (CITIZEN)**: Huoltajien ja sijaishuoltajien viestintätilit. Sijaishuoltajat rinnastetaan huoltajiin viestinnässä.
-- **Palveluohjaustili (SERVICE_WORKER)**: Palveluohjauksen tili, jota käytetään hakemuksiin liittyvässä viestinnässä.
-- **Taloushallinnon tili (FINANCE)**: Taloushallinnon tili, jota käytetään laskutukseen liittyvässä viestinnässä.
+- **Henkilökohtaiset tilit (PERSONAL)**: Yksittäisten työntekijöiden henkilökohtaiset tilit. Käytettävissä johtajilla, varhaiskasvatuksen erityisopettajilla ja varhaiskasvatussihteereillä.
+- **Ryhmätilit (GROUP)**: Päiväkotiryhmien tilit, joita ryhmän henkilökunta käyttää yhdessä. Ryhmätili luodaan automaattisesti ryhmän luonnin yhteydessä.
+- **Kuntatili (MUNICIPAL)**: Kuntatason viestintätili, jota käytetään laajempaan tiedottamiseen. Järjestelmässä on yksi kuntatili.
+- **Kuntalaistili (CITIZEN)**: Huoltajien ja sijaishuoltajien viestintätilit. Sijaishuoltajat rinnastetaan huoltajiin viestinnässä. Kuntalaistili luodaan automaattisesti, kun henkilö lisätään järjestelmään.
+- **Palveluohjaustili (SERVICE_WORKER)**: Palveluohjauksen tili, jota käytetään hakemuksiin liittyvässä viestinnässä. Järjestelmässä on yksi palveluohjaustili.
+- **Taloushallinnon tili (FINANCE)**: Taloushallinnon tili, jota käytetään laskutukseen liittyvässä viestinnässä. Järjestelmässä on yksi taloushallinnon tili.
 
 ## Viestien tyypit
 
 eVakassa on kaksi pääasiallista viestityyppiä:
 
 - **Tavallinen viesti (MESSAGE)**: Keskusteluviesti, johon vastaanottajat voivat vastata.
-- **Tiedote (BULLETIN)**: Yksisuuntainen tiedote, johon ei voi vastata.
+- **Tiedote (BULLETIN)**: Yksisuuntainen tiedote. Vain tiedotteen lähettäjä voi lisätä jatkoviestejä.
 
 Lisäksi viesteihin voi lisätä seuraavia merkintöjä:
 
 - **Kiireellinen (urgent)**: Viesti merkitään kiireelliseksi.
-- **Arkaluontoinen (sensitive)**: Viesti sisältää arkaluontoista tietoa, jolloin sen lukemiseen vaaditaan vahva tunnistautuminen.
+- **Arkaluontoinen (sensitive)**: Viesti sisältää arkaluontoista tietoa, jolloin sen lukemiseen vaaditaan vahva tunnistautuminen. Ks. [Arkaluontoiset viestit](#arkaluontoiset-viestit).
 
 # Viestintä työntekijänä
 
@@ -38,6 +38,7 @@ Työntekijä voi selata viestejä viestintätileittäin seuraavissa näkymissä:
 - **Luonnokset**: Keskeneräiset viestit, joita ei ole vielä lähetetty.
 - **Arkisto**: Arkistoidut viestit, jotka on siirretty pois saapuneet-kansiosta.
 - **Johtajan/kunnan tiedotteet**: Kopiot tiedotteista, jotka on lähetetty alueelle, yksikölle tai ryhmälle.
+- **Kansiot**: Palveluohjaus- ja taloushallintotileillä voi olla kansioita, joihin viestiketjuja voi siirtää tai joihin lähetetyt viestit voi ohjata suoraan lähetysvaiheessa.
 
 Lisäksi työntekijä näkee lukemattomien viestien määrän jokaisella käyttämällään viestintätilillä.
 
@@ -47,7 +48,7 @@ Työntekijä voi lähettää viestejä seuraavilla tavoilla:
 
 1. **Viesti yksittäiselle lapselle tai perheelle**:
 
-   - Vastaanottajaksi valitaan lapsi, jolloin viesti menee kaikille huoltajille ja tai sijaishuoltajille.
+   - Vastaanottajaksi valitaan lapsi, jolloin viesti menee kaikille huoltajille ja sijaishuoltajille.
    - Viestiin voi lisätä arkaluontoisuus-merkinnän, jos se lähetetään henkilökohtaiselta tililtä.
 
 2. **Viesti ryhmälle**:
@@ -67,14 +68,36 @@ Työntekijä voi lähettää viestejä seuraavilla tavoilla:
 5. **Tiedote**:
 
    - Lähetetään tiedote valitulle kohderyhmälle.
-   - Tiedotteeseen ei voi vastata.
-   - Henkilökohtaisten viestitilien (johtaja, VEO ja vakasihteeri) lähettämät tiedotteet lähetetään kopiona yksikön henkilökunnalle ja ryhmiin.
+   - Tiedotteeseen ei voi vastata (paitsi lähettäjä itse voi lisätä jatkoviestejä).
+   - Henkilökohtaisten viestitilien (johtaja, VEO ja vakasihteeri) lähettämät tiedotteet lähetetään kopiona yksikön henkilökunnalle ja ryhmiin. Myös kuntatilin tiedotteet lähetetään kopiona.
+   - Tiedotekopiot ovat vain luettavissa — niihin ei voi vastata.
 
 6. **Vastaus viestiin**:
    - Vastataan aiempaan viestiin, jolloin muodostuu viestiketju.
-   - Vastaanottajia voi rajata alkuperäisen viestin vastaanottajista.
+   - Vastaanottajia voi rajata alkuperäisen viestin vastaanottajista, mutta uusia vastaanottajia ei voi lisätä.
 
-Viestejä lähetettäessä vastaanottajia voi suodattaa esimerkiksi syntymävuoden, vuorohoidon tai sijoitustyypin perusteella.
+Viestejä lähetettäessä vastaanottajia voi suodattaa esimerkiksi syntymävuoden, vuorohoidon tai sijoitustyypin perusteella. Ennen lähettämistä työntekijälle näytetään vastaanottajien lukumäärä, jotta kohderyhmän laajuuden voi tarkistaa.
+
+### Tilikohtaiset lähettämissäännöt
+
+| | Henkilökohtainen | Ryhmätili | Kuntatili | Palveluohjaus | Taloushallinto |
+|---|---|---|---|---|---|
+| Alue | Viestit ja tiedotteet | — | Tiedotteet | — | — |
+| Yksikkö | Viestit ja tiedotteet | — | Tiedotteet | — | — |
+| Ryhmä | Viestit ja tiedotteet | Viestit ja tiedotteet | — | — | — |
+| Yksittäinen lapsi | Viestit ja tiedotteet | Viestit ja tiedotteet | — | — | — |
+| Yksittäinen kuntalainen | — | — | — | Viestit (pakollinen) | Viestit (pakollinen) |
+| Kiireellinen | Kyllä | Kyllä | — | — | — |
+| Arkaluontoinen | Kyllä (yksi lapsi) | — | — | — | Kyllä (yksi kuntalainen) |
+
+**Palveluohjaustilin** erityissäännöt:
+- Viesti voidaan lähettää vain kuntalaisille, jotka ovat lähettäneet tietyn hakemuksen
+- Jokaiseen viestiin on liitettävä hakemus
+- Viesti tallentuu myös hakemuksen muistiinpanoksi
+- Arkaluontoisia viestejä ei voi lähettää
+
+**Taloushallintotilin** erityissäännöt:
+- Viesti voidaan lähettää vain yhdelle kuntalaiselle kerrallaan
 
 ## Liitetiedostot
 
@@ -82,11 +105,15 @@ Työntekijät voivat liittää viesteihin tiedostoja, kuten pdf-tiedostoja tai k
 
 Liitetiedostot lisätään ensin luonnosvaiheessa ja liitetään viestiin sen lähettämisen yhteydessä. Liitetiedostot säilyvät viestiketjuissa ja ovat tarkasteltavissa myöhemmin.
 
+## Luonnokset
+
+Työntekijä voi tallentaa viestiluonnoksia, joihin tallentuvat otsikko, sisältö, vastaanottajat, kiireellisyys- ja arkaluontoisuusmerkinnät sekä liitetiedostot. Luonnokset säilyvät tilillä, kunnes ne lähetetään tai poistetaan. Myös kasvattajan mobiili tukee luonnoksia.
+
 # Viestintä huoltajana
 
 ## Viestien selaaminen
 
-Huoltaja näkee kaikki saapuneet viestit yhdessä näkymässä. Lisäksi huoltaja näkee lukemattomien viestien määrän. Huoltaja voi myös poistaa viestejä, mikä käytännössä siirtää viestit arkisto-kansioon, johon huoltajalla ei ole näkyvyyttä.
+Huoltaja näkee kaikki lähetetyt ja saapuneet viestit yhdessä näkymässä. Lisäksi huoltaja näkee lukemattomien viestien määrän. Huoltaja voi myös poistaa viestejä — poistetut viestit siirtyvät arkistoon, jota huoltaja ei pääse tarkastelemaan.
 
 Arkaluontoiset viestit näkyvät vain, jos huoltaja on tunnistautunut vahvasti. Muussa tapauksessa näytetään ilmoitus, että viestin lukeminen vaatii vahvan tunnistautumisen.
 
@@ -97,6 +124,7 @@ Huoltaja voi lähettää viestejä seuraavilla tavoilla:
 1. **Viesti lapsen ryhmälle tai henkilökunnalle**:
 
    - Vastaanottajaksi valitaan lapsi ja ryhmätili tai yksikön henkilökunnan tili.
+   - Viestiin voi lisätä vastaanottajaksi myös lapsen toisen huoltajan.
    - Viestiin ei voi lisätä kiireellinen- tai arkaluontoisuus-merkintää.
 
 2. **Vastaus viestiin**:
@@ -106,15 +134,66 @@ Huoltaja voi lähettää viestejä seuraavilla tavoilla:
 
 Huoltajat voivat liittää viesteihin tiedostoja vain, jos heillä on vuorohoidossa olevia lapsia seuraavan kahden viikon aikana.
 
-# Sähköposti-ilmoitukset
+### Huoltajan vastaamisen rajoitukset
+
+- Arkaluontoiseen viestiin vastaaminen vaatii vahvan tunnistautumisen.
+- Jos viestiketju liittyy hakemukseen, joka on hylätty, käsitelty tai peruutettu, huoltaja ei voi vastata.
+- Vastauksen vastaanottajien on oltava kelpaavia yhteystahoja viestiketjuun liittyvien lasten osalta.
+- Viestiketjuun liittyvien lasten tulee olla samassa yksikössä.
+
+# Viestiketjut
+
+## Viestiketjun liittyvät lapset
+
+Jokaiseen viestiketjuun liitetään tieto siitä, keihin lapsiin viesti liittyy. Tätä käytetään lasten nimien näyttämiseen, huoltajien vastausoikeuksien tarkistamiseen ja viestien kohdistamiseen oikeille lapsille.
+
+**Poikkeus**: Kuntatilin lähettämissä tiedotteissa ei liitetä lapsia viestiketjuihin, vaan kaikille vastaanottajille luodaan yksi yhteinen viestiketju.
+
+## Viestiketjujen jakautuminen huoltajuuden mukaan
+
+Kun työntekijä lähettää viestin usealle lapselle, järjestelmä jakaa viestin erillisiin viestiketjuihin lasten huoltajuuden perusteella:
+
+- Lapset, joilla on sama huoltajajoukko, kuuluvat samaan viestiketjuun.
+- Lapset, joilla on eri huoltajat, saavat erilliset viestiketjut.
+- Jos huoltajat menevät osittain päällekkäin (esim. yksi huoltaja on yhteinen), luodaan silti erilliset ketjut. Yhteinen huoltaja saa molemmat ketjut.
+- Kaikki viestiketjut jakavat saman viestisisällön, mutta niihin voi vastata itsenäisesti.
+- Huoltaja näkee vain omiin lapsiinsa liittyvät viestiketjut.
+
+**Esimerkki:** Lapsi A:n huoltajat ovat [Henkilö1, Henkilö2] ja lapsi B:n huoltajat [Henkilö2, Henkilö3]. Järjestelmä luo kaksi viestiketjua: toinen lapsi A:lle (huoltajat 1 ja 2) ja toinen lapsi B:lle (huoltajat 2 ja 3). Henkilö2 saa molemmat ketjut, koska hän on molempien lasten huoltaja.
+
+# Arkaluontoiset viestit
+
+Arkaluontoisilla viesteillä on erityissääntöjä:
+
+- **Kuka voi lähettää**: Henkilökohtaiselta tililtä voi lähettää arkaluontoisen viestin yhdelle lapselle (viesti menee kaikille lapsen huoltajille ja sijaishuoltajille). Taloushallinnon tililtä voi lähettää arkaluontoisen viestin yhdelle kuntalaiselle.
+- **Lukeminen**: Vahvasti tunnistautunut huoltaja näkee viestin koko sisällön. Kevytkirjautuneelle huoltajalle näytetään vain lähettäjä, aikaleima ja lukematon-tila — sisältö ja otsikko piilotetaan, ja näytetään ilmoitus vahvan tunnistautumisen tarpeesta.
+- **Vastaaminen**: Vain vahvasti tunnistautunut huoltaja voi vastata arkaluontoiseen viestiin.
+
+# Poissaolotieto
+
+Työntekijä voi asettaa itselleen poissaolojakson (esim. lomajakso). Kun huoltaja valitsee vastaanottajia uudelle viestille tai tarkastelee viestiketjun vastausnäkymää, poissaolotiedossa olevan työntekijän kohdalla näytetään ilmoitus poissaolosta ja sen ajanjaksosta. Tämä on informatiivista — se ei estä viestin lähettämistä.
+
+# Ilmoitukset
+
+## Sähköposti-ilmoitukset
 
 Kun käyttäjä saa uuden viestin eVakaan, järjestelmä lähettää siitä sähköposti-ilmoituksen. Ilmoituksessa ei näytetä viestin sisältöä, vaan kehotetaan kirjautumaan eVakaan lukemaan viesti. Näin varmistetaan, että viestit huomataan.
+
+Viesteihin liittyvät sähköposti-ilmoitustyypit ovat:
+- **Viesti-ilmoitus**: Ilmoitus henkilökunnan lähettämästä viestistä tai yksikköjohtajan tiedotteesta.
+- **Tiedoteilmoitus**: Ilmoitus kuntatason tiedotteesta.
+
+Huoltaja voi muokata sähköposti-ilmoitusasetuksiaan Omat tiedot -sivulla. Viesti-ilmoitukset ja tiedoteilmoitukset ovat erikseen kytkettävissä päälle ja pois. Lisätietoja: [[Sähköposti-ilmoitukset|Sähköposti‐ilmoitukset]].
+
+## Push-notifikaatiot
+
+Push-notifikaatiot ovat käytössä työntekijöiden mobiilisovelluksessa. Kun ne on otettu käyttöön yksikössä (Mobiilinotifikaatiot-toimintoavaus), henkilökunta voi saada ilmoituksia uusista viesteistä ryhmissään. Push-notifikaatioissa näytetään vain otsikko, ei viestin sisältöä. Lisätietoja: [[Push-notifikaatiot]].
 
 # Mobiilisovelluksen erityispiirteet
 
 Mobiilisovelluksessa viestintätoiminnot ovat rajoitetumpia. Sovelluksessa voi:
 
-- Selata viestejä.
+- Selata viestejä (saapuneet, lähetetyt, luonnokset).
 - Vastata viesteihin.
 - Lähettää uusia viestejä rajatulle kohderyhmälle.
 
@@ -122,6 +201,39 @@ Sovelluksessa ei voi:
 
 - Hallita viestikansioita.
 - Käyttää kaikkia suodatusmahdollisuuksia.
+
+Viestien lukemiseen ja kirjoittamiseen vaaditaan henkilökohtainen PIN-koodi. Vain ryhmään luvitettu henkilökunta voi lukea oman ryhmänsä viestejä (yksikönjohtajat näkevät kaikkien ryhmien viestit).
+
+# Lukematon / luettu
+
+Järjestelmä seuraa, onko viestiketjun osallistuja lukenut kunkin viestin. Käyttäjä voi merkitä viimeisimmän saapuneen viestin lukemattomaksi, jotta siihen voi palata myöhemmin.
+
+# Käyttöoikeudet ja toimintojen avaukset
+
+## Toimintojen avaukset
+
+Viestintä edellyttää pääkäyttäjän tekemiä yksikökohtaisia toimintojen avauksia:
+- **Viestintä**: Avaa viestinnän kuntalaisten ja yksikön välillä.
+- **Mobiiliviestintä**: Avaa viestinnän mobiililaitteelle.
+- **Mobiilinotifikaatiot**: Avaa push-ilmoitusten lähettämisen yksikölle.
+
+Lisätietoja: [[Toimintojen avaukset]].
+
+## Käyttöoikeudet
+
+Viestintäoikeudet perustuvat käyttäjän rooliin ja viestintätilien käyttöoikeuksiin:
+
+- Työntekijä voi käyttää vain niitä viestintätilejä, joihin hänellä on oikeus.
+- **Ryhmätilit**: Ryhmään luvitettu henkilökunta näkee ryhmän viestit. Viestit ovat saatavilla noin viikko ennen henkilöstön luvittamista ryhmään. Yksikönjohtajat näkevät kaikki viestit ilman aikarajoitusta.
+- **Henkilökohtaiset tilit**: Käytettävissä yksikkötason rooleilla (johtaja, erityisopettaja, varhaiskasvatussihteeri).
+- **Kuntatili**: Vaatii Viestintä-järjestelmäroolin.
+- **Palveluohjaustili**: Vaatii Palveluohjaus-järjestelmäroolin.
+- **Taloushallinnon tili**: Vaatii Talous-järjestelmäroolin.
+- Huoltaja näkee vain omiin lapsiinsa liittyvät viestit.
+- Viestiketjun osallistujat voivat vastata vain siihen ketjuun, johon heidät on lisätty.
+- Arkaluontoisten viestien lukemiseen vaaditaan vahva tunnistautuminen.
+- Huoltaja voi viestiä vain lasten aktiivisiin tai pian alkaviin sijoituksiin liittyvien henkilöiden kanssa. Myös varasijoitukset otetaan huomioon.
+- Käyttöoikeus deaktivoituu, jollei työntekijä käy eVakassa 56 päivään.
 
 # Tekniset yksityiskohdat
 
@@ -268,12 +380,3 @@ message_thread_participant  -->  message_account : participant_id
 message_thread_participant  -->  message_thread : thread_id
 message_thread_participant  -->  message_thread_folder : folder_id
 ```
-
-## Viesteihin liittyvät oikeudet
-
-Viestintäoikeudet perustuvat käyttäjän rooliin ja viestintätilien käyttöoikeuksiin:
-
-- Työntekijä voi käyttää vain niitä viestintätilejä, joihin hänellä on oikeus.
-- Huoltaja näkee vain omiin lapsiinsa liittyvät viestit.
-- Viestiketjun osallistujat voivat vastata vain siihen ketjuun, johon heidät on lisätty.
-- Arkaluontoisten viestien lukemiseen vaaditaan vahva tunnistautuminen.
