@@ -44,7 +44,7 @@ Talouspäätökset ovat tyypillisesti toistuvasta automatisoidusta luonteestaan 
 
 Ajastettu dokumenttien arkistointi on toteutettu kuntakohtaisesti käyttäen eVakan tausta-ajo -mekanismia (`AsyncJob`). Yksittäisen dokumentin arkistointia varten, jokainen arkistointirajapinnan metodi on rekisteröity omaan asiakirjatyyppikohtaiseen tausta-ajoon. Näitä ajoja varten on käytössä erillinen `archival` niminen tausta-ajoallas. Tämän altaan ajojen rinnakkaisuutta ja taajuutta voidaan konfiguroida seuraavien ympäristömuuttujien avulla:
 - `evaka.archival_pool_throttle_interval_seconds`
-  - ohjaa ajojen minimaalista taajuutta
+  - ohjaa ajojen maksimaalista taajuutta
   - oletusarvo: 0 (ei viivettä)
 
 - `evaka.archival_pool_concurrency`
