@@ -37,3 +37,7 @@ Tilaan `INITIAL` mennään kun päätösluonnos luodaan. Tilaan `PREPARATION` me
 
 ### Pedagogiset asiakirjat
 Tilaan `INITIAL` mennään kun asiakirja luodaan. Tilaan `COMPLETED` mennään kun asiakirja siirtyy valmis-tilaan. Jos valmis-tilassa oleva asiakirja palautetaan aiempaan tilaan, perutaan myös asianhallinnallinen tilasiirtymä `COMPLETED` tilaan.
+
+# Varhaiskasvatuspaikkatakuu
+
+Lapselle voi tehdä uuden sijoituksen varhaiskasvatuspaikkatakuulla. Sijoitus tehdään tavallisen "Uusi sijoitus"- toiminnon kautta. Ensin tehdään uusi sijoitus tulevaisuuteen, siihen hetkeen kun lapsen olisi tarkoitus palata takuulta ja alareunasta lisätään täppä kohtaan "Varhaiskasvatuspaikkatakuu". Täpän lisääminen kertoo johtajalle tulevaisuuden sijoituksen syyn ja lisää tiedon Varhaiskasvatuspaikkatakuuraportille-tilastointia varten. Kun uusi sijoitus on tehty, päätetään vanha siihen päivään, jolloin lapsi jää pois varhaiskasvatuksesta. Tarvittaessa paikkatakuun alkamispäivämäärää voi muuttaa.
