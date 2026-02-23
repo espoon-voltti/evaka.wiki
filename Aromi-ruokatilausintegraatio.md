@@ -77,6 +77,60 @@ WHERE aromi_ruokailijat_01_04_2025_paikalla.AROMI_RUOKAILIJA_ID = aromi_ruokaili
 \copy aromi_ruokailijat_01_04_2025_paikalla TO 'aromi_ruokailijat_01_04_2025_paikalla_taydennetty.csv' DELIMITER ',' CSV HEADER;
 ```
 
+##### Esim. Espoo
+
+Lasten syntymäajat eivät ole Aromissa oikein, joten niitä ei käytetä.
+
+```
+CREATE EXTENSION pg_trgm;
+
+CREATE TABLE aromi_ruokailijat_paikalla
+(
+    AROMI_RUOKAILIJA_ID     TEXT,
+    RUOKAILIJA_KOODI        TEXT,
+    RUOKAILIJA_SUKUNIMI     TEXT,
+    RUOKAILIJA_ETUNIMET     TEXT,
+    RUOKAILIJA_SYNTYMAPAIVA TEXT,
+    YASIAKAS_NIMI           TEXT,
+    YASIAKAS_EVAKA          TEXT,
+    RUOKAILIJARYHMA         TEXT,
+    Alkaa                   TEXT,
+    Loppuu                  TEXT,
+    eVAKA_RUOKAILIJA_ID     TEXT
+);
+
+\copy aromi_ruokailijat_paikalla FROM 'aromi_ruokailijat_20260216.csv' DELIMITER ',' CSV HEADER;
+
+UPDATE aromi_ruokailijat_paikalla
+SET eVAKA_RUOKAILIJA_ID = aromi_ruokailijat_map.evaka_person_id
+FROM (
+    SELECT aromi.RUOKAILIJA_ID AS aromi_ruokailija_id, evaka.id AS evaka_person_id
+    FROM (
+        SELECT DISTINCT
+            AROMI_RUOKAILIJA_ID AS RUOKAILIJA_ID,
+            trim(RUOKAILIJA_SUKUNIMI) AS RUOKAILIJA_SUKUNIMI,
+            trim(RUOKAILIJA_ETUNIMET) AS RUOKAILIJA_ETUNIMET,
+            RUOKAILIJA_SYNTYMAPAIVA::date AS RUOKAILIJA_SYNTYMAPAIVA,
+            YASIAKAS_NIMI
+        FROM aromi_ruokailijat_paikalla
+    ) aromi
+    JOIN (
+        SELECT p.id, p.first_name, p.last_name, u.name AS unit_name
+        FROM person p
+        JOIN placement pl ON pl.child_id = p.id
+        JOIN daycare u ON u.id = pl.unit_id
+        WHERE current_date BETWEEN pl.start_date AND pl.end_date
+    ) evaka ON (
+        lower(evaka.last_name) = lower(aromi.RUOKAILIJA_SUKUNIMI) AND
+        lower((regexp_split_to_array(evaka.first_name, '\s+'))[1]) = lower((regexp_split_to_array(aromi.RUOKAILIJA_ETUNIMET, '\s+'))[1]) AND
+        similarity(lower(evaka.unit_name), lower(aromi.YASIAKAS_NIMI)) >= 0.5
+    )
+) aromi_ruokailijat_map
+WHERE aromi_ruokailijat_paikalla.AROMI_RUOKAILIJA_ID = aromi_ruokailijat_map.aromi_ruokailija_id;
+
+\copy aromi_ruokailijat_paikalla TO 'aromi_ruokailijat_taydennetty.csv' DELIMITER ',' CSV HEADER;
+```
+
 ### Rajapinta
 
 #### CSV-tiedosto
