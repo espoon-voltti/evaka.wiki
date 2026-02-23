@@ -81,7 +81,7 @@ WHERE aromi_ruokailijat_01_04_2025_paikalla.AROMI_RUOKAILIJA_ID = aromi_ruokaili
 
 Lasten syntymäajat eivät ole Aromissa oikein, joten niitä ei käytetä.
 
-```
+```sql
 CREATE EXTENSION pg_trgm;
 
 CREATE TABLE aromi_ruokailijat_paikalla
