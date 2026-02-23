@@ -125,6 +125,8 @@ Rivi syntyy ensisijaisesti eVakasta löytyvästä varauksesta sen keston mukaise
 
 Poikkeuksena varauksen mukaisille ajoille, lapsen lisätietoissa olevan `Syö aamiaista` -merkinnän ollessa negatiivinen, lapsen varauksista poistetaan ennen klo `10:00`:ä olevat osat. Näin ehkäistään turhien aamiaisten tilaaminen lapsille, joille aamiaistarve on kytketty pois päältä. Huomattavaa on, että tästä merkinnästä johtuen esim. `07:00 - 10:00` läsnäolevaksi merkitty lapsi muokataan aamiaisperusteella poissaolevaksi Aromi-integraation aineistoon, sillä tällä ei ole lainkaan ruokatilaustarvetta.
 
+`Syö aamiaista` -merkintä löytyy lapsen lisätiedoista eVakan työntekijän web-käyttöliittymästä. Merkintää voivat muokata pääkäyttäjä, palveluohjaaja sekä lapsen sijoitusyksikön esimies, henkilöstö ja erityisopettaja. Käytännössä huoltaja ilmoittaa aamiaistarpeen päiväkotiin ja henkilökunta kirjaa tiedon eVakaan.
+
 Vastaanottava pää ei käsittele tyhjiä aineistoja, joten mikäli eVakan ennusteeseen ei synny yhtään riviä, keskeytetään ajo ennen CSV:n muodostusta.
 
 Läsnäolotietojen keruun toiminnan testaamiseksi, eVakan `Lapsikohtaiset läsnäoloajat` -raporttiin on pääkäyttäjäroolille lisätty mahdollisuus ladata myös Aromi-integraation keräämä raportin päivämäärävalinnan mukainen CSV-tiedosto. Raportin lataus on näkyvillä mikäli `aromiIntegration` feature flag on aktiivinen.
