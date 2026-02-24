@@ -1,78 +1,118 @@
-# Henkilökunnan läsnäolot
+# Henkilökunnan läsnäolot ja työvuorosuunnittelu
 
-Henkilökunta voi kirjata läsnäolotietoja riippumatta siitä, onko eVakaan haettu tieto yksikön työvuorosuunnitelmasta. Toteutumat tallentuvat henkilökunnan läsnäolotietoihin (`staff_attendance_realtime`). Nämä läsnäolotiedot vaikuttavat yksikön henkilöstömitoitukseen ja seurantaraportteihin. Mitoitukseen vaikuttaa lisäksi henkilölle määritetty kerroin, joka määrittää kuinka paljon painoarvoa henkilöllä on mitoituksessa.
+Henkilökunnan läsnäoloseuranta palvelee kahta tarkoitusta:
 
-Toisin kuin lapsilla, henkilökunnan läsnäolojen tietomallissa alku- ja loppuaika voivat olla eri päivinä, joten yön yli menevistä ei tule tietokantaan kahta riviä.
+1. **Henkilöstömitoituksen seuranta** — Reaaliaikainen tieto siitä, kuinka monta lasta on yhtä aikuista kohden ryhmässä
+2. **Työajan seuranta** — Toteutuneiden työaikojen kirjaaminen palkkahallintoa ja HR-järjestelmäintegraatioita varten
 
-## Henkilökunnan työvuorosuunnittelu
+Henkilökunta voi kirjata läsnäolotietoja riippumatta siitä, onko eVakaan haettu tieto yksikön työvuorosuunnitelmasta. Läsnäolotiedot vaikuttavat yksikön henkilöstömitoitukseen ja seurantaraportteihin.
 
-Henkilökunnan työvuorosuunnitelmia hallitaan eVakan ulkopuolisessa järjestelmässä. Työvuorot siirtyvät eVakaan integraation välityksellä, joita on toteutettu kahteen järjestelmään: [Titania](https://github.com/espoon-voltti/evaka/wiki/Titania-ty%C3%B6aikaintegraatio) ja [Linkity](https://github.com/espoon-voltti/evaka/wiki/Linkity%E2%80%90ty%C3%B6vuorosuunniteluintegraatio).
+## Työvuorosuunnittelu
 
-Työvuorosuunnitelma (`staff_attendance_plan`) määrittää henkilön suunnitellun työvuoron alku- ja loppuajan sekä työvuoron tyypin. Työvuorotyyppi määrittää, onko kyseessä esimerkiksi normaali työvuoro, koulutus tai muu työ. Käytännössä kaikki tyypit eivät ole käytössä, vaikka ovatkin teknisesti mahdollisia.
+Henkilökunnan työvuorosuunnitelmia hallitaan eVakan ulkopuolisessa järjestelmässä. Työvuorot siirtyvät eVakaan integraation välityksellä, joita on toteutettu kahteen järjestelmään: [Titania](https://github.com/espoon-voltti/evaka/wiki/Titania-ty%C3%B6aikaintegraatio) ja [Linkity](https://github.com/espoon-voltti/evaka/wiki/Linkity%E2%80%90ty%C3%B6vuorosuunniteluintegraatio). Työvuorosuunnitelmaa ei voi muokata eVakassa.
 
-Eri työvuorotyypit ovat:
+Työvuorosuunnitelma määrittää henkilön suunnitellun työvuoron alku- ja loppuajan sekä työvuoron tyypin. Työvuoro voi mennä yön yli, jolloin alku- ja loppuaika ovat eri päivinä. Saman henkilön työvuorosuunnitelmat eivät voi olla päällekkäisiä.
 
-- PRESENT - Läsnäolo ryhmässä
-- TRAINING - Koulutus
-- OTHER_WORK - Muu työ
-- OVERTIME - Ylityö
-- JUSTIFIED_CHANGE - Perusteltu muutos
-- SICKNESS - Muu syy (oma)
-- CHILD_SICKNESS - Muu syy (lapsi)
+Työvuorosuunnittelu toimii pohjana henkilökunnan läsnäolojen merkitsemiselle. Työvuorosuunnitelman mukaisesta työvuorosta voidaan poiketa erityistilanteissa. Poikkeamien syitä voidaan merkitä läsnäolotyypin avulla (ks. alla).
 
-Työvuorosuunnittelu toimii pohjana henkilökunnan läsnäolojen merkitsemiselle. Työvuorosuunnitelman mukaisesta työvuorosta voidaan poiketa erityistilanteissa. Poikkeamien syitä voidaan merkitä läsnäolotyypin avulla.
+## Läsnäolotyypit
 
-## Henkilökunnan läsnäolotyypit
+Sekä työvuorosuunnitelmissa että toteutuneissa läsnäoloissa käytetään samoja tyyppejä. Tyyppi määrittää, lasketaanko henkilö ryhmän käyttöasteeseen.
 
-Henkilökunnan kirjautuessa sisään tai ulos voidaan merkitä läsnäolon tyyppi, mikäli samalta päivältä löytyy työvuorosuunnitelma. Tyypit ovat samat kuin työvuorosuunnitelmassa:
+**Käyttöasteeseen laskettavat tyypit** (henkilö on läsnä ryhmässä):
 
-- PRESENT - Läsnäolo ryhmässä (työntekijä lasketaan käyttöasteeseen)
-- TRAINING - Koulutus (työntekijää ei lasketa käyttöasteeseen, koulutus tapahtuu talon ulkopuolella)
-- OTHER_WORK - Muu työ (työntekijää ei lasketa käyttöasteeseen, esim. työpalaveri talon ulkopuolella)
-- OVERTIME - Ylityö (työntekijä lasketaan käyttöasteeseen)
-- JUSTIFIED_CHANGE - Perusteltu muutos (työntekijä lasketaan käyttöasteeseen)
-- SICKNESS - Muu syy (oma)
-- CHILD_SICKNESS - Muu syy (lapsi)
+| Tyyppi | Selite |
+|---|---|
+| Läsnä (PRESENT) | Normaali läsnäolo ryhmässä |
+| Ylityö (OVERTIME) | Työvuorosuunnitelman ylittävä työaika |
+| Perusteltu muutos (JUSTIFIED_CHANGE) | Työvuorosta poikkeaminen perustellusta syystä |
 
-## Henkilökunnan sisään- ja uloskirjautuminen
+**Tyypit, joita ei lasketa käyttöasteeseen** (henkilö ei ole ryhmässä käytettävissä):
 
-Henkilökunnan jäsen voi kirjautua sisään ja ulos mobiilisovelluksen kautta. Kirjautuessaan sisään henkilö valitsee ryhmän, johon hän kirjautuu ja syöttää PIN-koodinsa.
+| Tyyppi | Selite |
+|---|---|
+| Koulutus (TRAINING) | Koulutus talon ulkopuolella |
+| Muu työ (OTHER_WORK) | Muu työ, esim. työpalaveri talon ulkopuolella |
+| Muu syy, oma (SICKNESS) | Henkilökohtainen poissaolosyy |
+| Muu syy, lapsi (CHILD_SICKNESS) | Lapseen liittyvä poissaolosyy |
 
-Järjestelmä vertaa kirjautumista mahdolliseen työvuorosuunnitelmaan, ja työvuoron poikkeaman merkitsemissäännöt ovat seuraavat:
+Käytettävissä olevat läsnäolotyypit ovat kuntakohtaisesti konfiguroitavissa. Läsnä-tyyppi on aina käytössä. Lisätyypit määritetään kunnan asetuksissa. Kun vain Läsnä-tyyppi on käytössä, tyyppivalinta ei näy käyttöliittymässä ja kaikki läsnäolot kirjautuvat normaalina läsnäolona.
 
-- Jos henkilö kirjautuu sisään korkeintaan 5 minuuttia ennen suunnitellun työvuoron alkua tai sen jälkeen, läsnäolo merkitään normaalisti ilman erityistä läsnäolotyyppiä.
-- Jos henkilö kirjautuu sisään yli 5 minuuttia ennen suunnitellun työvuoron alkua, täytyy merkitä ylityö (OVERTIME).
-- Jos henkilö kirjautuu sisään myöhemmin kuin 5 minuuttia suunnitellun työvuoron alun jälkeen, voidaan merkitä perusteltu muutos (JUSTIFIED_CHANGE), koulutus (TRAINING) tai muu työ (OTHER_WORK).
-- Jos henkilö kirjautuu ulos ennen suunnitellun työvuoron päättymistä, voidaan merkitä koulutus (TRAINING), muu työ (OTHER_WORK), Muu syy (oma) (SICKNESS) tai Myy syy (lapsi) (CHILD_SICKNESS). (Sairauteen liittyvät poissaolosyyt eivät näy käyttöliittymällä)
-- Jos henkilö kirjautuu ulos yli 5 minuuttia suunnitellun työvuoron päättymisen jälkeen, täytyy merkitä ylityö (OVERTIME).
+## Kuka voi kirjautua sisään
 
-Jos henkilöllä ei ole työvuorosuunnitelmaa kyseiselle päivälle, merkitään läsnäolo tyypillä PRESENT ilman erityisiä tarkistuksia.
+Henkilökunnan sisäänkirjautuminen tapahtuu ensisijaisesti henkilökunnan mobiilin kautta. Kaikki roolit eivät voi kirjautua sisään mobiilin kautta:
 
-Henkilökunnan jäsen ei voi olla kirjautuneena useaan ryhmään samanaikaisesti. Jos henkilö on jo kirjautunut sisään johonkin ryhmään ja yrittää kirjautua toiseen, suljetaan ensimmäinen läsnäolo automaattisesti.
+| Rooli | Voiko kirjautua? | Ryhmärajoitus |
+|---|---|---|
+| Henkilökunta | Kyllä, jos ryhmäluvitus on | Vain ryhmät, joihin on luvitettu |
+| Erityisopettaja | Kyllä, yksikkötason roolin kautta | Mikä tahansa ryhmä yksikössä |
+| Varhaiskasvatussihteeri | Kyllä, yksikkötason roolin kautta | Mikä tahansa ryhmä yksikössä |
+| Yksikön johtaja | Ei | Ei voi kirjautua mobiilin kautta |
 
-## Henkilökunnan läsnäolojen hallinnointi
+Lisäksi henkilöt, joilla on ryhmäluvitus, näkyvät henkilökuntalistassa riippumatta yksikkötason roolistaan.
 
-Yksikön johtajat, pääkäyttäjät yms. voivat hallinnoida henkilökunnan läsnäoloja. He voivat:
+## Sisään- ja uloskirjautuminen
+
+Kirjautuessaan sisään henkilö valitsee ryhmän ja syöttää PIN-koodinsa. Kirjautumisaika voi poiketa nykyhetkestä enintään 30 minuuttia, mikä mahdollistaa lähimenneisyyden korjaukset.
+
+Henkilö ei voi olla kirjautuneena useaan ryhmään samanaikaisesti. Jos henkilö kirjautuu sisään toiseen ryhmään ollessaan jo kirjautuneena, ensimmäinen läsnäolo suljetaan automaattisesti.
+
+### Kasvatusvastuullisuus
+
+Sisäänkirjautumisen yhteydessä henkilöltä voidaan kysyä, onko hän kasvatusvastuullinen. Tämä valinta määrittää, lasketaanko henkilön läsnäolo käyttöasteeseen:
+
+- **Valittuna** — läsnäolo kirjataan mitoituskertoimella 7 (henkilö lasketaan käyttöasteeseen)
+- **Ei valittuna** — läsnäolo kirjataan mitoituskertoimella 0 (henkilöä ei lasketa käyttöasteeseen)
+
+Valintaruutu näkyy vain, jos henkilölle ei ole määritetty pysyvää mitoituskerrointa kyseisessä yksikössä. Pysyvän kertoimen voi asettaa yksikön johtaja tai pääkäyttäjä, jolloin kerroin otetaan käyttöön automaattisesti eikä valintaruutua näytetä.
+
+Kasvatusvastuullisuutta voi muuttaa jälkikäteen muokkaamalla läsnäoloa. Henkilökuntalistassa kasvatusvastuulliset läsnäolijat on merkitty "K"-merkillä.
+
+### Työvuoropoikkeamien merkitseminen
+
+Järjestelmä vertaa kirjautumisaikaa mahdolliseen työvuorosuunnitelmaan. Poikkeaman raja on 5 minuuttia.
+
+**Sisäänkirjautuminen:**
+
+| Tilanne | Sallitut tyypit |
+|---|---|
+| Korkeintaan 5 min ennen tai jälkeen työvuoron alun | Normaali läsnäolo — ei erityistä tyyppiä |
+| Yli 5 min ennen työvuoron alkua | Ylityö |
+| Yli 5 min työvuoron alun jälkeen | Perusteltu muutos, koulutus tai muu työ |
+
+**Uloskirjautuminen:**
+
+| Tilanne | Sallitut tyypit |
+|---|---|
+| Korkeintaan 5 min ennen tai jälkeen työvuoron lopun | Normaali uloskirjautuminen — ei erityistä tyyppiä |
+| Ennen työvuoron päättymistä | Koulutus, muu työ, muu syy (oma) tai muu syy (lapsi) |
+| Yli 5 min työvuoron päättymisen jälkeen | Ylityö |
+
+Jos henkilöllä ei ole työvuorosuunnitelmaa kyseiselle päivälle, merkitään läsnäolo normaalina läsnäolona ilman erityisiä tarkistuksia.
+
+## Läsnäolojen hallinnointi
+
+Yksikön johtajat ja pääkäyttäjät voivat hallinnoida henkilökunnan läsnäoloja yksikön kalenterin henkilökuntanäkymässä. He voivat:
 
 1. Lisätä, muokata ja poistaa läsnäoloja
 2. Muuttaa läsnäolotyyppiä
 3. Muuttaa ryhmää, johon läsnäolo on kirjattu
 4. Korjata automaattisesti katkaistuja läsnäoloja
+5. Lisätä ja hallinnoida ulkopuolisen henkilöstön läsnäoloja
 
-Tämä voidaan tehdä yksikön kalenterin henkilökuntanäkymässä. Henkilökunta voi muokata vain omia työvuorototeumamerkintöjään.
+Henkilökunta voi muokata vain omia työvuorototeumamerkintöjään.
 
-## Henkilökunnan läsnäolojen automaattinen katkaiseminen
+## Läsnäolojen automaattinen katkaiseminen
 
-Avoimiksi jääneet sisäänkirjautumiset kirjataan ulos yöllisessä automaattioperaatiossa. Katkaisusäännöt ovat:
+Avoimiksi jääneet sisäänkirjautumiset katkaistaan automaattisesti tunnin välein ajettavassa operaatiossa. Katkaisusäännöt ovat:
 
-1. Jos kirjaus on tyyppiä koulutus (TRAINING) tai muu työ (OTHER_WORK) ja alkuaika osuu työvuorosuunnitelmarivin sisään, läsnäolo päätetään työvuorosuunnitelman päättymisaikana.
+1. Jos kirjaus on tyyppiä koulutus tai muu työ ja alkuaika osuu työvuorosuunnitelmarivin sisään, läsnäolo päätetään työvuorosuunnitelman päättymisaikana.
 2. Muissa tapauksissa, mikäli sisäänkirjautumisesta on yli 12 tuntia, asetetaan päättymisajaksi 12 tuntia sisäänkirjautumisesta.
 
 Automaattisesti katkaistut läsnäolot merkitään automaattikatkaistuiksi, ja tämä tieto näkyy käyttöliittymässä.
 
 ## Ulkopuolisen henkilöstön läsnäolot
 
-Evakassa voidaan merkitä myös ulkopuolisen henkilöstön läsnäoloja (`staff_attendance_external`). Näitä voi kirjata yksikön henkilökunta, jolla on oikeudet ryhmään. Ulkopuoliselle henkilöstölle merkitään nimi, ryhmä sekä saapumis- ja lähtöaika, sekä tieto vaikuttaako henkilö mitoitukseen.
+eVakassa voidaan merkitä myös ulkopuolisen henkilöstön (esim. sijaisten) läsnäoloja. Näitä voi kirjata yksikön henkilökunta, jolla on oikeudet ryhmään. Ulkopuoliselle henkilöstölle merkitään nimi, ryhmä, saapumis- ja lähtöaika sekä tieto siitä, vaikuttaako henkilö mitoitukseen.
 
-Ulkopuolisen henkilöstön läsnäolot vaikuttavat ryhmän henkilöstömitoitukseen, jos heille on asetettu mitoitukseen vaikuttava kerroin (hasStaffOccupancyEffect = true). Käytännössä mitoitukseen vaikuttava kerroin on joko 0 tai 0,7, riippuen onko henkilöstö merkitty vaikuttamaan mitoitukseen. Myös ulkopuolisten henkilöiden läsnäolot katkaistaan automaattisesti 12 tunnin jälkeen, jos niille ei ole merkitty päättymisaikaa.
-
+Ulkopuolisen henkilöstön läsnäoloille ei kirjata tyyppiä eikä niitä verrata työvuorosuunnitelmiin. Myös ulkopuolisten henkilöiden läsnäolot katkaistaan automaattisesti 12 tunnin jälkeen, jos niille ei ole merkitty päättymisaikaa.

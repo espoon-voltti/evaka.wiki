@@ -19,9 +19,10 @@
 * Muistiinpanot ovat tarkoitettu vain kuluvan päivän muistin tueksi ja ne poistuvat päivän päätteeksi pl. vuorohoitoyksiköissä, joissa ne poistuvat ????
 
 ## Henkilökunta
-* Henkilökuntasivulla voit kirjata itsesi sisään ja ulos omaan ryhmääsi ja merkitä kasvatusvastuullisuuden, tällöin läsnäolosi kirjautuu reaaliaikaiseen käyttöasteeseen. Mikäli et merkitse itseäsi kasvatusvastuulliseksi, sinua ei lasketa yksikön käyttöasteeseen.
+* Henkilökuntasivulla voit kirjata itsesi sisään ja ulos ryhmääsi ja merkitä kasvatusvastuullisuuden. Kasvatusvastuullisten läsnäolo lasketaan reaaliaikaiseen käyttöasteeseen. Kasvatusvastuulliset näkyvät henkilökuntalistassa "K"-merkillä.
 * Voit myös tarkastella ja muokata aiempia läsnäolokirjauksiasi.
-* Henkilökuntasivulla voit myös lisätä muun henkilön esim. sijaisen työvuoron, jolloin se kirjautuu reaaliaikaiseen käyttöasteeseen.
+* Henkilökuntasivulla voit myös lisätä ulkopuolisen henkilön (esim. sijaisen) läsnäolon ja valita, vaikuttaako henkilö mitoitukseen.
+* Lisätietoja läsnäoloista, työvuorosuunnittelusta ja poikkeamien merkitsemisestä: ks. [[Henkilökunnan läsnäolot ja työvuorosuunnittelu]].
 
 ## Viestit
 * Voit lähettää mobiilissa viestejä joko yksittäisen lapsen huoltajille tai koko ryhmälle.
