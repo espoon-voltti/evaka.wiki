@@ -2,12 +2,14 @@ Virkailija tekee eVakassa virkamiespäätöksiä. Päätökset lähetetään pdf
 
 ## Paikkapäätökset (varhaiskasvatus, kerho, esiopetus ja perusopetukseen valmistavan opetuksen päätökset)
 
-* Jos lapselle tehdään uusi paikkapäätös samaan toimintamuotoon, missä hän on ollut aiemmin, sijoitus vanhaan yksikköön katkeaa automaattisesti, kun huoltaja ottaa paikan vastaan uudesta yksiköstä
-* Siirtohakemus poistuu, mikäli lapsen nykyinen sijoitus katkeaa (huoltaja irtisanoo paikan/ sijoitus katkaistaan johtajan toimesta)
+* Jos lapselle tehdään uusi paikkapäätös, aiempi sijoitus katkeaa automaattisesti, kun huoltaja ottaa paikan vastaan.
+* Siirtohakemus poistuu, mikäli lapsen nykyinen sijoitus katkeaa (huoltaja irtisanoo paikan tai sijoitus katkaistaan johtajan toimesta).
+* Kun lapselle haetaan esiopetuspaikan myöntämisen jälkeen myös täydentävää varhaiskasvatusta, järjestelmä tarkistaa lapsen viimeisimmän hyväksytyn esiopetus-/valmistavan opetuksen päätöksen. Mikäli uudet tehtävät päätökset ovat samaan yksikköön, ei esiopetuspäätöstä oletuksena lähetetä uudelleen, vaan ainoastaan varhaiskasvatuspäätös. Mikäli huoltaja on hakenut siirtoa ja päätös kohdistuu uuteen yksikköön, lähetetään molemmat päätökset.
 
 ## Maksupäätökset
 
 Maksupäätökset ja palvelusetelien arvopäätökset on kuvattu sivulla [[Talouspäätökset]].
 
 ## Tuen tarpeen päätökset
+
 Tämä sivu löytyy Lapsen tiedot- otsakkeen alta
