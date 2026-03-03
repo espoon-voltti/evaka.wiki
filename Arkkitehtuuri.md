@@ -18,7 +18,7 @@ Käyttöliittymiä on kolme: kuntalaisen käyttöliittymä, henkilökunnan työp
 mobiilikäyttöliittymä. Käyttöliittymät ovat selainpohjaisia. Henkilökunnan mobiilikäyttöliittymä on PWA-sovellus, ja
 tukee mm. notifikaatioita.
 
-Käyttöliittymät on toteutettu TypeScriptillä ja Reactilla ja bundlataan webpackilla. Muut kirjastoriippuvuudet sekä
+Käyttöliittymät on toteutettu TypeScriptillä ja Reactilla ja bundlataan Vitellä. Muut kirjastoriippuvuudet sekä
 tuetut selainversiot
 näkee [package.json-tiedostosta](https://github.com/espoon-voltti/evaka/tree/master/frontend/package.json).
 
