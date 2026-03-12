@@ -140,6 +140,7 @@ Huoltajat voivat liittää viesteihin tiedostoja vain, jos heillä on vuorohoido
 - Jos viestiketju liittyy hakemukseen, joka on hylätty, käsitelty tai peruutettu, huoltaja ei voi vastata.
 - Vastauksen vastaanottajien on oltava kelpaavia yhteystahoja viestiketjuun liittyvien lasten osalta.
 - Viestiketjuun liittyvien lasten tulee olla samassa yksikössä.
+- Jos huoltajalla ei ole käsittelemättömiä tuloselvityksiä (tilassa Lähetetty tai Käsittelyssä), hän ei voi vastata viestiketjuihin, joissa taloushallinnon tili on vastaanottajana. Taloushallinnon tili näkyy vastausvaihtoehtona vain silloin, kun huoltajalla on vähintään yksi käsittelemätön tuloselvitys.
 
 # Viestiketjut
 
