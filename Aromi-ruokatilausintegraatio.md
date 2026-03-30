@@ -191,6 +191,8 @@ Rajapinnan tiedonsiirto toimii SFTP-yhteyden kautta. eVaka muodostaa kerätyist�
 
 Muodostunut tiedosto nimetään asetuksiin kirjatun nimeämiskäytänteen mukaisesti, ja siirretään asetusten mukaiselle SFTP-palvelimelle. Siirron hoitaa eVakan SFTP-client.
 
+SFTP-yhteys muodostetaan SSH-protokollan yli. eVakan SFTP-client ei aseta eksplisiittisiä vaatimuksia salaus-, avaimenvaihto- tai MAC-algoritmeille, vaan nämä neuvotellaan yhteyden muodostuksen aikana SFTP-palvelimen kanssa. Käytännössä toteutuva algoritmi riippuu siitä, mitä Aromin SFTP-palvelin tarjoaa, sillä client ja palvelin neuvottelevat yhteyden alussa parhaan yhteisesti tuetun algoritmin. eVaka validoi SFTP-palvelimen identiteetin tarkistamalla palvelimen host keyn ympäristöasetuksissa ennalta määriteltyä julkista avainta vasten.
+
 ### Ajoitukset ja tausta-ajot
 
 Päivittäisiä toimituksia hallinnoiva ajastettu ajo `sendAromiOrders` toimii oletuksena ajastuksella `JobSchedule.daily(LocalTime.of(0, 15))`  
