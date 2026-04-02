@@ -22,6 +22,7 @@
   - [[Talouspäätökset|Talouspäätökset]]
   - [[Laskutus|Laskutus]]
   - [[Tuloselvitys ja tulotiedot|Tuloselvitys-ja-tulotiedot]]
+  - [[Maksuton varhaiskasvatus|Maksuton-varhaiskasvatus]]
   - [[Perhesuhteet]]
   - [[Laitimmaislaskenta|Tuntiperustaisen-palveluntarpeen-toteuman-laskenta-(laitimmaislaskenta)]]
 - Muita eVakan toiminnallisuuksia:
