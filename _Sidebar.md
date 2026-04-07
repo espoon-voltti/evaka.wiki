@@ -33,6 +33,7 @@
   - [[Mobiililaitteiden liittäminen]]
   - [[Viestintä]]
   - [[Ehdottava esiopetusprosessi]]
+  - [[Tampereen seudun tiedonsiirto perusopetukseen]]
   - [[Loma-ajat ja toimintakaudet]]
   - [[Yksikkö]]
 - Integraatiot:
