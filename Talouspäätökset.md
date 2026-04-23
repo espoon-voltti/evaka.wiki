@@ -90,6 +90,25 @@ Uusi maksupäätösluonnos syntyy automaattisesti, jos
 
 (Isot kirjaimet yo. listassa näkyvät Muutos-ikoneina Talouden Maksupäätökset-sivulla.)
 
+### Luonnosten suodattaminen tuloselvitysten perusteella
+
+Talouspäätösluonnosten hakunäkymässä voi käyttää "Ei avoimia tuloselvityksiä" -suodatinta. Suodatin näyttää vain sellaiset luonnokset, joiden perheessä ei ole käsittelyä odottavia tuloselvityksiä — näin käsittelijä voi keskittyä luonnoksiin, jotka voidaan vahvistaa ilman, että
+tulotietojen päivittymistä tarvitsee jäädä odottamaan.
+
+Avoimeksi tulkitaan tuloselvitys, jonka tila on:
+
+- Lähetetty — kuntalaisen toimittama, ei vielä käsittelyssä
+- Käsittelyssä — käsittelijällä työn alla
+
+Käsitellyt tuloselvitykset eivät vaikuta suodattimeen.
+
+Suodatin huomioi avoimen tuloselvityksen vain, jos sen voimassaolo osuu aikavälille, joka alkaa **14 kuukautta ennen päätöksen voimassaolon alkua** ja päättyy **päätöksen voimassaolon päättyessä**. Tämän ajanjakson ulkopuolella olevat avoimet tuloselvitykset eivät piilota luonnosta
+hakutuloksista.
+
+Tarkistus tehdään erikseen kunkin perheenjäsenen (päämies, mahdollinen puoliso ja päätöksen lapset) tuloselvityksistä: jos kenellä tahansa heistä on ajanjaksolle osuva avoin tuloselvitys, luonnos jätetään pois hakutuloksista.
+
+Suodatin on käytettävissä sekä maksupäätösten että arvopäätösten luonnosnäkymässä.
+
 ### Maksun laskenta
 
 Maksu lasketaan jokaiselle perheen lapselle erikseen:
