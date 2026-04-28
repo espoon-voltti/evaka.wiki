@@ -85,6 +85,17 @@ eVakan api-gateway sisältää muutaman standardimuotoisen SAML-endpointin jotka
 1. node-saml lukee SAML-viestin (`LogoutResponse` *tai* `LogoutRequest`), validoi sen, ja palauttaa IDP-lähtöisessä uloskirjautumisessa (`LogoutRequest`) SAML "profilen", joka pitää sisällään SAML-viestistä luetut SAML-session tunnistetiedot
 2. Jos kyse oli IDP-lähtöisestä uloskirjautumisesta (`LogoutRequest`), session tunnistetietojen perusteella poistetaan rediksestä käyttäjän sessio, ja käyttäjän selain ohjataan takaisin IDP:n puolelle. Jos kyse oli SP-lähtöisestä uloskirjautumisesta (`LogoutResponse`), käyttäjäsessio poistetaan, ja käyttäjän selain ohjataan takaisin sovelluksen alkusivulle
 
+## SAML-varmenteiden ylläpito
+
+Jokainen SAML-integraatio tarvitsee SP:n (eli eVakan) yksityisen avaimen omien viestiensä allekirjoitukseen sekä yhden tai useamman IDP:n julkisen allekirjoitusvarmenteen IDP:ltä saapuvien viestien allekirjoitusten validointiin. api-gateway lukee varmenteet tiedostoista käynnistyshetkellä, ja niiden polut tulevat ympäristömuuttujista:
+
+- Suomi.fi: `SFI_SAML_PRIVATE_CERT`, `SFI_SAML_PUBLIC_CERT`
+- AD: `AD_SAML_PRIVATE_CERT`, `AD_SAML_PUBLIC_CERT`
+
+Yksityiset avaimet annetaan aina tiedostopolkuina. Ajoympäristön vastuulla on toimittaa avaintiedostot api-gatewayn lukemiin polkuihin ennen palvelun käynnistystä.
+
+Julkisten IDP-varmenteiden ympäristömuuttujaan voi antaa pilkulla erotettuna useita arvoja, jolloin api-gateway hyväksyy minkä tahansa niistä validin allekirjoituksen lähteeksi. Tämä mahdollistaa **IDP-varmenteen rotaation ilman katkoa**: rotaation ajaksi konfiguroidaan luottamaan sekä vanhaan että uuteen varmenteeseen yhtä aikaa, ja kun IDP on siirtynyt kokonaan uuteen varmenteeseen, vanha voidaan poistaa konfiguraatiosta. Yksittäinen arvo voi olla joko tiedostopolku tai eVaka-repon (`apigw/config/certificates/`) sisäänrakennetun varmenteen nimi — sisäänrakennetut varmenteet kattavat Suomi.fi:n tuotanto- ja testi-IDP:n yleisesti tunnetut allekirjoitusvarmenteet, ja niitä voi päivittää `apigw/config/certificates/fetch-idp-certs.py`-skriptillä joka hakee ajantasaiset varmenteet IDP:n julkaisemasta metadatasta (ks. `apigw/config/certificates/README.md`).
+
 ## Kehityskäyttöön tarkoitetut "mock"-kirjautumismekanismit
 
 Paikallisessa kehitysympäristössä ja automaattitesteissä on käytössä "mock"-kirjautumismekanismit oikeiden Suomi.fi- ja AD-kirjautumismekanismien sijaan. Mock-toteutukset eivät toimi SAML-tekniikalla, vaan toteutus on yksinkertaisin mahdollinen toteutus jossa voi valita käyttäjän, ja josta syntyy oikeankaltainen käyttäjäsessio.
