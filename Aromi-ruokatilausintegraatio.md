@@ -197,6 +197,45 @@ SFTP-yhteys muodostetaan SSH-protokollan yli. eVakan SFTP-client ei aseta ekspli
 
 Päivittäisiä toimituksia hallinnoiva ajastettu ajo `sendAromiOrders` toimii oletuksena ajastuksella `JobSchedule.daily(LocalTime.of(0, 15))`  
 
+### Toiminnan seuranta ja hälytykset
+
+#### Lokitus
+
+`sendAromiOrders`-ajon ja sen kutsuman `AromiService.sendOrders` / `SftpClient.put` -koodin lokirivit kirjoitetaan eVakan keskitettyyn lokitusjärjestelmään. Yhden onnistuneen ajon kirjoittamat lokirivit ovat:
+
+- `Scheduled sending of Aromi attendance CSV started (<päivä>)`
+- `Collecting Aromi attendance rows (<alku> - <loppu>)`
+- `Aromi attendance rows collected (<rivien_lkm>), earliest attendance date <päivä>`
+- `Sending Aromi attendance CSV <tiedostonimi> (<tavua>)`
+- `Uploading <tiedostonimi> to <sftp-host>:<portti>`
+- `Scheduled sending of Aromi attendance CSV completed`
+
+Jokainen lokirivi sisältää automaattisesti aikaleiman, ympäristön, sovelluksen sekä jäljitystunnisteen, jonka avulla saman ajon kaikki rivit voidaan listata yhdellä haulla.
+
+#### Uudelleenyritykset
+
+Yksittäisen ajon epäonnistuminen ei välittömästi nosta hälytystä, vaan eVakan async-job-runner (`AsyncJobPool.runPendingJob`) ajaa ajon automaattisesti uudelleen. `sendAromiOrders` käyttää oletusarvoista uudelleenyritysten määrää (12), eli satunnaiset verkkohäikät tai SFTP-palvelimen hetkellinen tavoittamattomuus korjautuvat itsestään. Kunkin epäonnistuneen yrityksen yhteydessä lokiin syntyy rivi `Failed to run async job ...`, joka sisältää jobin nimen, tunnisteen, jäljellä olevien yritysten määrän ja koko stack tracen. Vasta kun kaikki yritykset on käytetty, ajo merkitään pysyvästi epäonnistuneeksi rivillä `Async job ... permanently failed (remainingAttempts=0)` – tämä on hälytysten varsinainen liipaisin.
+
+`sendAromiOrders`-ajo lähettää joka kerta saman 21 päivän ennusteikkunan kokonaisuudessaan, joten yksittäisen vuorokauden ajon pysyväkään epäonnistuminen ei jätä päiviä toimittamatta, kunhan seuraavan vuorokauden ajo menee läpi ennen ennusteikkunan umpeutumista.
+
+#### Hälytykset
+
+eVakan keskitettyyn lokitukseen on konfiguroitu automaattiset valvojat, jotka tunnistavat async-ajojen virhetilanteet ja ohjaavat hälytykset eVakan ylläpitotiimille. Hälytys laukeaa sekä yksittäisestä pysyvästi epäonnistuneesta ajosta (kun kaikki uudelleenyritykset on käytetty) että saman ajon toistuvista epäonnistumisista pidemmällä aikavälillä. `sendAromiOrders`-ajo kuuluu samojen valvojien piiriin kaikkien muiden async-ajojen kanssa, eikä sille tarvita erillistä konfiguraatiota. Hälytysviesti sisältää aikaleiman, virheilmoituksen ja linkin täydelliseen lokiin, jonka kautta saman ajon kaikki lokirivit ovat tarkasteltavissa.
+
+#### Aineiston sisällön todennus
+
+CSV:n sisältö ei ole vapaamuotoista, vaan rakentuu koodiin lukitusta SQL-kyselystä ja kiinteästä, dokumentoidusta sarakejärjestyksestä (ks. yllä [CSV-tiedosto](#csv-tiedosto)). Toimituksessa ei ole henkilökohtaista käyttäjätunnusta – kyseessä on ajastettu palveluajo, jonka tekijänä toimii eVakan service-tili. eVaka keskeyttää ajon, mikäli läsnäolokeräys ei tuota yhtään riviä, eikä tällöin lähetä lainkaan tiedostoa.
+
+eVaka ei säilytä lähetettyä CSV:tä omassa päässään: aineisto elää vain muistipuskurissa SFTP-siirron ajan, eikä lähetyshetken rivisisältöä ole jälkikäteen palautettavissa eVakasta. Saman keräyslogiikan tuottamaa CSV-aineistoa voidaan tarvittaessa tarkastella pääkäyttäjäroolilla `Lapsikohtaiset läsnäoloajat` -raportin Aromi-CSV-näkymästä (näkyvyys riippuu `aromiIntegration`-feature flagin tilasta). Raportti ajaa keräyksen valitulle päivämääräjaksolle nykyhetken kantatilanteen perusteella, joten kyseessä ei ole historiallinen tallenne aiemmin lähetetystä tiedostosta vaan integraation logiikan ja yksittäisten ryhmien/lasten kattavuuden todentamisen työkalu.
+
+#### Toimituksen vastaanottajan varmennus
+
+Tiedoston päätyminen muualle kuin sovittuun kohteeseen on rajattu pois useammalla mekanismilla.
+
+SFTP-kohde on naulattu ympäristömuuttujaan `evaka.integration.aromi.sftp.host` eikä ole ajon aikana muutettavissa. Palvelimen identiteetti tarkistetaan ennalta tallennetuista host-avaimista (`evaka.integration.aromi.sftp.host_keys`); kohdepalvelimen vaihtuminen tai host-avaimen muuttuminen katkaisee yhteyden ennen tiedoston lähettämistä. Tiedoston polku ja nimi tulevat samasta konfiguraatiosta (`evaka.integration.aromi.file_pattern`), joten yksittäinen ajo ei voi sijoittaa tiedostoa muualle kuin sovittuun hakemistoon samalla palvelimella. SFTP-yhteys kulkee SSH-tunnelissa, jossa salaus, avaimenvaihto ja MAC neuvotellaan vahvimman yhteisesti tuetun algoritmin mukaan eVakan SFTP-clientin ja Aromin palvelimen välillä.
+
+eVaka ei kirjoita CSV-tiedostoa missään vaiheessa levylle: aineisto muodostetaan `ByteArrayOutputStream`-puskuriin muistissa ja työnnetään sieltä suoraan SFTP-istuntoon. Tämän vuoksi eVakan päässä ei synny erillistä CSV-tiedoston poiston aikaleimaa – tiedostoa ei ole olemassa enää muistialueen vapauduttua ajon päätyttyä. Vastaanottavan pään säilytysajoista vastaa CGI.
+
 ### Asetukset
 
 Käyttöliittymän feature flagit:
