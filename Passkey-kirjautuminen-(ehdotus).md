@@ -1,12 +1,8 @@
 > **Status: ehdotus.** Tätä mekanismia ei ole otettu eVakaan tuotantokäyttöön. Sivu kuvaa ehdotettua kirjautumistapaa ja sen taustalla olevaa PoC-toteutusta. Tuotantotason toteutus tehdään PoC:n opin perusteella uudelleen.
 
-<img height="600" alt="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" title="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" src="https://github.com/user-attachments/assets/d298c6ac-f077-4e0f-a911-af823ffdfe7a" />
-
-
-<img height="600" alt="Passkey kirjautuminen käynnissä iPhonella" title="Passkey kirjautuminen käynnissä iPhonella" src="https://github.com/user-attachments/assets/67edde89-4187-424d-b7d7-3c112e022c71" />
-
-<img height="600" alt="Passkey avainten listaus omissa tiedoissa" title="Passkey avainten listaus omissa tiedoissa" src="https://github.com/user-attachments/assets/87598995-a5d8-47dd-877f-bfda11886188" />
-
+| <img width="277" height="600" alt="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" title="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" src="https://github.com/user-attachments/assets/d298c6ac-f077-4e0f-a911-af823ffdfe7a" /> | <img width="277" height="600" alt="Passkey kirjautuminen käynnissä iPhonella" title="Passkey kirjautuminen käynnissä iPhonella" src="https://github.com/user-attachments/assets/67edde89-4187-424d-b7d7-3c112e022c71" /> | <img width="277" height="600" alt="Passkey avainten listaus omissa tiedoissa" title="Passkey avainten listaus omissa tiedoissa" src="https://github.com/user-attachments/assets/87598995-a5d8-47dd-877f-bfda11886188" /> |
+| ------------- | ------------- | ------------- |
+| eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona | Passkey kirjautuminen käynnissä iPhonella | Passkey avainten listaus omissa tiedoissa |
 
 eVakaan ehdotetaan **passkey-kirjautumista** uudeksi kevytkirjautumisen tavaksi sähköposti+salasana-kirjautumisen rinnalle. Passkey on standardiin perustuva (W3C WebAuthn / FIDO2) salasanaton kirjautumistapa, jossa käyttäjän laite (puhelin, tabletti tai tietokone) toimii kirjautumisavaimena ja käyttäjän biometrinen tunnistus tai laitteen PIN avaa avaimen käyttöön.
 
