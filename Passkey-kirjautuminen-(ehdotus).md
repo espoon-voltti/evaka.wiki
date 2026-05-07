@@ -1,7 +1,7 @@
 > **Status: ehdotus.** Tätä mekanismia ei ole otettu eVakaan tuotantokäyttöön. Sivu kuvaa ehdotettua kirjautumistapaa ja sen taustalla olevaa PoC-toteutusta. Tuotantotason toteutus tehdään PoC:n opin perusteella uudelleen.
 
 
-<img height="600" alt="Passkey kirjautuminen käynnissä iPhonella" src="https://github.com/user-attachments/assets/67edde89-4187-424d-b7d7-3c112e022c71" />
+<img height="600" alt="Passkey kirjautuminen käynnissä iPhonella" title="Passkey kirjautuminen käynnissä iPhonella" src="https://github.com/user-attachments/assets/67edde89-4187-424d-b7d7-3c112e022c71" />
 
 
 eVakaan ehdotetaan **passkey-kirjautumista** uudeksi kevytkirjautumisen tavaksi sähköposti+salasana-kirjautumisen rinnalle. Passkey on standardiin perustuva (W3C WebAuthn / FIDO2) salasanaton kirjautumistapa, jossa käyttäjän laite (puhelin, tabletti tai tietokone) toimii kirjautumisavaimena ja käyttäjän biometrinen tunnistus tai laitteen PIN avaa avaimen käyttöön.
