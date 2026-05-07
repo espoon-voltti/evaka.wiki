@@ -1,5 +1,7 @@
 > **Status: ehdotus.** Tätä mekanismia ei ole otettu eVakaan tuotantokäyttöön. Sivu kuvaa ehdotettua kirjautumistapaa ja sen taustalla olevaa PoC-toteutusta. Tuotantotason toteutus tehdään PoC:n opin perusteella uudelleen.
 
+<img height="600" alt="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" title="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" src="https://github.com/user-attachments/assets/d298c6ac-f077-4e0f-a911-af823ffdfe7a" />
+
 
 <img height="600" alt="Passkey kirjautuminen käynnissä iPhonella" title="Passkey kirjautuminen käynnissä iPhonella" src="https://github.com/user-attachments/assets/67edde89-4187-424d-b7d7-3c112e022c71" />
 
