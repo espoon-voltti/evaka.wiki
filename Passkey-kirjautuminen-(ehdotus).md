@@ -3,6 +3,8 @@
 
 <img height="600" alt="Passkey kirjautuminen käynnissä iPhonella" title="Passkey kirjautuminen käynnissä iPhonella" src="https://github.com/user-attachments/assets/67edde89-4187-424d-b7d7-3c112e022c71" />
 
+<img height="600" alt="Passkey avainten listaus omissa tiedoissa" title="Passkey avainten listaus omissa tiedoissa" src="https://github.com/user-attachments/assets/87598995-a5d8-47dd-877f-bfda11886188" />
+
 
 eVakaan ehdotetaan **passkey-kirjautumista** uudeksi kevytkirjautumisen tavaksi sähköposti+salasana-kirjautumisen rinnalle. Passkey on standardiin perustuva (W3C WebAuthn / FIDO2) salasanaton kirjautumistapa, jossa käyttäjän laite (puhelin, tabletti tai tietokone) toimii kirjautumisavaimena ja käyttäjän biometrinen tunnistus tai laitteen PIN avaa avaimen käyttöön.
 
