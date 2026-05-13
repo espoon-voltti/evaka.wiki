@@ -36,6 +36,7 @@
   - [[Tampereen seudun tiedonsiirto perusopetukseen]]
   - [[Loma-ajat ja toimintakaudet]]
   - [[Yksikkö]]
+  - [[Täyttö- ja käyttöasteet|Täyttö-ja-käyttöasteet]]
 - Integraatiot:
   - [[VTJ|VTJ-integraatio]]
   - [[Varda|Varda-integraatio]]

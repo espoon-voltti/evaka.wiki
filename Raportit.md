@@ -216,11 +216,11 @@ Tulevat esikoululaiset raportti on ns. ehdottavaa esiopetusta varten. Raportti l
 
 - Palveluohjaus, Yksikön johtaja, Raportointi, Hallinto
 
-Huom: kuluvalle päivälle ei kannata käyttää tätä vaan yksikön sivulta.
+Raportilla näytetään yksikkö- tai ryhmätasolla kuukauden jokaiselta päivältä lasten kertoimien summa (eriteltynä alle ja yli 3-vuotiaisiin), nuppiluku, henkilökunnan määrä ja täyttö- tai käyttöasteen prosentti.
 
-eVakassa on yksi yhteinen laskenta käytössä, laskentaa korjattu 7.2.2023 
+Huom: kuluvan päivän tarkasteluun käytetään yksikön kalenteria, joka antaa tuoreemman kuvan.
 
-TODO: kaavan dokumentointi
+Asteiden laskentakaava, mukaan lukien lapsen kerroin, henkilökunnan määrän laskenta ja toteutuneen käyttöasteen erikoistapaukset, on kuvattu omalla sivullaan: [[Täyttö- ja käyttöasteet]].
 
 ## Varda-lapsivirheet
           

@@ -5,7 +5,7 @@ Yksiköt-sivulla näkyy yksikön tietoja riippuen roolista, jolla eVakaa käytt�
 
 ## Kalenteri
 
-Yksikön kalenterissa näkyy yksikön kuluvan päivän käyttö- ja täyttöastetiedot. Näitä tietoja voi tarkastella koko yksikön tai ryhmäkohtaisesti valitsemalla suunnitelman tai toteuman. Tietoja voi tarkastella valitulla päivällä tai aikavälillä. Kalenteriin piirtyy graafi, joka kuvaa yksikön täyttö- ja käyttöasteita.
+Yksikön kalenterissa näkyy yksikön kuluvan päivän käyttö- ja täyttöastetiedot. Näitä tietoja voi tarkastella koko yksikön tai ryhmäkohtaisesti valitsemalla suunnitelman tai toteuman. Tietoja voi tarkastella valitulla päivällä tai aikavälillä. Kalenteriin piirtyy graafi, joka kuvaa yksikön täyttö- ja käyttöasteita. Tarkempi kuvaus laskennasta löytyy sivulta [[Täyttö- ja käyttöasteet]].
 
 Kalenterista voidaa tarkastella myös viikko- tai kuukausitasolla ryhmien ja lasten merkintöjän liittyen läsnä- ja poissaoloihin. Ryhmäkalenterissa näkyy lapsikohtaisesti huoltajien tai henkilökunnan tekemät suunnitelmat lapsen varhaiskasvatuksen tarpeesta. Henkilökunta voi tarvittaessa muokata merkintöjä ja henkilökunnan tekemä merkintä yliajaa huoltajan tekemän merkinnän.
 
@@ -18,7 +18,7 @@ Ryhmät-välilehdellä voidaan tarkastella ja muokata ryhmiä sekä niissä olev
 
 Kun lapsi sijoitetaan yksikköön, tulee hänet myös ryhmittää haluttuun ryhmään. Ryhmittämättömät lapset näkyvät "Ryhmää odottavat lapset" listassa. Lapsi tulee ryhmitettäväksi seitsemän kuukautta ennen sijoituksen alkua, jos lapsen sijoitusta muutetaan, ryhmittäminen perutaan tai jos lapsi on varasijoitettu yksikköön.
 
-Toimipisteen ryhmiä ja niiden tietoja voidaan tarkastella halutulla päivämäärällä ja ajankohtana. Ryhmien tietoja (ryhmän perustiedot, henkilökunnan määrä) voidaan muokata ja lapsia voidaan siirtää ryhmästä toiseen ryhmän toiminnoissa. Ryhmien täyttöaste määräytyy henkilökunnan määrän, lasten määrän ja kertoimen mukaan. Lapsen kertoimeen vaikuttaa iän, tuen ja sijoitusmuodon kertoimet. Henkilökunnan määrä voi olla muutakin kuin kokonaisluku.
+Toimipisteen ryhmiä ja niiden tietoja voidaan tarkastella halutulla päivämäärällä ja ajankohtana. Ryhmien tietoja (ryhmän perustiedot, henkilökunnan tarve) voidaan muokata ja lapsia voidaan siirtää ryhmästä toiseen ryhmän toiminnoissa. Ryhmien täyttöaste määräytyy henkilökunnan määrän, lasten määrän ja kertoimen mukaan. Lapsen kertoimeen vaikuttaa iän, tuen ja sijoitusmuodon kertoimet. Henkilökunnan määrä voi olla muutakin kuin kokonaisluku. Tarkempi kuvaus löytyy sivulta [[Täyttö- ja käyttöasteet]].
 
 <img width="448" alt="Ryhmät" src="https://github.com/user-attachments/assets/d5d6eead-747c-478c-a274-ed5585ef933c" />
 
