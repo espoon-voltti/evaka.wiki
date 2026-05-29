@@ -8,9 +8,9 @@ Henkilön Vanhentuvista tulotiedoista lähetetään tulotietomuistutus jos kaikk
  - Tulotiedoissa on päättymispäivä enintään 1kk päässä tästä päivästä
  - Henkilö kuuluu jääkaappiperheeseen päämiehenä tai puolisona
  - Jääkaappiperheessä on lapsi jolla on maksullinen sijoitus päättymispäivän jälkeisenä päivänä
- - Henkilöllä ei ole ole olemassa käsittelemätöntä tuloselvitystä joka on joko kuukautta uudempi tai sen päättymispäivä ulottuu tulotietojen vanhenemispäivän yli
+ - Henkilöllä ei ole olemassa käsittelemätöntä tuloselvitystä joka on joko kuukautta uudempi tai sen päättymispäivä ulottuu tulotietojen vanhenemispäivän yli
 
-Tulotietomuistutuksia lähetetään kolme: yksi neljä viikkoa ennen tulotiedon päättymispäivää, toinen kaksi viikkoa ennen, ja kolmas päättymispäivän jälkeisenä päivänä. Kolmas viesti on ilmoitus siitä että koska tulotietoja ei päivitetty, on tulotiedot merkitty puutteellisiksi ja maksu on merkitty korkeimpaa maksuluokkaan.
+Tulotietomuistutuksia lähetetään kolme: yksi neljä viikkoa ennen tulotiedon päättymispäivää, toinen kaksi viikkoa ennen, ja kolmas päättymispäivän jälkeisenä päivänä. Kolmas viesti on ilmoitus siitä että koska tulotietoja ei päivitetty, on tulotiedot merkitty puutteellisiksi ja maksu on merkitty korkeimpaan maksuluokkaan.
 
 Uudelle asiakkaalle lähetetään tulotietomuistutus jos kaikki ehdot toteutuvat:
 - Tulotietoa ei ole tai tulotiedossa on päättymispäivä enintään 1kk päässä tästä päivästä
