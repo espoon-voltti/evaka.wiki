@@ -4,17 +4,90 @@ Kuntalainen ilmoittaa tulonsa kuntalaisen käyttöliittymän tuloselvitys-lomakk
 Talous luo tuloselvityksen perusteella henkilölle tulotiedot, ja merkitsee tuloselvityksen
 käsitellyksi.
 
-Henkilön Vanhentuvista tulotiedoista lähetetään tulotietomuistutus jos kaikki ehdot toteutuvat:
- - Tulotiedoissa on päättymispäivä enintään 1kk päässä tästä päivästä
- - Henkilö kuuluu jääkaappiperheeseen päämiehenä tai puolisona
- - Jääkaappiperheessä on lapsi jolla on maksullinen sijoitus päättymispäivän jälkeisenä päivänä
- - Henkilöllä ei ole olemassa käsittelemätöntä tuloselvitystä joka on joko kuukautta uudempi tai sen päättymispäivä ulottuu tulotietojen vanhenemispäivän yli
+Varhaiskasvatuksen asiakasmaksu ja palvelusetelin omavastuuosuus perustuvat perheen tuloihin.
+Jotta maksu pysyy oikeana, eVaka muistuttaa huoltajia automaattisesti sähköpostitse tulotietojen
+toimittamisesta tai päivittämisestä. Muistutuksia on kahta lajia: muistutus **vanhentuvista
+tulotiedoista** ja muistutus **uudelle asiakkaalle**.
 
-Tulotietomuistutuksia lähetetään kolme: yksi neljä viikkoa ennen tulotiedon päättymispäivää, toinen kaksi viikkoa ennen, ja kolmas päättymispäivän jälkeisenä päivänä. Kolmas viesti on ilmoitus siitä että koska tulotietoja ei päivitetty, on tulotiedot merkitty puutteellisiksi ja maksu on merkitty korkeimpaan maksuluokkaan.
+Muistutukset lähetetään lapsesta taloudellisesti vastuussa oleville henkilöille, eli
+jääkaappiperheen päämiehelle ja hänen puolisolleen (ks. [[Perhesuhteet]]). Muistutus on tarpeen
+vain, kun lapsella on **maksullinen sijoitus** – eli sijoitus, jonka palveluntarpeen
+maksukerroin on suurempi kuin nolla ja jonka yksikkö on kunnan laskuttama tai palveluseteliyksikkö.
+Vain maksulliset sijoitukset synnyttävät asiakasmaksun ja siten tarpeen tulotiedoille.
 
-Uudelle asiakkaalle lähetetään tulotietomuistutus jos kaikki ehdot toteutuvat:
-- Tulotietoa ei ole tai tulotiedossa on päättymispäivä enintään 1kk päässä tästä päivästä
-- Henkilö kuuluu jääkaappiperheeseen päämiehenä tai puolisona
-- Jääkaappiperheessä on lapsi, jonka sijoitus alkaa tässä kuussa
-- Jääkaappiperheessä ei ole jo toista lasta sijoituksessa
-- Henkilöllä ei ole olemassa käsittelemätöntä tuloselvitystä
+## Muistutus vanhentuvista tulotiedoista
+
+Tulotiedot tarkistetaan vuosittain. Kun henkilön tulotiedot ovat vanhenemassa, häntä muistutetaan
+toimittamaan uusi tuloselvitys, jotta maksu perustuu jatkossakin todellisiin tuloihin eikä määräydy
+korkeimman maksuluokan mukaan.
+
+Muistutukset lähetetään **päivittäin**. Henkilölle lähetetään muistutus, kun kaikki seuraavat ehdot
+toteutuvat:
+
+- Henkilön voimassa olevien tulotietojen päättymispäivä osuu muistutuksen aikaikkunaan (ks. alla).
+- Henkilö kuuluu jääkaappiperheeseen päämiehenä tai puolisona.
+- Jääkaappiperheessä on lapsi, jolla on maksullinen sijoitus tulotietojen päättymispäivää seuraavana
+  päivänä.
+- Henkilöllä ei ole viimeisen **12 kuukauden** aikana lähetettyä tai käsittelyssä olevaa
+  tuloselvitystä, jonka voimassaolo ulottuu tulotietojen päättymispäivän yli (tai joka on
+  toistaiseksi voimassa).
+- Henkilölle ei ole jo lähetetty samaa muistutusta kuluneen kuukauden aikana (kukin muistutus
+  lähetetään siis korkeintaan kerran kuukaudessa).
+
+Muistutuksia lähetetään kolme, ja henkilö saa kerrallaan vain korkeimman ehdot täyttävän
+muistutuksen:
+
+| Muistutus | Ajankohta | Sisältö |
+|---|---|---|
+| Ensimmäinen | 4 viikkoa (28 vrk) ennen päättymispäivää | Kehotus tarkistaa tulotiedot |
+| Muistutus | 2 viikkoa (14 vrk) ennen päättymispäivää | Muistutus, että tulotiedot ovat yhä vanhenemassa |
+| Päättynyt | päättymispäivää seuraavana päivänä | Ilmoitus, että koska tulotietoja ei päivitetty, tulotiedot on merkitty puutteellisiksi ja maksu määräytyy korkeimman maksuluokan mukaan |
+
+Kun kolmas (päättynyt-) viesti lähetetään, järjestelmä luo henkilölle automaattisesti
+**puutteelliset tulotiedot** alkaen vanhojen tulotietojen päättymistä seuraavasta päivästä (ellei
+henkilöllä jo ole voimassa olevia tulotietoja kyseiselle päivälle). Tämä aiheuttaa talouspäätösten
+uudelleenlaskennan, ja maksu määräytyy korkeimman maksuluokan mukaan, kunnes henkilö toimittaa
+todelliset tulotiedot.
+
+## Muistutus uudelle asiakkaalle
+
+Kun perhe saa ensimmäistä kertaa maksullisen sijoituksen eikä perheellä ole tulotietoja, vastuussa
+olevia huoltajia pyydetään toimittamaan tulotiedot, jotta maksu voidaan laskea.
+
+Muistutus lähetetään **kerran kuukaudessa, kuukauden 1. päivänä**. Henkilölle lähetetään muistutus,
+kun kaikki seuraavat ehdot toteutuvat:
+
+- Jääkaappiperheen lapsella on maksullinen sijoitus, joka alkaa kuluvan kalenterikuukauden aikana.
+- Jääkaappiperheessä ei ole jo toista lasta maksullisessa sijoituksessa. (Tarkistus koskee vain
+  muita lapsia – saman lapsen aiemmat sijoitukset eivät estä muistutusta.)
+- Henkilöllä ei ole tulotietoja, jotka kattavat sijoituksen – eli ei voimassa olevia tulotietoja
+  eikä tulotietoja, joiden päättymispäivä on yli 4 viikon päässä.
+- Henkilöllä ei ole viimeisen **12 kuukauden** aikana lähetettyä tai käsittelyssä olevaa
+  tuloselvitystä.
+
+Sekä päämies että puoliso voivat saada muistutuksen erikseen.
+
+## Muistutusten lähetys
+
+Molempia muistutuslajeja koskevat samat lähetyssäännöt:
+
+- Muistutus lähetetään vain henkilöille, joilla on sähköpostiosoite tallennettuna.
+- Muistutukset kuuluvat tulotietoihin liittyvien sähköposti-ilmoitusten luokkaan. Henkilö, joka on
+  perunut näiden ilmoitusten tilauksen, ei saa muistutuksia. Lähetysaikataulut ja ilmoitusluokat on
+  kuvattu sivulla [[Sähköposti-ilmoitukset|Sähköposti‐ilmoitukset]].
+- Viesti kehottaa toimittamaan tuloselvityksen eVakassa 28 vuorokauden kuluessa.
+  Tuloselvityslomakkeella henkilö voi joko ilmoittaa tulonsa (liitteinä tai antamalla suostumuksen
+  tulorekisterin käyttöön) tai antaa suostumuksen korkeimpaan maksuluokkaan ilman tulojen
+  ilmoittamista.
+
+## Kuntalaisen näkymä
+
+Huoltaja näkee kuntalaisen käyttöliittymässä omat 4 viikon kuluessa vanhenevat
+tulotietonsa, joten hän voi toimittaa uudet tiedot jo ennen sähköpostimuistutusta tai siitä
+riippumatta.
+
+## Aiheeseen liittyvää
+
+- [[Perhesuhteet]] – jääkaappiperhe, päämies ja puoliso
+- [[Talouspäätökset]] – tulotietojen vaikutus asiakasmaksuun
+- [[Sähköposti-ilmoitukset|Sähköposti‐ilmoitukset]] – muistutusten aikataulut ja ilmoitusluokat
