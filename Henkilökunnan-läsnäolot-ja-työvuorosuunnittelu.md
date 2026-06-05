@@ -47,7 +47,7 @@ Henkilökunnan sisäänkirjautuminen tapahtuu ensisijaisesti henkilökunnan mobi
 | Henkilökunta | Kyllä, jos ryhmäluvitus on | Vain ryhmät, joihin on luvitettu |
 | Erityisopettaja | Kyllä, yksikkötason roolin kautta | Mikä tahansa ryhmä yksikössä |
 | Varhaiskasvatussihteeri | Kyllä, yksikkötason roolin kautta | Mikä tahansa ryhmä yksikössä |
-| Yksikön johtaja | Ei | Ei voi kirjautua mobiilin kautta |
+| Yksikön johtaja | Kyllä, yksikkötason roolin kautta | Mikä tahansa ryhmä yksikössä |
 
 Lisäksi henkilöt, joilla on ryhmäluvitus, näkyvät henkilökuntalistassa riippumatta yksikkötason roolistaan.
 
