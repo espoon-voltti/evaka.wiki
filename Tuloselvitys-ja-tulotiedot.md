@@ -67,6 +67,26 @@ kun kaikki seuraavat ehdot toteutuvat:
 
 Sekä päämies että puoliso voivat saada muistutuksen erikseen.
 
+## Muistutusten toisto
+
+Vanhentuvista tulotiedoista muistutetaan päivittäin, mutta tulotietojen päättymispäivä ei muutu
+itsestään. Ilman erillisiä sääntöjä sama henkilö täyttäisi muistutuksen ehdot päivä toisensa
+jälkeen. Tarpeettomat toistot estetään näin:
+
+- **Korkeintaan yksi muistutus päivässä.** Vanhentuvista tulotiedoista lähetettävät kolme
+  muistutusta ovat toisensa poissulkevia: henkilö saa kerrallaan vain korkeimman ehdot täyttävän
+  muistutuksen.
+- **Sama muistutus korkeintaan kerran kuukaudessa.** Jos henkilö on jo saanut tietyn muistutuksen
+  kuluneen kuukauden aikana, samaa muistutusta ei lähetetä uudelleen. Rajoitus on muistutuskohtainen,
+  joten se ei estä etenemistä ensimmäisestä muistutuksesta seuraavaan ja lopulta päättynyt-viestiin
+  päättymispäivän lähestyessä.
+- **Tuore tuloselvitys.** Henkilöä, jolla on viimeisen 12 kuukauden aikana lähetetty tai
+  käsittelyssä oleva tuloselvitys, ei muistuteta turhaan.
+- **Uusi asiakas.** Uudelle asiakkaalle suunnattu muistutus tarvitsee erillisen kuukausirajoituksen
+  sijaan vain omat ehtonsa: se lähetetään vain kuluvana kuukautena alkavasta sijoituksesta eikä
+  silloin, kun perheessä on jo toinen lapsi maksullisessa sijoituksessa. Käytännössä henkilö saa
+  muistutuksen kerran, kun perhe muuttuu ensimmäistä kertaa maksulliseksi.
+
 ## Muistutusten lähetys
 
 Molempia muistutuslajeja koskevat samat lähetyssäännöt:
