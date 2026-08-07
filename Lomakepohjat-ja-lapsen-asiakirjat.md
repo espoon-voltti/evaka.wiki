@@ -26,7 +26,7 @@ Lomakepohjan tyypillä on vaikutusta mahdollisiin lomakkeen tiloihin, ryhmittely
 
 Tilat: Luonnos, Laadittu, Valmis
 
-Tämän tyyppiset lomakkeet siirretään automaattisesti Valmis-tilaan ja julkaistaan niiden lomakepohjan voimassaolon päätyttyä. Pohjan voimassaolo on näissä tarkoitus asettaa aina lukukaudeksi.
+Tämän tyyppiset lomakkeet siirretään automaattisesti Valmis-tilaan ja julkaistaan niiden lomakepohjan voimassaolon päätyttyä. Pohjan voimassaolo on näissä tarkoitus asettaa aina lukukaudeksi. Muut asiakirjat eivät siirry automaattisesti Valmis-tilaan.
 
 ## Muut päätökset
 
