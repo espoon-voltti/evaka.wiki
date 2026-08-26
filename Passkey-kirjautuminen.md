@@ -1,10 +1,10 @@
 > **Status: toteutettu.** Passkey-kirjautuminen on yhdistetty eVakan masteriin ([PR #9567](https://github.com/espoon-voltti/evaka/pull/9567), 26.8.2026). Käyttöliittymässä ominaisuudesta käytetään termiä **pääsyavain (passkey)**.
 
-<img height="600" alt="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" title="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" src="https://github.com/user-attachments/assets/d298c6ac-f077-4e0f-a911-af823ffdfe7a" />
+<img height="600" alt="Passkey kirjautuminen 1. vaihtoehtona" title="Passkey kirjautuminen 1. vaihtoehtona" src="https://github.com/user-attachments/assets/365bd32e-3520-4b64-9bef-776518580807" />
 
-<img height="600" alt="Passkey kirjautuminen käynnissä iPhonella" title="Passkey kirjautuminen käynnissä iPhonella" src="https://github.com/user-attachments/assets/67edde89-4187-424d-b7d7-3c112e022c71" />
+<img height="600" alt="Passkey kirjautuminen käynnissä iPhonella" title="Passkey kirjautuminen käynnissä iPhonella" src="https://github.com/user-attachments/assets/c870e929-6d87-40d2-a3dd-df98e5940dc9" />
 
-<img height="600" alt="Passkey avainten listaus omissa tiedoissa" title="Passkey avainten listaus omissa tiedoissa" src="https://github.com/user-attachments/assets/87598995-a5d8-47dd-877f-bfda11886188" />
+<img height="600" alt="Passkey avainten listaus omissa tiedoissa" title="Passkey avainten listaus omissa tiedoissa" src="https://github.com/user-attachments/assets/2beb91ee-9b1b-4773-983e-03bf53e07e1a" />
 
 eVakassa on **passkey-kirjautuminen** kevytkirjautumisen tapana sähköposti+salasana-kirjautumisen rinnalla. Passkey on standardiin perustuva (W3C WebAuthn / FIDO2) salasanaton kirjautumistapa, jossa käyttäjän laite (puhelin, tabletti tai tietokone) toimii kirjautumisavaimena ja käyttäjän biometrinen tunnistus tai laitteen PIN avaa avaimen käyttöön.
 
