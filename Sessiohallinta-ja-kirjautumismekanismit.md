@@ -26,6 +26,7 @@ eVaka käyttää vahvan tunnistautumisen kirjautumiseen ydinjärjestelmän ulkop
 Kuntalaisen puoli (koodin puolella ns. "citizen", "enduser", tai "customer"):
 - Suomi.fi SAML
 - Käyttäjätunnus/salasana -kevytkirjautuminen
+- Passkey-kirjautuminen (WebAuthn)
 
 Työntekijöiden puoli (koodin puolella ns. "internal" tai "employee"):
 - AD SAML
@@ -49,6 +50,10 @@ Suomi.fi-käyttäjä syntyy eVakan tietokantaan ensimmäisen kirjautumisen yhtey
 ## Kuntalaisen käyttäjätunnus/salasana -kevytkirjautuminen
 
 Kuntalaiset voivat kirjautua pelkällä käyttäjätunnuksella ja salasanalla. Tällä tavalla kirjautuneet käyttäjäsessiot merkitään kevytkirjautuneiksi (`CitizenAuthLevel.WEAK`), ja pääsevät käsiksi vain osaan järjestelmän toimintoja.
+
+## Kuntalaisen passkey-kirjautuminen
+
+Kuntalaiset voivat kirjautua myös pääsyavaimella (passkey, W3C WebAuthn / FIDO2). Passkey-kirjautuminen on toteutettu eVakaan sisäisesti ilman SAML-tekniikkaa: kirjautumishaaste säilytetään Redisissä kertakäyttöisenä, ja onnistuneesta kirjautumisesta syntyy sama kevytkirjautunut sessio (`CitizenAuthLevel.WEAK`) kuin käyttäjätunnus/salasana-kirjautumisesta. Pääsyavaimen luonti ja hallinta vaativat vahvan Suomi.fi-kirjautumisen. Tarkempi kuvaus: [[Passkey-kirjautuminen]].
 
 ## Työntekijöiden AD SAML
 

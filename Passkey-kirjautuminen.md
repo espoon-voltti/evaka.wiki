@@ -1,4 +1,4 @@
-> **Status: toteutettu.** Passkey-kirjautuminen on yhdistetty eVakan masteriin ([PR #9567](https://github.com/espoon-voltti/evaka/pull/9567), 26.8.2026). Tämä sivu kuvaa toteutuneen mekanismin; sivun nimessä oleva "(ehdotus)" on historiallinen jäänne. Käyttöliittymässä ominaisuudesta käytetään termiä **pääsyavain (passkey)**.
+> **Status: toteutettu.** Passkey-kirjautuminen on yhdistetty eVakan masteriin ([PR #9567](https://github.com/espoon-voltti/evaka/pull/9567), 26.8.2026). Käyttöliittymässä ominaisuudesta käytetään termiä **pääsyavain (passkey)**.
 
 <img height="600" alt="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" title="eVaka asennettuna kotivalikkoon iPhonella, passkey kirjautuminen 1. vaihtoehtona" src="https://github.com/user-attachments/assets/d298c6ac-f077-4e0f-a911-af823ffdfe7a" />
 

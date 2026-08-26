@@ -55,6 +55,7 @@
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
   - [[Kevytkirjautuminen|Kevytkirjautuminen]]
+  - [[Passkey-kirjautuminen|Passkey-kirjautuminen]]
   - [[Push-notifikaatiot|Push-notifikaatiot]]
   - [[Sähköposti-ilmoitukset|Sähköposti‐ilmoitukset]]
   - [[Tuen päätösten migraatio|Tuen-päätösten-migraatio-asiakirjapohjaisiksi]]

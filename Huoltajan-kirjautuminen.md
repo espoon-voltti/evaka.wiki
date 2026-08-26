@@ -21,6 +21,11 @@
  - Vähintään 1 erikoismerkki
 
 
+## Passkey-kirjautuminen (pääsyavain)
+ * Tunnistauduttuaan vahvasti Suomi.fi-kirjautumista käyttäen huoltaja voi luoda omissa tiedoissaan pääsyavaimen (passkey) ja kirjautua sillä jatkossa ilman käyttäjätunnusta ja salasanaa, laitteen biometriikalla tai PIN:llä
+ * Passkey-kirjautuminen vastaa käyttöoikeustasoltaan kevytkirjautumista, eli käytössä ovat samat toiminnallisuudet kuin kevytkirjautumistunnuksilla
+ * Tarkempi kuvaus: [[Passkey-kirjautuminen]]
+
 ## Kevytkirjautumistunnuksilla käytössä olevat toiminnallisuudet
  * Kevyesti kirjautuneena huoltaja voi:
  - Nähdä kalenterin ja lisätä läsnä- ja poissaoloja
