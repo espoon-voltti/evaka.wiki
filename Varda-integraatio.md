@@ -38,12 +38,12 @@ toimipisteiden tiedot Varda-tietovarantoon.
 |varhaiskasvatussuhde|alkamis_pvm|palveluntarpeen alkamispäivä|
 |varhaiskasvatussuhde|paattymis_pvm|palveluntarpeen päättymispäivä|
 |varhaiskasvatussuhde|toimipaikka_oid|palveluntarpeeseen liitetyn sijoituksen yksikön oph tunniste|
-|maksutiedot|huoltajat|tiedon lähetyspäivän mukaiset eVakaan merkityt lapsen huoltajat|
-|maksutiedot|alkamis_pvm|joko talouden päätöksen tai palveluntarpeen alkupäivä|
-|maksutiedot|paattymis_pvm|joko talouden päätöksen tai palveluntarpeen loppupäivä|
-|maksutiedot|maksun_peruste_koodi|talouden päätökseltä löytyvän sijoituksen tyyppi|
-|maksutiedot|asiakasmaksu / palveluseteli_arvo|talouden päätöksen kokonaissumma|
-|maksutiedot|perheen_koko|perheen koko talouden päätökseltä|
+|maksutiedot|huoltajat|talouden päätöksen päämies ja puoliso siltä osin kuin he ovat tiedon lähetyspäivänä eVakaan merkittyjä lapsen huoltajia. Maksuttomalla palveluntarpeella ilman päätöstä päämies ja puoliso otetaan eVakan perhesuhteista. Jos huoltajia ei ole, maksutietoa ei lähetetä|
+|maksutiedot|alkamis_pvm|joko talouden päätöksen tai palveluntarpeen alkupäivä. Maksuttomalla palveluntarpeella ilman päätöstä jakso alkaa myös, kun päämies, puoliso tai perheen koko muuttuu|
+|maksutiedot|paattymis_pvm|joko talouden päätöksen tai palveluntarpeen loppupäivä. Maksuttomalla palveluntarpeella ilman päätöstä jakso päättyy myös, kun päämies, puoliso tai perheen koko muuttuu|
+|maksutiedot|maksun_peruste_koodi|yleinen maksuttomuus (MP01), jos palveluntarpeen maksukerroin on 0 ja lapsen maksu on 0 €; muuten osittainen maksuttomuus (MP02) 5-vuotiaiden sijoitustyypeille ja maksu (MP03) muille. Maksuttomasta palveluntarpeesta (maksukerroin 0) maksutieto lähetetään niiltä jaksoilta, joille ei ole lähetettyä talouden päätöstä|
+|maksutiedot|asiakasmaksu / palveluseteli_arvo|talouden päätöksen lapsen lopullinen maksu / omavastuu ja palvelusetelin arvo. Yleisessä maksuttomuudessa molemmat 0|
+|maksutiedot|perheen_koko|perheen koko talouden päätökseltä (päätöshetken tilanne). Maksuttomalla palveluntarpeella ilman päätöstä perheen koko lasketaan jakson eVakan perhesuhteista (päämies, puoliso ja heidän alaikäiset lapsensa) samalla tavalla kuin arvopäätöksille|
 
 ### Toimipaikan tiedot
 

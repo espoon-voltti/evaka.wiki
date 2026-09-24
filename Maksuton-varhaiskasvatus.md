@@ -1,28 +1,41 @@
 # Maksuton tai osittain maksuton varhaiskasvatus
 
-> **Huom:** eVakan pääkehittäjäkunnissa varhaiskasvatus on maksullista, eikä maksutonta varhaiskasvatusta ole testattu tuotantokäytössä. Alla kuvatut menettelytavat perustuvat eVakan olemassa oleviin toiminnallisuuksiin, joiden avulla maksuton varhaiskasvatus on mahdollista toteuttaa ilman koodimuutoksia. Kunnan on syytä varmistaa käytäntöjen soveltuvuus omaan toimintaympäristöönsä.
+> **Huom:** eVakan pääkehittäjäkunnissa varhaiskasvatus on pääosin maksullista. Kokonaan maksutonta varhaiskasvatusta ei ole testattu tuotantokäytössä. Kunnan on syytä varmistaa käytäntöjen soveltuvuus omaan toimintaympäristöönsä.
 
-Myös kunnissa joissa varhaiskasvatus on kokonaan tai osittain maksuton, maksupäätökset on tehtävä, jotta maksutiedot siirtyvät Vardaan. eVaka lähettää Vardaan vain Lähetetty-tilassa olevien maksupäätösten tiedot. Ilman lähetettyjä maksupäätöksiä Vardaan ei siirry maksutietoja.
+Varhaiskasvatuslain mukaan maksutiedot on ilmoitettava Vardaan myös maksuttomasta varhaiskasvatuksesta. eVaka muodostaa Vardaan lähetettävät maksutiedot kahdella tavalla:
 
-## Täysin maksuton varhaiskasvatus
+- **Maksuton palveluntarve** (maksukerroin 0): maksutiedot lähetetään Vardaan automaattisesti palveluntarpeen perusteella, eikä maksupäätöksiä tarvitse tehdä.
+- **Muut palveluntarpeet**: maksutiedot lähetetään Lähetetty-tilassa olevilta maksu- ja arvopäätöksiltä. Ilman lähetettyä päätöstä näille jaksoille ei siirry Vardaan maksutietoja, vaikka lapsen maksu olisi 0 € (esimerkiksi maksumuutoksen tai huojennuksen takia).
 
-### Maksuasetukset
+Kunnan tason yleinen maksuttomuus kannattaa siis toteuttaa maksuttomilla palveluntarpeilla eikä esimerkiksi asettamalla enimmäismaksuksi 0 €.
 
-Asetetaan Talous → Maksuasetukset:
+## Maksuton palveluntarve
 
-- **Enimmäismaksu**: 0 €
-- **Pienin perittävä**: 0 €
-- Tulorajat voidaan asettaa mihin tahansa, koska enimmäismaksu on joka tapauksessa 0 €
+Kun kunta on päättänyt tarjota maksutonta varhaiskasvatusta jollekin lapsijoukolle (esimerkiksi kaikille lapsille tai tietyn ikäisille), maksuttomuus toteutetaan palveluntarpeilla, joiden **maksukerroin on 0**.
 
-Tällöin kaikille perheille generoituu automaattisesti 0 €:n maksupäätösluonnoksia, jotka taloushenkilöstö hyväksyy ja lähettää normaalisti. Vardaan siirtyy maksutieto 0 €:n asiakasmaksulla.
+- Lapselle ei muodosteta maksupäätöstä. Jos perheessä on myös maksullisia lapsia, maksuton lapsi ei näy heidän maksupäätöksellään.
+- Palveluseteliyksiköissä lapselle muodostetaan arvopäätös normaalisti.
+- Vardaan lähetetään maksutieto, jonka maksun peruste on **yleinen maksuttomuus**. Asiakasmaksuksi ja palvelusetelin arvoksi lähetetään 0 €.
+- Tulotietomuistutuksia ei lähetetä pelkästään maksuttomien palveluntarpeiden perusteella.
 
-### Tulotiedot ja muistutukset
+### Maksutiedon muodostaminen ilman päätöstä
 
-Kun maksu on aina 0 €, tulotietojen toimittaminen on tarpeetonta. Tulotietomuistutukset voi estää kirjaamalla perheille tulotiedoksi **"Korkein maksuluokka hyväksytty"** ilman päättymispäivää. Tällöin muistutusehtoa "tulotiedoissa on päättymispäivä enintään kuukauden päässä" ei täytetä eikä muistutuksia lähetetä.
+Jos maksuttoman palveluntarpeen jaksolle on lähetetty maksu- tai arvopäätös (esimerkiksi palveluseteliyksikön arvopäätös), Vardaan lähetettävä maksutieto muodostetaan päätökseltä. Muille jaksoille maksutieto muodostetaan suoraan palveluntarpeesta:
 
-## Osittain maksuton varhaiskasvatus
+- Huoltajiksi lähetetään lapsen päämies ja tämän puoliso siltä osin kuin he ovat lapsen huoltajia, ja perheen kooksi lasketaan päämies, puoliso ja heidän alaikäiset lapsensa. Laskenta tehdään eVakan perhesuhteista samalla tavalla kuin arvopäätöksiä muodostettaessa.
+- Jos päämies, puoliso tai perheen koko muuttuu kesken palveluntarpeen, maksutieto jakautuu muutospäivästä kahdeksi.
+- Jos lapsella ei ole jaksolla päämiestä, jaksolle ei muodostu maksutietoa, koska Varda ei hyväksy maksutietoa ilman huoltajaa.
+- Perhesuhteet ovat eVakassa aikasarjatietoa, joten menneiden jaksojen perheen koko ei muutu, kun perhe muuttuu myöhemmin. Takautuvat korjaukset perhesuhteisiin päivittyvät Vardaan seuraavassa Varda-päivityksessä. Päätöksiltä muodostetuissa maksutiedoissa perheen koko on sen sijaan päätöshetken tilanne.
 
-Kun vain osalla perheistä tai lapsista on maksuton varhaiskasvatus, maksuasetukset määritetään normaalisti tulorajoilla. Yksittäisten lasten maksut nollataan maksumuutoksilla tai päätöstyypin kautta.
+Jos maksuttoman palveluntarpeen lapselle on palveluseteliyksikössä kirjattu maksua korottava maksumuutos niin, että omavastuu on yli 0 €, Vardaan ei lähetetä yleistä maksuttomuutta, vaan maksun peruste määräytyy kuten maksullisilla palveluntarpeilla (maksu tai 5-vuotiaiden sijoitustyypeillä osittainen maksuttomuus).
+
+## 5-vuotiaiden osittain maksuton varhaiskasvatus
+
+Kun 5-vuotiaiden varhaiskasvatuksesta osa on maksutonta ja osasta peritään maksu, käytetään 5-vuotiaiden sijoitustyyppejä ja palveluntarpeita, joiden maksukerroin on suurempi kuin 0. Vardaan maksun perusteeksi lähetetään **osittainen maksuttomuus**.
+
+## Lapsikohtaiset maksuvapautukset
+
+Kun yksittäisen lapsen tai perheen maksu jätetään perimättä (esimerkiksi huojennuksena), maksuasetukset määritetään normaalisti tulorajoilla ja lapsen maksu nollataan maksumuutoksella tai päätöstyypillä. Tällöin kyse ei ole kunnan yleisestä maksuttomuudesta, ja Vardaan maksun perusteeksi lähetetään **maksu** 0 €:n asiakasmaksulla.
 
 ### Maksumuutosten käyttö
 
@@ -43,7 +56,8 @@ Tulotietomuistutukset lähetetään normaalisti perheille joilta peritään maks
 
 ## Yhteenveto
 
-| Tilanne | Maksuasetukset | Tulotiedot | Muistutukset |
-|---------|---------------|------------|-------------|
-| Täysin maksuton | Enimmäismaksu 0 € | "Korkein maksuluokka hyväksytty" ilman päättymispäivää | Eivät lähde |
-| Osittain maksuton | Normaalit tulorajat, vapautetuille lapsille maksumuutos (vapautus) | Normaalisti maksullisilta, vapautetuille "Korkein maksuluokka hyväksytty" | Lähtevät vain maksullisille |
+| Tilanne | Toteutus | Maksun peruste Vardassa | Tulotietomuistutukset |
+|---------|----------|-------------------------|-----------------------|
+| Kunnan päätöksellä maksuton lapsijoukko | Palveluntarve, jonka maksukerroin on 0 | Yleinen maksuttomuus | Eivät lähde maksuttomien palveluntarpeiden perusteella |
+| 5-vuotiaiden osittain maksuton varhaiskasvatus | 5-vuotiaiden sijoitustyyppi, maksukerroin yli 0 | Osittainen maksuttomuus | Lähtevät normaalisti |
+| Lapsikohtainen vapautus | Maksumuutos (vapautus) tai huojennuspäätös | Maksu | Vapautetuille voi kirjata "Korkein maksuluokka hyväksytty" |
