@@ -202,7 +202,7 @@ Tampereen seutuselvitys on Tampereen seudulla vuosittain tehtävä raportointi n
 
 ## Titania-virheet
 
-Titaniasta tuoduista vuorolistoista löydetyt virheet.
+Titaniasta tuoduista vuorolistoista löydetyt virheet: päällekkäiset vuorot, samaan aikaan alkavat ja päättyvät vuorot sekä ennen alkuaan päättyvät vuorot. Tarkempi kuvaus sivulla [Titania-työaikaintegraatio](https://github.com/espoon-voltti/evaka/wiki/Titania-ty%C3%B6aikaintegraatio#virheraportti).
 
 ## Tuen päätökset
 
