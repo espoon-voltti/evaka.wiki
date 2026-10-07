@@ -20,9 +20,16 @@ Työaikaleimaukset haetaan eVakasta Titaniaan manuaalisesti Titanian toiminnanoh
 
 ## Virheraportti
 
-Titaniasta tuotu työvuorosuunnitelma tarkistetaan ristiriitojen varalta. Jos ristiriitoja löytyy, ne tallennetaan virheraporttiin, eikä työvuorosuunnitelmia tallenneta. Virheraportilla näytetään jokainen työvuorosuunnitelmien tuontiyritys ja siihen liittyvät ristiriidat.
+Titaniasta tuotu työvuorosuunnitelma tarkistetaan virheiden varalta. Jos virheitä löytyy, ne tallennetaan virheraporttiin, eikä työvuorosuunnitelmia tallenneta.
+  
+Tarkistettavat virheet:
+  - Päällekkäiset vuorot – saman työntekijän kaksi vuoroa menevät päällekkäin. Raportilla näytetään molemmat vuorot.
+  - Vuoro alkaa ja päättyy samaan aikaan – esimerkiksi 09:00–09:00.
+  - Vuoro päättyy ennen alkua – esimerkiksi 15:00–14:00.
+  
+Virheraportilla näytetään jokainen työvuorosuunnitelmien tuontiyritys ja siinä havaitut virheet.
 
-![Screenshot 2024-12-16 at 13 54 49](https://github.com/user-attachments/assets/8b3db1c5-6981-4e16-82c6-cc401ed5256f)
+![Screenshot 2026-10-07](https://github.com/user-attachments/assets/894fcf61-fef8-4643-8284-67ce5b0e88a9)
 
 Virheraportin rivit tyhjennetään ajastettuna ajona 30 päivää tuonnin jälkeen. Lisäksi yksittäinen rivi voidaan poistaa suoraan raportilta.
 
@@ -75,45 +82,44 @@ curl \
 http://localhost:9099/api/internal/integration/titania/working-time-events
 ```
 
+Jos pyynnössä on työntekijänumero, jota ei löydy eVakasta, kyseisen työntekijän työvuorot ohitetaan ilman virhettä ja muiden työntekijöiden työvuorosuunnitelmat tallennetaan normaalisti. Myös tyhjän työntekijänumeron työvuorot ohitetaan, ja siitä kirjataan varoitus eVakan lokiin.
+  
 Virheet:
-- Tuntematon työntekijänumero (400 Bad Request)
-- Pyynnön sisältää työntekijänumeron, jota ei löydy eVakan tietokannasta.
-
+ - Tapahtuman päivämäärä on annetun ajanjakson ulkopuolella (400 Bad Request)
+ - Pyyntö sisältää tapahtumapäivämäärän, joka on annetun ajanjakson ulkopuolella.
+  
+Esimerkki vastauksesta:
+``` 
+{
+ "detail": [
+  {
+   "errorcode": "102",
+   "message": "Event date 2019-06-12 is out of period (2020-01-01 - 2020-12-31)"
+  }
+ ],
+ "faultactor": "/integration/titania/working-time-events",
+ "faultcode": "Server",
+ "faultstring": "multiple"
+}
+```
+  
+ - Virheelliset työvuorot (400 Bad Request)
+ - Pyyntö sisältää päällekkäisiä vuoroja, vuoron joka alkaa ja päättyy samaan aikaan, tai vuoron joka päättyy ennen alkuaan. Yhtään työvuorosuunnitelmaa ei tallenneta.
+  
 Esimerkki vastauksesta:
 ```
-
 {
-"detail": [
-{
-"errorcode": "101",
-"message": "Unknown employee number: 176716"
-}
-],
-"faultactor": "/integration/titania/working-time-events",
-"faultcode": "Server",
-"faultstring": "multiple"
-}
-```
-
-Tapahtuman päivämäärä on annetun ajanjakson ulkopuolella (400 Bad Request)
-Pyyntö sisältää tapahtumapäivämäärän, joka on annetun ajanjakson ulkopuolella.
-
-Esimerkki vastauksesta:
-```
-
-{
-"detail": [
-{
-"errorcode": "102",
-"message": "Event date 2019-06-12 is out of period (2020-01-01 - 2020-12-31)"
-}
-],
-"faultactor": "/integration/titania/working-time-events",
-"faultcode": "Server",
-"faultstring": "multiple"
+ "detail": [
+  {
+   "errorcode": "103",
+   "message": "Conflicting working time events found"
+  }
+ ],
+ "faultactor": "/integration/titania/working-time-events",
+ "faultcode": "Server",
+ "faultstring": "multiple"
 }
 ```
-
 
 #### Nouda leimattuja työaikatapahtumia
 
