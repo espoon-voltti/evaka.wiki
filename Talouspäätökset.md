@@ -13,6 +13,14 @@ Kun molemmat puolisot ovat eri lasten päämiehiä, perheet yhdistetään yhden 
 2. Tasatilanteessa se kumman nuorin lapsi on nuorempi
 3. Muuten puoliso
 
+### Kanssavelallinen
+
+Puoliso on kanssavelallinen, jos hän on vähintään yhden päätöksellä olevan lapsen huoltaja tai päämies. Kanssavelallinen saa päätöksen samalla tavalla kuin päämies.
+
+Puoliso voi olla päätöksellä ilman, että hän on kanssavelallinen. Esimerkiksi uusperheessä puolison tulot vaikuttavat maksuun, mutta jos hän ei ole minkään päätöksen lapsen huoltaja tai päämies, hän ei ole maksusta vastuussa eikä saa päätöstä.
+
+Kanssavelallisuus lukitaan, kun päätöksen PDF-asiakirja luodaan. Näin päätöksen vastaanottajat vastaavat aina PDF:ssä näkyviä nimiä.
+
 ## Perheen tulotiedot
 
 Kuntalainen toimittaa kaikkien perheen jäsenten tuloselvitykset, jotka käsitellään ja tulotiedot syötetään eVakaan käsin.
@@ -190,7 +198,7 @@ Suoritetaan jokaiselle vaiheessa I muodostetulle luonnokselle seuraavat askeleet
 
 ## Palvelusetelien arvopäätökset
 
-Palvelusetelien arvopäätökset ovat lapsikohtaisia. Ne koskevat lapsia, jotka on sijoitettu yksityiseen palveluseteliyksikköön. Arvopäätös kertoo palvelusetelin arvon, joka maksetaan palveluntuottajalle, sekä perheen omavastuuosuuden.
+Palvelusetelien arvopäätökset ovat lapsikohtaisia. Ne koskevat lapsia, jotka on sijoitettu yksityiseen palveluseteliyksikköön. Arvopäätös kertoo palvelusetelin arvon, joka maksetaan palveluntuottajalle, sekä perheen omavastuuosuuden. Arvopäätös lähetetään päämiehelle ja hänen kanssavelalliselle puolisolleen.
 
 Uusi palvelusetelin arvopäätösluonnos syntyy automaattisesti, jos
 
@@ -269,8 +277,18 @@ Tyyppiä voi muuttaa luonnos-tilassa.
    - Huojennuspäätökset → manuaalinen lähetys
    - Henkilölle on merkitty pakollinen manuaalinen lähetys → manuaalinen lähetys
 5. Päätökselle annetaan päätösnumero.
-6. PDF-asiakirja luodaan.
-7. Päämiehelle lähetetään sähköposti-ilmoitus.
+6. PDF-asiakirja luodaan. Samalla lukitaan, onko puoliso kanssavelallinen.
+7. Päätös lähetetään Suomi.fi-viestinä päämiehelle ja kanssavelalliselle. Molemmat saavat saman PDF:n, ja päätöksen kielen määrää päämies.
+   - Jos kanssavelalliselta puuttuu henkilötunnus, hänen kappaleensa jätetään lähettämättä. Päämiehen kappale lähtee normaalisti.
+   - Jos kanssavelalliselta puuttuu osoite tai hänellä on turvakielto, käytetään oletusosoitetta.
+   - Vain päämiehen tiedot ratkaisevat, lähteekö päätös Suomi.fi:n kautta vai manuaalisesti. Manuaalisesti lähetettävä päätös postitetaan molemmille.
+8. Päämies ja kanssavelallinen saavat uudesta päätöksestä sähköposti- ja push-ilmoituksen omien ilmoitusasetustensa mukaan. Ilmoitukset lähtevät myös, kun manuaalisesti lähetettävä päätös merkitään lähetetyksi.
+
+### Näkyvyys kuntalaiselle
+
+Lähetetty päätös näkyy eVakan kuntalaisnäkymässä päämiehelle ja kanssavelalliselle, ja he voivat ladata sen PDF:n. Puoliso, joka ei ole kanssavelallinen, ei näe päätöstä, eikä häntä näytetä päätöksen kanssavelallisena.
+
+Ennen kanssavelallisuuden lukitsemisen toteuttamista lähetetyt päätökset näkyvät puolisolle aina.
 
 ### Päällekkäisyyksien ratkaisu hyväksyttäessä
 

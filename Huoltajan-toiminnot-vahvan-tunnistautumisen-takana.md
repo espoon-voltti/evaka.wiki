@@ -5,6 +5,7 @@
 
 ## Päätökset
 - Päätösten tarkastelu vaatii vahvan tunnistautumisen
+- Talouspäätökset näkyvät päämiehelle ja kanssavelalliselle, ks. [[Talouspäätökset]]
 
 ## Tulotiedot
 - Tulotietojen toimittaminen ja tarkastelu vaatii vahvan tunnistautumisen
