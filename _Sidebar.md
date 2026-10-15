@@ -50,6 +50,8 @@
   - [[Nekku ruokatilausintegraatio|Nekku ruokatilausintegraatio]]
   - [[Arkistointi|Arkistointi]]
     - [[Särmä-arkisto-integraatio|Särmä-arkisto-integraatio]]
+    - [[Tampereen seudun arkistointi-integraatiot|Tampereen seudun arkistointi-integraatiot]]
+    - [[Uuden kunnan arkistointi-integraatio|Uuden kunnan arkistointi-integraatio]]
   - [[BI|BI-integraatio]]
 - Tarkempi tekninen dokumentaatio:
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]

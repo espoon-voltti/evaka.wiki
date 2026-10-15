@@ -4,6 +4,9 @@ eVaka tukee arkistointi-integraatiota mahdollistamalla muokautuspuolen toteutuks
 
 Arkistointi-integraation toteutukset ovat lähtökohtaisesti dokumenttityyppikohtaisia. Tällä hetkellä integraation rajapinta mahdollistaa seuraavien dokumenttityyppien arkistointitoteutukset:
 - lasten asiakirjat (`ArchivalIntegrationClient#uploadChildDocumentToArchive`)
+- paikkapäätökset (`ArchivalIntegrationClient#uploadDecisionToArchive`)
+- maksupäätökset (`ArchivalIntegrationClient#uploadFeeDecisionToArchive`)
+- arvopäätökset (`ArchivalIntegrationClient#uploadVoucherValueDecisionToArchive`)
 
 ## Lasten asiakirjojen arkistointi
 
@@ -58,3 +61,8 @@ Ajastetun massa-arkistoinnin kulku:
 
 ## Arkistointi-integraation toteutuksia
 - [Särmä-integraatio (Espoo)](https://github.com/espoon-voltti/evaka/wiki/S%C3%A4rm%C3%A4-arkisto-integraatio)
+- [Tampereen seudun arkistointi-integraatiot (Tampere: Frends, Nokia, Pirkkala ja Kangasala: Tweb)](https://github.com/espoon-voltti/evaka/wiki/Tampereen-seudun-arkistointi-integraatiot)
+
+Toteutusten tekniset kuvaukset, esimerkkiviestit ja skeemaviittaukset ovat eVakan repossa hakemistossa [`docs/archival`](https://github.com/espoon-voltti/evaka/tree/master/docs/archival).
+
+Uutta integraatiota suunnittelevalle: [Uuden kunnan arkistointi-integraatio](https://github.com/espoon-voltti/evaka/wiki/Uuden-kunnan-arkistointi-integraatio)
