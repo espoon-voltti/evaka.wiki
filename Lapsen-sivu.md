@@ -3,7 +3,7 @@
 Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen nimellä. Lapsen sivun näkyvyydet määrittyvät käyttäjän roolin mukaan.
 
 ### Lapsen tiedot
-- Nimi-, hetu- ja osoitetiedot tulevat VTJ:stä
+- Nimi-, hetu- ja osoitetiedot tulevat VTJ:stä (ks. [[VTJ-integraatio]])
 - Jos lapsella ei ole hetua, tulee lapsi luoda Vardaan ja lisätä lapsen sivulla Varda- oid sille merkittyyn kenttään
 - Läsnä- ja poissaolotiedot kohdasta saat näkyviin lapsikohtaisesti lapsen läsnä- ja poissaolot
 
