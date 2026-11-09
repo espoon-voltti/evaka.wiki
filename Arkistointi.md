@@ -45,7 +45,7 @@ Talouspäätökset ovat tyypillisesti toistuvasta automatisoidusta luonteestaan 
 
 ## Ajastettu massa-arkistointi
 
-Ajastettu dokumenttien arkistointi on toteutettu kuntakohtaisesti käyttäen eVakan tausta-ajo -mekanismia (`AsyncJob`). Yksittäisen dokumentin arkistointia varten, jokainen arkistointirajapinnan metodi on rekisteröity omaan asiakirjatyyppikohtaiseen tausta-ajoon. Näitä ajoja varten on käytössä erillinen `archival` niminen tausta-ajoallas. Tämän altaan ajojen rinnakkaisuutta ja taajuutta voidaan konfiguroida seuraavien ympäristömuuttujien avulla:
+Ajastettu dokumenttien arkistointi on toteutettu kuntakohtaisesti käyttäen eVakan tausta-ajo -mekanismia (`AsyncJob`). Yksittäisen dokumentin arkistointia varten, jokainen arkistointirajapinnan metodi on rekisteröity omaan asiakirjatyyppikohtaiseen tausta-ajoon. Näitä ajoja varten on käytössä erillinen `archival` niminen async job pool. Tämän altaan ajojen rinnakkaisuutta ja taajuutta voidaan konfiguroida seuraavien ympäristömuuttujien avulla:
 - `evaka.archival_pool_throttle_interval_seconds`
   - ohjaa ajojen maksimaalista taajuutta
   - oletusarvo: 0 (ei viivettä)
@@ -57,7 +57,7 @@ Ajastettu dokumenttien arkistointi on toteutettu kuntakohtaisesti käyttäen eVa
 
 Ajastetun massa-arkistoinnin kulku:
 - kuntakohtainen ajastettu arkistointiajo (`ScheduledJob`) luo sille määritellyn poimintalogiikan perusteella n kappaletta asiakirjatyyppikohtaisia ytimen arkistointipalveluun (`ArchivalService`) rekisteröityjä tausta-ajoja (`ArchiveChildDocument`, `ArchiveDecision`, `ArchiveFeeDecision`, `ArchiveVoucherValueDecision`)
-- arkistoinnille pyhitetty ytimen `archival` tausta-ajoallas ottaa ajot työn alle heti ja suorittaa niitä oman rinnakkaisuus- ja taajuuskonfiguraationsa perusteella
+- arkistoinnille pyhitetty ytimen `archival` async job pool ottaa ajot työn alle heti ja suorittaa niitä oman rinnakkaisuus- ja taajuuskonfiguraationsa perusteella
 
 ## Arkistointi-integraation toteutuksia
 - [Särmä-integraatio (Espoo)](https://github.com/espoon-voltti/evaka/wiki/S%C3%A4rm%C3%A4-arkisto-integraatio)
