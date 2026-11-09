@@ -13,10 +13,10 @@ Asiakirjan ulkoiseen arkistointiin voi vaikuttaa dokumenttipohjan luonnin ja muo
 <img width="456" alt="image" src="https://github.com/user-attachments/assets/aa32f4fc-0bec-45db-99c3-adc60b6b1d33" />
 
 
-Kun lomakepohja on luotu "Siirrettävä ulkoiseen arkistoon ennen poistoa" -asetuksella, sillä luodut asiakirjat arkistoidaan Särmä-arkistoon ennen niiden poistamista järjestelmästä. Asiakirjojen poistamistoimintoa ei ole vielä toteutettu.
+Kun lomakepohja on luotu "Siirrettävä ulkoiseen arkistoon ennen poistoa" -asetuksella, sillä luodut asiakirjat voidaan viedä Särmä-arkistoon käsin "Arkistoi"-painikkeella tai ajastetusti (ks. [Ajastettu vienti](#ajastettu-vienti)). Arkistointi ei poista asiakirjaa eVakasta.
 
 Työntekijäkäyttöliittymässä arkistointitoiminto näkyy asiakirjan lukutilassa "Arkistoi"-painikkeena, kun:
-1. Front-endin feature flag `archiveIntegrationEnabled` on asetettu käyttöön
+1. Front-endin feature flag `archiveIntegration.childDocuments` on asetettu käyttöön
 2. Käyttäjällä on oikeus arkistoida kyseinen asiakirja (`ARCHIVE`-oikeus)
 3. Asiakirjaa ei ole jo arkistoitu
 4. Asiakirja on merkattu ulkoisesti arkistoitavaksi "Siirrettävä ulkoiseen arkistoon ennen poistoa"
@@ -95,6 +95,17 @@ Kun valmis asiakirja merkitään ulkoiseen arkistoon vietäväksi, järjestelmä
 6. Lähetetään asiakirja ja metatieto Särmä-järjestelmään
 7. Merkitään asiakirja arkistoiduksi asettamalla aikaleima tietokannan `child_document.archived_at` -kenttään, mikäli arkistointi onnistui
 
+### Ajastettu vienti
+
+Käsin viennin lisäksi eVakan ytimessä on ajastettu ajo `ArchiveEligibleChildDocuments`, joka valitsee arkistoitavat asiakirjat ja luo niille samat `ArchiveChildDocument`-tehtävät. Ajo on oletuksena pois päältä, ja se otetaan käyttöön asetuksella `evaka.job.archive_eligible_child_documents.enabled=true`.
+
+Ajo valitsee asiakirjat,
+- joiden pohjalla on asetus "Siirrettävä ulkoiseen arkistoon ennen poistoa"
+- joita ei ole vielä arkistoitu
+- joiden pohjan voimassaolo on päättynyt vähintään `evaka.child_document_archival_delay_days` päivää sitten (oletus 30).
+
+Kerralla valittavien asiakirjojen määrää voi rajata asetuksella `evaka.child_document_archival_limit` (oletus 0 = ei rajaa). Ajo ei valitse asiakirjoja, joiden pohjalla ei ole voimassaolon päättymispäivää. Ne voi viedä vain käsin.
+
 ## Särmä API -kutsut
 Integraatio käyttää Särmä-järjestelmän HTTP API:a asiakirjojen arkistointiin. API-kutsu tehdään `SärmäHttpClient`-luokan kautta.
 
@@ -135,7 +146,7 @@ Särmä-integraatio otetaan käyttöön eVaka servicen ympäristömuuttujalla:
 
 | Ympäristömuuttuja | Kuvaus |
 | ----------------- | ------ |
-| `evaka.särmä_enabled` | Onko Särmä-integraatio käytössä (true/false) |
+| `evaka.integration.archival.enabled` | Onko arkistointi-integraatio käytössä (true/false). Vanha nimi `evaka.integration.sarma.enabled` toimii edelleen. |
 
 Särmä-integraatio konfiguroidaan seuraavien ympäristömuuttujien avulla:
 
@@ -148,7 +159,7 @@ Särmä-integraatio konfiguroidaan seuraavien ympäristömuuttujien avulla:
 
 ### Feature Flag
 
-Frontendissä arkistointiominaisuus otetaan käyttöön asettamalla feature flag `archiveIntegrationEnabled` päälle. Tämä flag kontrolloi arkistointipainikkeen näkyvyyttä käyttöliittymässä.
+Frontendissä arkistointiominaisuus otetaan käyttöön asettamalla feature flag `archiveIntegration.childDocuments` päälle. Tämä flag kontrolloi arkistointipainikkeen näkyvyyttä käyttöliittymässä.
 
 ## Virhetilanteet
 
@@ -159,12 +170,12 @@ Arkistointiprosessissa voi tapahtua virhetilanteita monessa eri vaiheessa:
 - Särmä-järjestelmään ei saada yhteyttä
 - Särmä-järjestelmä palauttaa virheen
 
-Virhetilanteissa arkistointiprosessi keskeytyy ja virhe lokitetaan. Arkistointia voidaan yrittää myöhemmin uudelleen. Kun arkistointiprosessi myöhemmin automatisoidaan `ScheduledTask` pohjaiseksi, se käynnistää `AsyncJobit` niin, että niissä on määritelty `retryCount`-parametri, jolloin arkistoon viemistä koitetaan uudestaan.
+Virhetilanteissa arkistointiprosessi keskeytyy ja virhe lokitetaan. Sekä käsin että ajastetusti luotu tehtävä yritetään vain kerran (`retryCount = 1`), eikä epäonnistunutta tehtävää ajeta uudelleen. Asiakirjaa ei kuitenkaan merkitä arkistoiduksi, joten sen voi viedä uudelleen käsin, ja ajastettu ajo valitsee sen seuraavalla kerralla.
 
 ## Toteutuksen yksityiskohdat
 
-- Arkistointiprosessi on toteutettu palveluluokassa `ArchiveChildDocumentService`, joka rekisteröi asynkronisen handlerin `AsyncJobRunner`iin.
-- Varsinainen arkistointilogiikka on funktiossa `uploadToArchive`, joka hakee tarvittavat tiedot, muodostaa metadatan ja lähettää asiakirjan Särmä-arkistoon.
+- Arkistointiprosessi on toteutettu ytimen palveluluokassa `ArchivalService`, joka rekisteröi asynkronisen handlerin `AsyncJobRunner`iin. Funktio `uploadChildDocumentToArchive` hakee asiakirjan tiedot ja PDF:n ja kutsuu kunnan `ArchivalIntegrationClient`-toteutusta.
+- Espoon toteutus on `SärmäChildDocumentClient`, joka muodostaa metadatan ja lähettää asiakirjan Särmä-arkistoon.
 - Metadatan muodostus tapahtuu `createDocumentMetadata`-funktiolla, joka hyödyntää useita apufunktioita mm. salassapito-, säilytys- ja turvallisuussääntöjen muodostukseen.
 - Metadatan serialisointi XML:ksi tehdään `marshalMetadata`-funktiolla.
 - Virhetilanteissa prosessi keskeytyy ja virheestä heitetään poikkeus sekä kirjataan lokiin.
