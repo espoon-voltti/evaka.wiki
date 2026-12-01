@@ -1,6 +1,19 @@
 # Push-notifikaatiot
 
-Push-notifikaatiot ovat käytössä työntekijöiden mobiilikäyttöliittymässä ("employee mobile" PWA). Ne ilmoittavat tapahtumasta näyttäen vain otsikon – ei viestin sisältöä. Toiminto on kytkettävissä yksiköittäin toimintojen avauksella `PUSH_NOTIFICATIONS` ja laitekohtaisilla asetuksilla.
+Push-notifikaatiot ovat käytössä työntekijöiden mobiilikäyttöliittymässä ("employee mobile" PWA) ja huoltajien eVakassa. Työntekijöiden notifikaatiot ilmoittavat tapahtumasta näyttäen vain otsikon – ei viestin sisältöä. Toiminto on kytkettävissä yksiköittäin toimintojen avauksella `PUSH_NOTIFICATIONS` ja laitekohtaisilla asetuksilla. Huoltajien push-ilmoituksista kerrotaan kohdassa [Huoltajien push-ilmoitukset](#huoltajien-push-ilmoitukset); muut kohdat koskevat työntekijöiden mobiilia.
+
+## Huoltajien push-ilmoitukset
+
+Huoltaja voi ottaa push-ilmoitukset käyttöön Omat tiedot -sivun Push-ilmoitukset-osiossa. Ilmoitukset otetaan käyttöön laitekohtaisesti, ja käytössä voi olla enintään 10 laitetta. Osiossa näkyvät laitteet, joilla ilmoitukset ovat käytössä, ja niille voi lähettää testi-ilmoituksen tai poistaa ilmoitukset käytöstä. Ilmoitukset voi ottaa käyttöön vain kotinäytölle lisätyssä eVakassa, joten eVaka lisätään ensin laitteen kotinäytölle (ohjeet ovat Omat tiedot -sivulla) ja ilmoitukset otetaan käyttöön kotinäytöltä avatussa eVakassa. Push-ilmoitukset ovat käytettävissä myös kevytkirjautuneena.
+
+Push-ilmoituksia lähetetään samoista aiheista kuin sähköposti-ilmoituksia (ks. [[Sähköposti-ilmoitukset|Sähköposti‐ilmoitukset]]): viesteistä, kunnan yleisistä tiedotteista, päätöksistä, asiakirjoista, tulotietojen päivittämisen tarpeesta, kalenteritapahtumista, puuttuvista läsnäoloilmoituksista ja keskusteluajoista. Omat tiedot -sivun Ilmoitukset-osiossa huoltaja valitsee kullekin aiheelle erikseen, haluaako ilmoituksen sähköpostilla, push-ilmoituksena vai molemmilla. Valinta koskee kaikkia huoltajan laitteita.
+
+Ilmoituksen sisältö:
+
+- **Viesti**: lähettäjä (kiireellisessä viestissä alkuliite "Kiireellinen") sekä viestin otsikko ja sisällön alku. Arkaluontoisesta viestistä näytetään viestin otsikon ja sisällön sijaan teksti "Arkaluonteinen viesti". Ilmoitusta ei lähetetä, jos viesti on jo luettu tai lähettäjä on poistanut sen.
+- **Muut ilmoitukset**: lyhyt otsikko (esim. "Uusi maksupäätös") ja tarkentavia tietoja, kuten lapsen nimi, yksikkö tai kalenteritapahtuman nimi ja kuvaus.
+
+Ilmoitusta napauttamalla avautuu asiaa koskeva eVakan sivu. Jos sivu vaatii vahvan tunnistautumisen (esim. päätökset ja tulotiedot), huoltaja ohjataan ensin vahvaan tunnistautumiseen.
 
 ## Tapahtumakategoriat
 
@@ -18,7 +31,7 @@ Käyttäjä valitsee kategoriat ja ryhmät, joista haluaa ilmoituksia. Henkilök
 - Payload-malli on yksinkertainen: lista `NotificationV1` -objekteja, joilla on yksi ominaisuus `title`.
 - Asynkroninen lähetys `AsyncJob`-järjestelmällä.
 - ACL tarkistaa oikeuden `RECEIVE_PUSH_NOTIFICATIONS` ennen lähettämistä.
-- VAPID JWT -tokenit välimuistitetaan taulussa `vapid_jwt` (uusi token luodaan vain jos voimassa olevan jäljellä oleva aika < 1 h; perusvoimassaoloaika 12 h).
+- VAPID JWT -tokenit välimuistitetaan taulussa `vapid_jwt` (uusi token luodaan vain jos voimassa olevan jäljellä oleva aika < 1 h; uuden tokenin voimassaoloaika on 2 h 10 min, josta sitä käytetään 70 min).
 - Tilaus poistetaan jos push-palvelu vastaa 404/410.
 
 ## Tilaus ja asetukset
@@ -55,7 +68,7 @@ REST-rajapinnat (mobiililaite-autentikoitu):
 
 ## Selain- ja laitetuki
 
-Toteutus on standardi Web Push + Service Worker, joten se toimii moderneissa selaimissa. eVakassa se on kuitenkin käytössä vain työntekijöiden mobiilikäyttöliittymässä.
+Toteutus on standardi Web Push + Service Worker, joten se toimii moderneissa selaimissa. eVakassa se on käytössä työntekijöiden mobiilikäyttöliittymässä ja huoltajien eVakassa.
 
 ## Ilmoitusten otsikkorakenne
 

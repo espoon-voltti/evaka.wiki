@@ -17,10 +17,10 @@ eVaka tuottaa neljä eri astetta:
 |---|---|---|---|---|
 | Vahvistettu | täyttöaste | Tämänhetkinen vahvistettu tilanne | Vahvistetut sijoitukset | Henkilökunnan tarve (suunniteltu) |
 | Suunniteltu | täyttöaste | Tulevaisuuden suunnitelma | Vahvistetut sijoitukset + sijoitussuunnitelmat | Henkilökunnan tarve (suunniteltu) |
-| Luonnos | täyttöaste | Käsittelyssä olevien hakemusten ja sijoitusten vaikutus | Vahvistetut sijoitukset + sijoitussuunnitelmat + sijoitusta odottavien hakemusten sijoitushahmotelmat | Henkilökunnan tarve (suunniteltu) |
+| Hahmoteltu | täyttöaste | Käsittelyssä olevien hakemusten ja sijoitusten vaikutus | Vahvistetut sijoitukset + sijoitussuunnitelmat + sijoitusta odottavien hakemusten sijoitushahmotelmat | Henkilökunnan tarve (suunniteltu) |
 | Toteutunut | käyttöaste | Mitä oikeasti tapahtui | Vahvistetut sijoitukset poistettuna poissaolopäivät ja muualla varasijoituksessa olleet päivät; lisättynä yksikköön tehdyt varasijoitukset | Toteutuneet henkilökunnan läsnäolot |
 
-Luonnos-aste näkyy vain pääkäyttäjille yksikön kalenterissa. Suunniteltu täyttöaste lasketaan vain koko yksikön tasolla — sijoitussuunnitelmissa ei ole vielä määritelty ryhmää, joten ryhmäkohtaista suunniteltua täyttöastetta ei voi muodostaa.
+Hahmoteltu täyttöaste näkyy vain pääkäyttäjille ja palveluohjaukselle yksikön kalenterissa ja hakemusten työpöydällä. Sijoitussuunnitelmat ja -hahmotelmat vaikuttavat vain koko yksikön asteisiin — niissä ei ole vielä määritelty ryhmää, joten ryhmäkohtaista suunniteltua täyttöastetta ei voi muodostaa. Kun yksikön kalenterissa valitaan ryhmä, sen suunniteltu ja hahmoteltu täyttöaste ovat samat kuin vahvistettu.
 
 ## Peruskaava
 
@@ -40,7 +40,7 @@ Prosentin rinnalla raportille tuotetaan päiväkohtaisesti:
 
 - **Alle 3v** — alle 3-vuotiaiden lasten kertoimien summa
 - **Yli 3v** — vähintään 3-vuotiaiden lasten kertoimien summa
-- **Nuppiluku** — lasten lukumäärä, jokainen lapsi laskettuna kerran päivässä
+- **Nuppiluku** — mukaan laskettujen sijoitusten lukumäärä. Yleensä se on lasten lukumäärä. Suunnitellussa ja hahmotellussa täyttöasteessa lapsi lasketaan kuitenkin kahdesti, jos hänellä on samassa yksikössä samalle päivälle sekä sijoitus että sijoitussuunnitelma tai sijoitushahmotelma.
 - **Henkilökunnan määrä** — päivän henkilökuntalukema
 
 Yksikön kalenterinäkymässä näkyvät vain minimi- ja maksimiprosentit valitulta aikaväliltä. Tarkemmat päiväkohtaiset tiedot näkyvät **Täyttö- ja käyttöasteet** -raportilla (yksikkö- ja ryhmätason variantit).
@@ -65,15 +65,15 @@ Lapsi on "alle 3-vuotias" jos päivä on ennen kolmatta syntymäpäivää.
 
 Käyttöasteessa käytetään samalla logiikalla mutta palveluntarpeen toteumakertoimia. Tämä mahdollistaa esimerkiksi sen, että osa-aikaiselle palveluntarpeelle voi suunnittelussa ja toteumassa olla eri kerroin.
 
-Kerroin saadaan lapsen voimassa olevasta **palveluntarpeesta**. Jos sijoituksella ei ole nimenomaista palveluntarvetta kyseiselle päivälle, käytetään sijoitusmuodon oletuspalveluntarpeen kertoimia.
+Kerroin saadaan lapsen voimassa olevasta **palveluntarpeesta**. Jos sijoituksella ei ole nimenomaista palveluntarvetta kyseiselle päivälle, käytetään sijoitusmuodon oletuspalveluntarpeen kertoimia. Sijoitussuunnitelmissa ja -hahmotelmissa ei ole palveluntarvetta, joten niille käytetään aina oletuspalveluntarpeen kertoimia.
 
 ### Useita kertoimia samana päivänä
 
-Jos lapsi esiintyy yhden laskentakokonaisuuden sisällä useammassa kuin yhdessä sijoitusrivissä samalle päivälle (esim. siirtymäaikana päällekkäin oleva sijoitussuunnitelma), käytetään **suurinta** kerrointa. Kukin lapsi lasketaan korkeintaan kerran päivässä.
+Jos lapsi esiintyy yhden laskentakokonaisuuden sisällä useammassa kuin yhdessä sijoitusrivissä samalle päivälle (esim. siirtymäaikana päällekkäin oleva sijoitussuunnitelma), käytetään **suurinta** kerrointa. Kertoimien summaan kukin lapsi lasketaan korkeintaan kerran päivässä.
 
 ## Henkilökunnan määrä
 
-### Suunnitelman mukainen (Vahvistettu, Suunniteltu, Luonnos)
+### Suunnitelman mukainen (Vahvistettu, Suunniteltu, Hahmoteltu)
 
 Suunnitellut asteet käyttävät ryhmän **Henkilökunnan tarve** -tietoja, jotka asetetaan yksikön ryhmäsivulta. Jokaisella merkinnällä on alkupäivä, valinnainen päättymispäivä ja desimaaliluku (esim. 2,5). Saman ryhmän merkinnät eivät voi olla päällekkäisiä — uutta merkintää lisättäessä edellinen päätetään automaattisesti edellisenä päivänä. Yksikön päiväkohtainen henkilökunnan määrä on kaikkien sen aktiivisten ryhmien summa.
 
@@ -107,13 +107,19 @@ Asteet lasketaan vain ryhmän aukiolopäiville. Päivä on ryhmälle aukiolopäi
 
 Suljettuina päivinä ryhmälle ei tuoteta lainkaan riviä raportille (ei edes nollaa).
 
-Lisäksi jokainen mukaan laskettava lapsi täytyy olla "toiminnassa" kyseisenä päivänä: ma–pe-yksikköön sijoitettua lasta ei lasketa lauantain prosenttiin. Tämä koskee kaikkia laskentatyyppejä.
+Lisäksi jokainen mukaan laskettava lapsi täytyy olla "toiminnassa" kyseisenä päivänä. Lapsen toimintapäivät riippuvat hänen palveluntarpeensa ilta- ja vuorohoidosta (Ilta/Vuoro):
+
+- **Ei**: yksikön toimintapäivät, ei arkipyhiä. Esimerkiksi jos yksikön toimintapäivät ovat ma–pe ja vuorohoidon toimintapäivät ma–su, lasta ei lasketa lauantain prosenttiin.
+- **Kyllä**: yksikön vuorohoidon toimintapäivät. Arkipyhinä vain, jos vuorohoito on auki myös pyhäpäivinä.
+- **Satunnainen**: kaikki päivät, joina ryhmä on auki.
+
+Varasijoituksen ajalta käytetään varasijoitusyksikön toimintapäiviä. Tämä koskee kaikkia laskentatyyppejä, mutta sijoitussuunnitelmat ja -hahmotelmat lasketaan kaikille ryhmän aukiolopäiville.
 
 ## Toteutuneessa käyttöasteessa huomioidut erikoistilanteet
 
 Seuraavat säännöt vaikuttavat siihen, lasketaanko lapsi käyttöasteeseen mukaan kyseisenä päivänä:
 
-**Esiopetus- ja kerhotauot (koskee kaikkia tyyppejä).** Esiopetuksen ja valmistavan opetuksen sijoituksia ei lasketa esiopetuksen toimintatauon päiville. Kerhosijoituksia ei lasketa kerhotaukojen päiville.
+**Esiopetus- ja kerhotauot — vain käyttöaste.** Esiopetuksen ja valmistavan opetuksen sijoituksia ei lasketa esiopetuksen lukukauden opetustaukojen päiville. Kerhosijoituksia ei lasketa kerhojen lukukauden opetustaukojen päiville. Muut sijoitukset, kuten esiopetus tai valmistava opetus liittyvällä varhaiskasvatuksella ja esiopetuksen kerho, lasketaan myös taukojen ajalta. Täyttöasteissa taukoja ei huomioida, koska tauon ajaksi vapautuvaa paikkaa ei käytännössä voi täyttää.
 
 **Varasijoitukset — vain käyttöaste.**
 - Jos lapsi on ollut varasijoituksessa toisessa yksikössä, häntä ei lasketa lähtöyksikön käyttöasteeseen niiltä päiviltä.
@@ -123,7 +129,7 @@ Suunnitelluissa asteissa varasijoitusta ei vähennetä lähtöyksiköstä — su
 
 **Koko päivän poissaolot — vain käyttöaste.** Lapsi jätetään pois käyttöasteesta, jos hänelle on kirjattu poissaolot, jotka kattavat kaikki sijoitusmuodon vaatimat poissaolokategoriat. Esimerkiksi esiopetus + täydentävä -sijoituksessa lapsen pitää olla poissa sekä esiopetuksen että täydentävän osalta, jotta hän jää pois käyttöasteesta. Pelkkä toisen poissaolokirjaus ei riitä.
 
-> **Huom:** Toteutunut käyttöaste lasketaan **sijoituksista ja poissaoloista**, ei lasten saapumis- ja lähtömerkinnöistä. Käytännössä henkilökunta kirjaa poissaolot päiväkohtaisessa kalenterissa sen mukaan, ketkä eivät tulleet, joten luku heijastaa "ketkä olivat paikalla tänään" -tietoa — mutta lasten todelliset saapumis- ja lähtöajat tai mahdollisesti unohtuneet poissaolomerkinnät eivät vaikuta tähän lukuun.
+> **Huom:** Toteutunut käyttöaste lasketaan **sijoituksista ja poissaoloista**, ei lasten saapumis- ja lähtömerkinnöistä. Käytännössä henkilökunta kirjaa poissaolot päiväkohtaisessa kalenterissa sen mukaan, ketkä eivät tulleet, joten luku heijastaa "ketkä olivat paikalla tänään" -tietoa — mutta lasten todelliset saapumis- ja lähtöajat tai mahdollisesti unohtuneet poissaolomerkinnät eivät vaikuta tähän lukuun. Saapumis- ja lähtöaikoja käyttää vain yksikön kalenterin yhden päivän graafi (ks. Missä luvut näkyvät).
 
 ## Aikavälit ja koonnit
 
@@ -137,8 +143,9 @@ Sijoituspäätöstä tehtäessä eVaka voi laskea, mikä olisi yksikön korkein 
 
 ## Missä luvut näkyvät
 
-- **Yksikön kalenteri (Yksiköt-sivu)** — Vahvistettu, Suunniteltu ja Toteutunut prosentti (sekä Luonnos pääkäyttäjille) valitulta päivältä tai aikaväliltä, sekä graafi prosenttien kehityksestä. Korteissa näytetään vain minimi ja maksimi.
-- **Täyttö- ja käyttöasteet -raportti (Raportit-sivu)** — yksikkö- ja ryhmätason kuukausittaiset päiväkohtaiset arvot mukaan lukien nuppiluku, alle/yli 3-vuotiaiden kertoimien summat ja henkilökunnan määrä. Soveltuu historiaseurantaan; kuluvan päivän tarkasteluun käytetään yksikön kalenteria, joka antaa tuoreemman kuvan.
+- **Yksikön kalenteri (Yksiköt-sivu)** — Vahvistettu, Suunniteltu ja Toteutunut prosentti valitulta päivältä tai aikaväliltä (aikavälille myös Hahmoteltu pääkäyttäjille ja palveluohjaukselle), sekä graafi prosenttien kehityksestä. Korteissa näytetään vain minimi ja maksimi. Jos yksikössä on käytössä henkilökunnan reaaliaikainen läsnäolo ja valittuna on yksi päivä, kalenteri näyttää prosenttien sijaan päivän graafin: Toteuma lasten ja henkilökunnan kirjatuista läsnäoloista tai Suunnitelma lasten varauksista.
+- **Täyttö- ja käyttöasteet -raportti (Raportit-sivu)** — yksikkö- ja ryhmätason kuukausittaiset päiväkohtaiset arvot mukaan lukien nuppiluku, alle/yli 3-vuotiaiden kertoimien summat ja henkilökunnan määrä. Yksiköille voi valita vahvistetun tai suunnitellun täyttöasteen tai käyttöasteen, ryhmille vahvistetun täyttöasteen tai käyttöasteen. Soveltuu historiaseurantaan; kuluvan päivän tarkasteluun käytetään yksikön kalenteria, joka antaa tuoreemman kuvan.
+- **Palveluohjauksen työpöytä** — yksiköiden vahvistetun, suunnitellun ja hahmotellun täyttöasteen maksimi valitusta päivästä alkavalta kolmen kuukauden jaksolta. Näkyy pääkäyttäjille ja palveluohjaukselle. Ks. [[Hakemukset]].
 
 ## Käytetyt vakiot
 

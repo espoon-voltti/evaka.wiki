@@ -10,7 +10,7 @@ eVaka ei hae samoja tietoja VTJ:stä uudelleen joka kerta, kun niitä tarvitaan.
 
 | Tieto | Lähde | Päivittyykö itsestään |
 |---|---|---|
-| Nimi, osoite, äidinkieli, kansalaisuus, kotikunta, turvakielto, kuolinpäivä | VTJ | Kyllä, VTJ-muutosrajapinnasta yöllä |
+| Nimi, lähiosoite ja postiosoite (ks. [Osoitteet](#osoitteet)), äidinkieli, kotikunta, turvakielto, kuolinpäivä | VTJ | Kyllä, VTJ-muutosrajapinnasta yöllä |
 | Sähköposti, puhelin, kutsumanimi, laskutusosoite | eVaka | Ei |
 | Huoltajuus | VTJ | Kyllä, ks. [Huoltajuudet](#huoltajuudet) |
 | Päämies ja alle 18-vuotiaat lapset | eVaka | VTJ:n tiedot ja hakemuksen käsittely voivat lisätä lapsen perheeseen. Kuolinpäivä päättää suhteen. |
@@ -55,7 +55,7 @@ Kuolema ei poista huoltajuutta.
 | Toiminto | Mitä haetaan | Huomio |
 |---|---|---|
 | Päivitä VTJ:stä, aikuisen tiedot | Aikuisen tiedot ja huollettavat sekä puolison tiedot ja huollettavat | Lisää samassa osoitteessa asuvat lapset perheeseen (ks. [[Perhesuhteet]]). Toimii kaikille aikuisille. Tuo uudet lapset eVakaan, mutta ei päivitä eVakassa jo olevien lasten tietoja. |
-| Päivitä VTJ:stä, lapsen tiedot | Lapsen tiedot ja huoltajat. Sen jälkeen jokaiselle nykyiselle huoltajalle sama kuin aikuisen tiedoissa. | Poistuneiden huoltajien tietoja ei päivitetä. Muut toiminnot hakevat lapsen huoltajat vain, jos niitä ei ole vielä haettu. Tällä napilla työntekijä voi hakea ne VTJ:stä uudelleen milloin tahansa, esimerkiksi jos huoltajatieto näyttää vanhentuneelta. |
+| Päivitä VTJ:stä, lapsen tiedot | Lapsen tiedot ja huoltajat. Sen jälkeen jokaiselle nykyiselle huoltajalle sama kuin aikuisen tiedoissa. | Jos alaikäinen on itse kuntalaiskäyttäjä, päämies tai puoliso, nappi toimii kuten aikuisen tiedoissa ja hakee lisäksi hänen huoltajansa, mutta ei päivitä huoltajien tietoja eikä lisää lapsia heidän perheisiinsä. Poistuneiden huoltajien tietoja ei päivitetä. Muut toiminnot hakevat lapsen huoltajat vain, jos niitä ei ole vielä haettu. Tällä napilla työntekijä voi hakea ne VTJ:stä uudelleen milloin tahansa, esimerkiksi jos huoltajatieto näyttää vanhentuneelta. |
 | Aseta hetu (hetuttoman henkilön tiedot) | Henkilön tiedot. Lisäksi alaikäisen huoltajat sekä kuntalaiskäyttäjän, päämiehen tai puolison huollettavat. | Hylkää lisäyksen, jos VTJ palauttaa eri henkilötunnuksen kuin työntekijä syötti. Jos huoltajien tai huollettavien haku epäonnistuu, työntekijä näkee virheen, mutta henkilötunnus on jo tallennettu. Haku voi luoda kaksoiskappaleen perheenjäsenestä, jolla ei vielä ole henkilötunnusta eVakassa. |
 | Tuo henkilö VTJ:stä (henkilöhaku) | Uusi henkilö | Näyttää ensin esikatselun. Vahvistus tallentaa uuden henkilön perustiedot. Jos henkilö on jo eVakassa, hänen tietojaan ei päivitetä. |
 | Haku henkilötunnuksella muissa hakukentissä: Lisää puoliso, Lisää lapsi, Lisää uusi sijaislapsi ja paperihakemuksen Hae asiakastiedoista | Uusi henkilö | Tallentaa löytyneen henkilön perustiedot heti. Jos henkilö on jo eVakassa, hänen tietojaan ei päivitetä. |
@@ -104,8 +104,8 @@ eVaka päivittää henkilötiedot itse, mutta muuton tai eron jälkeen perhetied
 | Uusi avio- tai avopuoliso muuttaa samaan osoitteeseen | Ei mitään. Jos puoliso on jo eVakassa, eVaka päivittää hänen osoitteensa. Puolisosuhdetta ei luoda. | Lisää puoliso (Puolisot, Lisää puoliso). Jos puoliso ei ole eVakassa, henkilötunnushaku tuo hänen tietonsa VTJ:stä. Yöajo tuo puolison lapset eVakaan seuraavana yönä ja lisää samassa osoitteessa asuvat lapset perheeseen. Jos lapset tarvitaan perheeseen heti, paina päämiehen tiedoissa Päivitä VTJ:stä. |
 | Puolisot eroavat ja muuttavat erilleen | Päivittää osoitteet. Puolisosuhde jatkuu. | Merkitse puolisosuhteelle loppupäivä ja korjaa lasten päämiessuhteet. Apuna raportti Puoliso eri osoitteessa. |
 | Huoltajuus muuttuu | Hakee lapsen huoltajat. Lisää lapsen perheeseen huoltajalle, joka on kuntalaiskäyttäjä, päämies tai puoliso, jos lapsi asuu hänen kanssaan samassa osoitteessa eikä lapsella ole päämiestä. Mitään perhesuhdetta ei päätetä. | Korjaa perhesuhteet tarvittaessa. |
-| Henkilö saa turvakiellon | Merkitsee turvakiellon ja tyhjentää osoitteen ja kotikunnan. Turvakiellon aikana eVaka ei lisää henkilöä perheeseen eikä lapsia hänen perheeseensä, eivätkä osoiteraportit näytä henkilöä. | Seuraa perhetietoja itse, koska raportit eivät näytä henkilöä. |
-| Turvakielto päättyy | Poistaa merkinnän. Osoite palaa vasta, kun henkilön tiedot haetaan VTJ:stä (uusi muutostieto tai Päivitä VTJ:stä). | Paina Päivitä VTJ:stä, jos osoite tarvitaan heti. |
+| Henkilö saa turvakiellon | Merkitsee turvakiellon ja tyhjentää osoitteet ja kotikunnan. Turvakiellon aikana eVaka ei lisää henkilöä perheeseen eikä lapsia hänen perheeseensä, eivätkä osoiteraportit näytä henkilöä. | Seuraa perhetietoja itse, koska raportit eivät näytä henkilöä. |
+| Turvakielto päättyy | Poistaa merkinnän. Osoitteet palaavat vasta, kun henkilön tiedot haetaan VTJ:stä (uusi muutostieto tai Päivitä VTJ:stä). | Paina Päivitä VTJ:stä, jos osoite tarvitaan heti. |
 | Henkilö kuolee | Merkitsee kuolinpäivän, päättää hänen puoliso- ja päämiessuhteensa kuolinpäivään ja laskee maksupäätökset uudelleen. Huoltajuudet jäävät. | Jos kuollut oli päämies, lisää lapsille uusi päämies. Apuna raportti Puuttuvat päämiehet. |
 | Henkilötunnus korjataan | Vaihtaa henkilötunnuksen. Syntymäaika ei päivity. | Paina Päivitä VTJ:stä, jos syntymäaika muuttui. |
 | Nimi, äidinkieli tai kotikunta muuttuu | Päivittää henkilön tiedot. Kuntalaiskäyttäjälle, päämiehelle ja puolisolle eVaka päivittää myös huoltajuudet, tuo uudet lapset eVakaan ja lisää lapsia perheeseen. | Ei mitään. |
@@ -113,24 +113,28 @@ eVaka päivittää henkilötiedot itse, mutta muuton tai eron jälkeen perhetied
 
 Kuoleman seuraukset tehdään myös, kun kuolinpäivä tulee muussa VTJ-haussa, esimerkiksi Päivitä VTJ:stä -napilla.
 
-## VTJ-haun osoitteen valinta
+## Osoitteet
 
-Henkilöllä voi olla VTJ:n henkilötiedoissa monta osoitetta. eVaka valitsee käytettävän osoitteen seuraavassa järjestyksessä:
+Henkilöllä voi olla VTJ:n henkilötiedoissa monta osoitetta. eVaka tallentaa niistä henkilölle kaksi:
 
-1. Kotimainen postiosoite TAI
-2. Ensimmäinen tilapäinen kotimainen lähiosoite TAI
-3. Vakinainen kotimainen lähiosoite
+- **Lähiosoite** on VTJ:n vakinainen kotimainen lähiosoite. Sen perusteella eVaka päättelee, asuvatko henkilöt samassa osoitteessa (ks. [[Perhesuhteet]]). Sitä käyttävät myös raportit Lapsi eri osoitteessa ja Puoliso eri osoitteessa sekä henkilöhaku.
+- **Postiosoite** on tänään voimassa oleva VTJ:n kotimainen postiosoite. Jos sellaista ei ole, se on tänään voimassa oleva tilapäinen kotimainen lähiosoite, ja muuten sama kuin lähiosoite. Postiosoitetta käytetään laskuissa (ellei henkilölle ole merkitty laskutusosoitetta), maksu- ja arvopäätöksissä, Suomi.fi-palvelun kautta lähetettävissä päätöksissä sekä osoitesivulla (Lataa osoitesivu).
+
+eVaka tallentaa VTJ:n postiosoitteet ja tilapäiset osoitteet voimassaoloaikoineen. Kun tallennettu osoite alkaa tai päättyy, yöajo vaihtaa postiosoitteen ilman uutta VTJ-hakua.
+
+Henkilön tiedoissa näkyy yksi Osoite, kun lähiosoite ja postiosoite ovat samat. Muuten näkyvät erikseen Lähiosoite ja Postiosoite. Kuntalainen näkee osoitteensa samalla tavalla omissa tiedoissaan. Hetuttomalle henkilölle työntekijän syöttämä osoite on sekä lähiosoite että postiosoite.
 
 ## Ylläpitäjille: konfiguraatiomuuttujat
 
 | Muuttuja | Oletus | Kuvaus |
 |---|---|---|
 | `evaka.job.dvv_update.enabled` | `false` | VTJ-muutosrajapinnan yöllinen käsittely. |
-| `evaka.job.sync_missing_vtj_relations.enabled` | `false` | Yöajo puuttuvien tietojen hakuun. |
+| `evaka.job.sync_missing_vtj_relations.enabled` | `true` | Yöajo puuttuvien tietojen hakuun. |
+| `evaka.job.update_mailing_addresses.enabled` | `true` | Postiosoitteen vaihto, kun tallennettu VTJ:n postiosoite tai tilapäinen osoite alkaa tai päättyy. |
 | `evaka.vtj_sync.limit` | `200` | Kuinka monta henkilöä yöajo puuttuvien tietojen hakuun käsittelee enintään yössä. |
 | `evaka.job.remove_guardians_from_adults.enabled` | `true` | Huoltajuuksien poisto, kun lapsi täyttää 18. Ei vaadi VTJ-muutosrajapintaa. |
 | `evaka.job.inactive_people_cleanup.enabled` | `false` | Passiivisten henkilöiden siivous, ks. [[Perhesuhteet]]. |
 
 Ajastetun ajon ajankohtaa voi muuttaa muuttujalla `evaka.job.<ajo>.cron`.
 
-Yöajo puuttuvien tietojen hakuun käsittelee aikuiset, joista on viimeisen 7 päivän aikana tullut kuntalaiskäyttäjä, päämies tai puoliso tai joiden perhesuhteen päivämääriä on muutettu, ja joiden huollettavia ei ole haettu. Lisäksi se käsittelee lapset, joilla on hakemus tai sijoitus ja joiden huoltajia ei ole haettu. Ajo tekee jokaisesta henkilöstä oman taustatyön. Epäonnistunutta hakua yritetään uudelleen. Jos kaikki yritykset epäonnistuvat, ylläpito saa taustatöiden tavallisen virhehälytyksen. Ajo kirjaa joka yö lokiin haettavien henkilöiden määrät.
+Yöajo puuttuvien tietojen hakuun käsittelee aikuiset, joista on viimeisen 7 päivän aikana tullut kuntalaiskäyttäjä, päämies tai puoliso tai joiden perhesuhteen päivämääriä on muutettu, ja joiden huollettavia ei ole haettu. Lisäksi se käsittelee lapset, joilla on hakemus tai sijoitus ja joiden huoltajia ei ole haettu. Ajo hakee henkilöt VTJ:stä yhtenä eränä. Jos erän haku epäonnistuu tai VTJ ei palauta jotakuta henkilöä, eVaka tekee jokaisesta epäonnistuneesta henkilöstä oman taustatyön, jota yritetään uudelleen. Jos kaikki yritykset epäonnistuvat, ylläpito saa taustatöiden tavallisen virhehälytyksen. Ajo kirjaa joka yö lokiin haettavien henkilöiden määrät.

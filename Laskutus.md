@@ -54,23 +54,23 @@ Oikaisuluonnos ──> Siirretty ──> Oikaistu
 
 ## Laskuluonnosten muodostaminen
 
-Laskuluonnosten luominen on manuaalinen operaatio, joka käynnistetään "Luo laskuluonnokset" -painikkeella. Toiminto luo laskuluonnokset valitulle kuukaudelle. Luonnokset voi luoda uudelleen niin monta kertaa kuin tarvitaan — jo siirrettyihin laskuihin ei kosketa.
+Laskuluonnosten luominen on manuaalinen operaatio, joka käynnistetään "Luo laskuluonnokset" -painikkeella. Toiminto luo laskuluonnokset edelliselle kuukaudelle. Luonnokset voi luoda uudelleen niin monta kertaa kuin tarvitaan — jo siirrettyihin laskuihin ei kosketa, eikä maksupäätösten perusteella muodosteta uutta luonnosta päämiehelle, jolla on kuukaudelta jo Siirretty- tai Siirretään manuaalisesti -tilassa oleva lasku. Tilapäisistä sijoituksista ja uusista korjausriveistä hänelle voi kuitenkin muodostua uusi luonnos.
 
 Luonnosten muodostaminen etenee perheittäin:
 
 1. Haetaan päämiehen maksupäätökset ja lasten sijoitukset kuukauden ajalta.
-2. Perheen lapset järjestetään iän mukaan nuorimmasta vanhimpaan. Järjestystä käytetään sisaralennuksen laskemiseen.
+2. Perheen lapset järjestetään iän mukaan nuorimmasta vanhimpaan. Järjestystä käytetään tilapäisten sijoitusten sisarushinnan määrittämiseen; muiden sijoitusten sisaralennus tulee maksupäätökseltä.
 3. Jokaisen lapsen sijoitusajat leikataan maksupäätöksen voimassaolojaksoilla. Näin yhdelle lapselle voi syntyä useita laskurivejä, jos maksupäätös tai sijoitus vaihtuu kesken kuukauden.
 4. Kullekin jaksolle lasketaan kuukausimaksu tai päivähinta sijoituksen tyypin mukaan.
 
-Laskua ei luoda, jos sen loppusumma jää alle pienimmän perittävän summan.
+Laskua ei luoda, jos sen loppusumma jää alle kuntakohtaisen vähimmäissumman (oletuksena rajaa ei ole). Laskun alue määräytyy perheen nuorimman lapsen sijoitusyksikön mukaan.
 
 ## Kanssavelallinen
 
 Laskulle merkitään kanssavelallinen (codebtor), kun seuraavat ehdot täyttyvät:
 
 - Kaikki päämiehen maksupäätökset laskutuskuukaudelta viittaavat samaan puolisoon.
-- Kyseinen puoliso on huoltaja vähintään yhdelle lapselle jokaisella maksupäätöksellä.
+- Kyseinen puoliso on huoltaja tai päämies vähintään yhdelle lapselle jokaisella maksupäätöksellä.
 
 ## Kokonaisen kuukauden ja osakuun laskutus
 
@@ -109,9 +109,11 @@ Poissaolot vaikuttavat laskuun kolmella mekanismilla, jotka käsitellään seura
 
 ### 1. Sopimuspäivien ylitys
 
-Kun lapsella on sopimuspäivät ja hän on läsnä useampana päivänä kuin sopimus sallii, ylimääräisistä päivistä laskutetaan päivähintaa. Jos ylitys on niin suuri, että se ylittää konfiguroitavan kynnyksen (`maxContractDaySurplusThreshold`), peritään suoraan enimmäismaksu ylityksen erittelyn sijaan.
+Kun lapsella on sopimuspäivät ja hän on läsnä useampana päivänä kuin sopimus sallii, ylimääräisistä päivistä laskutetaan päivähintaa, joka on lapsen kuukausimaksu jaettuna sopimuspäivien määrällä. Ylitys ei kuitenkaan nosta lapsen laskutusta yli sen maksun, joka lapselle tulisi kokopäiväisestä varhaiskasvatuksesta (perusmaksu sisaralennuksen ja maksumuutosten jälkeen). Jos läsnäolopäiviä on enemmän kuin konfiguroitava kynnys (`maxContractDaySurplusThreshold`), peritään suoraan tämä kokopäiväinen maksu ylityksen erittelyn sijaan.
 
-Sopimuspäivien ylitystä ei sovelleta, jos lapsi on koko kuukauden sairaana tai poissaoloalennus on voimassa.
+Kuntakohtaisella asetuksella ylitystä laskettaessa läsnäolopäiviksi voidaan laskea myös poissaolot, paitsi suunnitellut poissaolot ja maksuttomat poissaolot (Maksuton poissaolo). Poissaolotyyppi Maksuton päivä lasketaan tällöin läsnäolopäiväksi.
+
+Sopimuspäivien ylitystä ei sovelleta, jos lapsi on koko kuukauden sairaana tai poissa kaikkina toimintapäivinä.
 
 ### 2. Päiväkohtaiset hyvitykset
 
@@ -119,9 +121,9 @@ Tietyistä poissaoloista hyvitetään päiväkohtaisesti:
 
 - **Maksuton päivä** — hyvitetään aina.
 - **Maksuton poissaolo** (kuntakohtaisesta poissaolokyselystä) — hyvitetään kun konfiguroitu käyttöön (`freeAbsenceGivesADailyRefund`).
-- **Vanhempainvapaa** — hyvitetään kun lapsi on enintään 2-vuotias.
+- **Vanhempainvapaa** — hyvitetään lapsen 2-vuotispäivään asti (2-vuotispäivä mukaan lukien).
 
-Hyvitys lasketaan: laskun summa ÷ jakaja × hyvityspäivien määrä. Jos kaikki toimintapäivät ovat hyvitettäviä poissaolopäiviä, hyvitetään koko laskun summa.
+Hyvitys lasketaan: lapsen jakson maksu maksumuutoksineen ÷ jakaja × hyvityspäivien määrä. Osakuukaudella jakajana on jakson laskutettavien päivien määrä. Jos hyvitettäviä päiviä on vähintään yhtä monta kuin kuukauden laskutettavia toimintapäiviä, hyvitetään koko summa.
 
 ### 3. Kuukausikohtaiset poissaoloalennukset
 
@@ -135,13 +137,15 @@ Sovelletaan ensimmäinen täsmäävä sääntö:
 
 ### Maksuton heinäkuu
 
-Heinäkuu on maksuton lapselle, jolla on ollut yhtäjaksoinen laskutettava sijoitus elo–kesäkuussa (edellisen vuoden elokuusta laskutusvuoden kesäkuuhun). Jos kunnassa on konfiguroitu `freeJulyStartOnSeptember`, yhtäjaksoisuus vaaditaan vasta syyskuusta alkaen.
+Heinäkuu on maksuton lapselle, jolla on ollut laskutettava sijoitus jokaisena kuukautena elo–kesäkuussa (edellisen vuoden elokuusta laskutusvuoden kesäkuuhun). Jos kunnassa on konfiguroitu `freeJulyStartOnSeptember`, sijoitusta vaaditaan vasta syyskuusta alkaen.
 
 Tilapäiset sijoitukset eivät kerrytä oikeutta maksuttomaan heinäkuuhun.
 
 ### Kuntakohtainen maksuton kuukausi
 
 Kunnat voivat toteuttaa oman logiikan maksuttomille kuukausille laajennuspisteen (`InvoiceGenerationLogicChooser`) kautta. Tämä mahdollistaa esimerkiksi muiden kuukausien maksuttomuuden omilla säännöillä.
+
+Tampereella kesäkuu on maksuton lapselle, jolle on [poissaolokyselyn](Loma-ajat-ja-toimintakaudet#poissaolokyselyt) perusteella kirjattu maksuton poissaolo kaikille toimintapäiville jollakin kyselyn vaihtoehtoisista jaksoista.
 
 ## Pyöristyskorjaus
 
@@ -154,6 +158,7 @@ Päämiehen sivulla voi syöttää manuaalisia hyvitys- ja korotusrivejä. Näm�
 - **Korotusrivit** lisätään laskulle sellaisenaan.
 - **Hyvitysrivit** käsitellään suurimmasta pienimpään. Kutakin hyvitystä sovelletaan enintään sen verran, ettei laskun loppusumma laske alle nollan.
 - Jos hyvitys ei mahdu kokonaan yhdelle laskulle, jäljelle jäävä osuus siirtyy seuraavan kuukauden laskulle.
+- Jos päämiehelle ei muuten muodostu kuukaudelle laskua, korotusriveistä muodostetaan oma lasku.
 
 ## Tilapäiset sijoitukset
 
@@ -161,7 +166,7 @@ Tilapäisten sijoitusten laskutus poikkeaa muista sijoituksista:
 
 - Hinta määräytyy maksuasetuksista (FeeThresholds), ei maksupäätöksestä.
 - Hintaan vaikuttaa onko sijoitus kokopäiväinen vai osapäiväinen, sekä lapsen järjestysnumero perheen lasten joukossa (sisaralennus).
-- Jokaiselta läsnäolopäivältä muodostetaan oma laskurivi.
+- Laskutettava määrä on läsnäolopäivien määrä eli toimintapäivät, joille ei ole merkitty poissaoloa. Kuntakohtaisella asetuksella osapäiväisen tilapäisen varhaiskasvatuksen poissaolopäivät voidaan jättää vähentämättä.
 
 ## Oikaisulaskut
 
@@ -169,7 +174,7 @@ Jos laskutusperusteisiin tulee muutoksia laskun lähettämisen jälkeen, muodost
 
 Oikaisulaskujen muodostus on oletuksena pois päältä. Sen voi konfiguroida päälle asettamalla ympäristömuuttujan `EVAKA_REPLACEMENT_INVOICES_START=YYYY-MM`, missä `YYYY-MM` (esim. `2025-01`) määrittää sen kuukauden josta lähtien oikaisulaskuja muodostetaan. Oikaisulaskujen käyttöönotto kestää vuoden, ja tänä siirtymäaikana em. kuukautta vanhemmat muutokset pitää yhä laskea käsin ilman eVakan oikaisulaskuja. Alkupäivämäärä pitää asettaa, koska ilman sitä eVaka ei voi tietää mitkä laskumuutokset on käsitelty jo eVakan ulkopuolella, ja tämä aiheuttaisi suuren määrän turhia oikaisulaskuja.
 
-Muutoksia, jotka aiheuttavat oikaisulaskun, ovat kaikki laskuun vaikuttavat muutokset, eli uudet maksupäätökset, takautuvat muutokset päiväkirjamerkinnöissä ja muutokset hyvitys-korotusriveihin. Oikaisulasku muodostetaan aina, jos tällä hetkellä voimassa olevilla tiedoilla laskun loppusumma eroaa alkuperäisen laskun loppusummasta.
+Muutoksia, jotka aiheuttavat oikaisulaskun, ovat kaikki laskuun vaikuttavat muutokset, eli uudet maksupäätökset, takautuvat muutokset päiväkirjamerkinnöissä ja muutokset hyvitys-korotusriveihin. Oikaisulasku muodostetaan aina, jos tällä hetkellä voimassa olevilla tiedoilla laskun loppusumma eroaa alkuperäisen laskun loppusummasta. Oikaisulasku muodostetaan myös, jos päämiehelle ei ole kuukaudelta siirretty laskua lainkaan, mutta nykyisillä tiedoilla lasku muodostuisi.
 
 Jos uudelleenlasketun laskun loppusumma on nolla mutta alkuperäinen lasku oli nollaa suurempi, muodostetaan nollasummainen oikaisulasku alkuperäisen laskun mitätöimiseksi.
 
@@ -185,11 +190,13 @@ Oikaisulaskuja ei lähetetä laskutusjärjestelmään integraation kautta, vaan 
 
 Laskujen siirtäminen tapahtuu dialogista, jossa valitaan laskun päivämäärä ja eräpäivä. Kunnan laskutusjärjestelmä voi kuitenkin yliajaa nämä päivämäärät omilla arvoillaan.
 
+Siirrettäessä laskut numeroidaan juoksevasti. Lasku, jonka siirto integraatioon epäonnistuu, jää luonnokseksi. Jo siirretyt laskut voi tarvittaessa lähettää integraatioon uudelleen (Lähetä valitut laskut uudelleen), jos kunta on antanut siihen oikeuden, esimerkiksi jos ne eivät ole menneet laskutusjärjestelmään. Laskujen numerot eivät tällöin muutu.
+
 ## Laskujen täsmäytys
 
 [<img src="images/LaskujenTasmaytys.png" width="800"/>](images/LaskujenTasmaytys.png)
 
-- Tämä on yhteenveto laskuista, jotka on "Siirretty" -tilassa ja joiden luontipäivämäärä on sen kuukauden aikana, jolle päivämäärä on valittu. Siksi päivämäärä valinnan ei tarvitse olla tarkka.
+- Tämä on alueittainen yhteenveto laskuista, jotka ovat Siirretty-tilassa ja joiden laskutuskausi on valittu kuukausi.
 
 - Osoitteettomia: nämä on lähetetty laskutusjärjestelmään, mutta niihin on laitettu osoitteeksi Espoossa PL 30, 02070 ESPOON KAUPUNKI. Esim. Espoossa näitä on n. 30 per kk.
 

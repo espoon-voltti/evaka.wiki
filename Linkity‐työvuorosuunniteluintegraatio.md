@@ -1,4 +1,4 @@
-Linkity-integraatiossa työntekijöiden työvuorot siirretään Linkitystä eVakaan, ja reaaliaikaisen läsnäolon leimaukset eVakasta Linkityyn. Aktiivisena osapuolena on kummassakin tapauksessa eVakassa kerran yössä pyörähtävät ajastetut ajot. Linkityn käyttämä integraatioalusta tarjoaa REST-API:n, jota ajastetut ajot kutsuvat.
+Linkity-integraatiossa työntekijöiden työvuorot siirretään Linkitystä eVakaan, ja reaaliaikaisen läsnäolon leimaukset eVakasta Linkityyn. Aktiivisena osapuolena on kummassakin tapauksessa eVakassa kerran yössä pyörähtävät ajastetut ajot. Linkityn käyttämä integraatioalusta tarjoaa REST-API:n, jota ajastetut ajot kutsuvat. Integraatio on käytössä Espoossa, ja sen ajastetut ajot on toteutettu Espoon eVakaan.
 
 # Käyttöönotto
 
@@ -39,6 +39,6 @@ Läsnäololeimaukset lähetetään kerran yössä ajanjaksolle kuluvasta päivä
 
 # Valvonta ja virhetilanteiden hallinta
 
-Ajastettujen ajojen päätyessä virhetilanteeseen ne on konfiguroitu yrittämään ajoa uudestaan viiden minuutin välein niin kauan, kunnes ajo onnistuu, tai koittaa hetki 24 tunnin päässä, jolloin on ajon seuraava ajastus. Työvuorojen haun viikkokohtaisissa ajoissa tapahtuva virhetilanne koskee vain kyseisen viikon ajoa, ja onnistuneiden viikkokohtaisten ajojen työvuorot luetaan sisään eVakaan.
+Työvuorojen haun viikkokohtaiset ajot ja läsnäololeimausten lähetys yrittävät virhetilanteessa uudelleen viiden minuutin välein. Työvuorojen haun viikkokohtaiset ajot yrittävät uudelleen niin kauan, kunnes ajo onnistuu, tai koittaa hetki 24 tunnin päässä, jolloin on ajon seuraava ajastus. Läsnäololeimausten lähetystä yritetään oletuksena noin tunnin ajan. Työvuorojen haun viikkokohtaisissa ajoissa tapahtuva virhetilanne koskee vain kyseisen viikon ajoa, ja onnistuneiden viikkokohtaisten ajojen työvuorot luetaan sisään eVakaan.
 
 Linkityn tuen sähköposti: support@linkity.net

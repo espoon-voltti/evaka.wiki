@@ -32,9 +32,11 @@ Sekä työvuorosuunnitelmissa että toteutuneissa läsnäoloissa käytetään sa
 | Tyyppi | Selite |
 |---|---|
 | Koulutus (TRAINING) | Koulutus talon ulkopuolella |
-| Muu työ (OTHER_WORK) | Muu työ, esim. työpalaveri talon ulkopuolella |
-| Muu syy, oma (SICKNESS) | Henkilökohtainen poissaolosyy |
-| Muu syy, lapsi (CHILD_SICKNESS) | Lapseen liittyvä poissaolosyy |
+| Työasia (OTHER_WORK) | Muu työ, esim. työpalaveri talon ulkopuolella |
+| Muu syy (oma) (SICKNESS) | Henkilökohtainen poissaolosyy |
+| Muu syy (lapsi) (CHILD_SICKNESS) | Lapseen liittyvä poissaolosyy |
+
+Muu syy (oma) ja Muu syy (lapsi) tarkoittavat työpäivän keskeytymistä oman tai lapsen sairastumisen vuoksi, ja Titaniaan ne siirtyvät sairauspoissaolon koodeilla. Käyttöliittymän nimissä sairastumista ei mainita. Tyypit vastaavat Titanian syykoodeja, ks. [[Titania-työaikaintegraatio]].
 
 Käytettävissä olevat läsnäolotyypit ovat kuntakohtaisesti konfiguroitavissa. Läsnä-tyyppi on aina käytössä. Lisätyypit määritetään kunnan asetuksissa. Kun vain Läsnä-tyyppi on käytössä, tyyppivalinta ei näy käyttöliittymässä ja kaikki läsnäolot kirjautuvat normaalina läsnäolona.
 
@@ -77,16 +79,18 @@ Järjestelmä vertaa kirjautumisaikaa mahdolliseen työvuorosuunnitelmaan. Poikk
 | Tilanne | Sallitut tyypit |
 |---|---|
 | Korkeintaan 5 min ennen tai jälkeen työvuoron alun | Normaali läsnäolo — ei erityistä tyyppiä |
-| Yli 5 min ennen työvuoron alkua | Ylityö |
-| Yli 5 min työvuoron alun jälkeen | Perusteltu muutos, koulutus tai muu työ |
+| Yli 5 min ennen työvuoron alkua | Ylityö tai perusteltu muutos |
+| Yli 5 min työvuoron alun jälkeen | Perusteltu muutos, koulutus tai työasia |
 
 **Uloskirjautuminen:**
 
 | Tilanne | Sallitut tyypit |
 |---|---|
 | Korkeintaan 5 min ennen tai jälkeen työvuoron lopun | Normaali uloskirjautuminen — ei erityistä tyyppiä |
-| Ennen työvuoron päättymistä | Koulutus, muu työ, muu syy (oma) tai muu syy (lapsi) |
-| Yli 5 min työvuoron päättymisen jälkeen | Ylityö |
+| Yli 5 min ennen työvuoron päättymistä | Perusteltu muutos, koulutus, työasia, muu syy (oma) tai muu syy (lapsi) |
+| Yli 5 min työvuoron päättymisen jälkeen | Ylityö tai perusteltu muutos |
+
+Valittavana ovat vain kunnassa käytössä olevat tyypit.
 
 Jos henkilöllä ei ole työvuorosuunnitelmaa kyseiselle päivälle, merkitään läsnäolo normaalina läsnäolona ilman erityisiä tarkistuksia.
 
@@ -106,7 +110,7 @@ Henkilökunta voi muokata vain omia työvuorototeumamerkintöjään.
 
 Avoimiksi jääneet sisäänkirjautumiset katkaistaan automaattisesti tunnin välein ajettavassa operaatiossa. Katkaisusäännöt ovat:
 
-1. Jos kirjaus on tyyppiä koulutus tai muu työ ja alkuaika osuu työvuorosuunnitelmarivin sisään, läsnäolo päätetään työvuorosuunnitelman päättymisaikana.
+1. Jos kirjaus on tyyppiä koulutus, työasia, muu syy (oma) tai muu syy (lapsi) ja alkuaika osuu työvuorosuunnitelmarivin sisään, läsnäolo päätetään työvuorosuunnitelman päättymisaikana.
 2. Muissa tapauksissa, mikäli sisäänkirjautumisesta on yli 12 tuntia, asetetaan päättymisajaksi 12 tuntia sisäänkirjautumisesta.
 
 Automaattisesti katkaistut läsnäolot merkitään automaattikatkaistuiksi, ja tämä tieto näkyy käyttöliittymässä.

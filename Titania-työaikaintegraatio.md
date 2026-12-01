@@ -16,7 +16,7 @@ Syykoodit ovat seuraavat:
 - Muu syy (oma) - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa
 - Muu syy (lapsi) - ei lasketa käyttöasteeseen, mutta kerryttää työaikaa 
 
-Työaikaleimaukset haetaan eVakasta Titaniaan manuaalisesti Titanian toiminnanohjausliittymästä.
+Työaikaleimaukset haetaan eVakasta Titaniaan manuaalisesti Titanian toiminnanohjausliittymästä. Jos leimaus on enintään viiden minuutin päässä työvuoron alku- tai loppuajasta, Titaniaan välitetään työvuorosuunnitelman mukainen aika. Tämä viiden minuutin raja on ylläpidon säädettävissä, eikä sen muuttaminen vaikuta syykoodin kysymiseen. Sama raja on käytössä [[Linkity-integraatiossa|Linkity‐työvuorosuunniteluintegraatio]].
 
 ## Virheraportti
 

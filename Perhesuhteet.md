@@ -94,7 +94,7 @@ eVaka muodostaa perheen hakemuksesta, kun työntekijä siirtää hakemuksen sijo
 
 eVaka päättelee perheen näin:
 
-- **Puoliso** on hakemuksella ilmoitettu avio- tai avopuoliso. Jos sitä ei ole, puoliso on lapsen toinen huoltaja, jos hän asuu hakijan kanssa samassa osoitteessa. Muuten puoliso on hakijan nykyinen puoliso samassa osoitteessa, jos sellainen on. Hakemuksella ilmoitetun puolison osoitetta ei tarkisteta.
+- **Puoliso** on hakemuksella ilmoitettu avio- tai avopuoliso, jos hän asuu hakijan kanssa samassa osoitteessa tai jommallakummalla on turvakielto, jolloin osoitetta ei tiedetä. Muuten puoliso on lapsen toinen huoltaja, jos hän asuu hakijan kanssa samassa osoitteessa. Muuten puoliso on hakijan nykyinen puoliso samassa osoitteessa, jos sellainen on.
 - **Päämies** on puoliso, jos puoliso on jo jonkin perheen päämies, hakija ei ole päämies ja he asuvat samassa osoitteessa. Muuten päämies on hakija.
 
 **Luotavat suhteet:**
@@ -113,7 +113,7 @@ Kun eVaka hakee VTJ:stä aikuisen huollettavat, se voi lisätä lapsia päämieh
 - VTJ-muutosrajapinnan muutostiedosta, kun aikuinen on kuntalaiskäyttäjä, päämies tai puoliso, tai kun muutostieto koskee lasta, jonka huoltaja on kuntalaiskäyttäjä, päämies tai puoliso
 - yöajossa, joka hakee puuttuvat huollettavat ja huoltajat, samoin säännöin kuin VTJ-muutosrajapinnan muutostiedosta
 - Päivitä VTJ:stä -napilla, kenelle tahansa
-- optimointityökalussa, kaikille lapsen huoltajille.
+- optimointityökalussa kaikille lapsen huoltajille, jos lapsi on tiedostossa henkilötunnuksella eikä hänen huoltajiaan ole aiemmin haettu.
 
 Muut VTJ-haut, esimerkiksi vahva kirjautuminen ja Aseta hetu, eivät lisää lapsia perheeseen.
 
@@ -138,11 +138,13 @@ Jos lapsella on samalle ajalle jo toinen päämies, eVaka ohittaa lapsen. VTJ:n 
 
 Jääkaappipuolisosuhteita ei luoda VTJ-tietojen pohjalta, vaan ne syntyvät vain hakemuksilta tai käsin.
 
-**Sama osoite** tarkoittaa samaa asuinpaikkatunnusta tai samaa katuosoitetta, postinumeroa ja postitoimipaikkaa. Turvakiellollisen henkilön ei koskaan katsota asuvan samassa osoitteessa kuin toinen henkilö. Poste restante -osoite ei myöskään koskaan täsmää.
+**Sama osoite** tarkoittaa samaa asuinpaikkatunnusta tai samaa lähiosoitetta eli katuosoitetta, postinumeroa ja postitoimipaikkaa. Postiosoitetta ei verrata (ks. [[VTJ-integraatio]]). Turvakiellollisen henkilön ei koskaan katsota asuvan samassa osoitteessa kuin toinen henkilö. Poste restante -osoite ei myöskään koskaan täsmää.
 
 ## Manuaalinen ylläpito
 
 Työntekijät voivat luoda ja muokata päämiehisyys-, jääkaappipuoliso- ja sijaishuoltajasuhteita käyttöliittymän kautta. Työntekijän lisäys ei koskaan luo konfliktia: tallennus epäonnistuu, jos lapsella on samalle ajalle toinen päämies tai jommallakummalla puolisolla on samalle ajalle toinen puoliso.
+
+Aikuisen tietojen Aikajana näyttää kunkin päämies- ja puolisosuhteen luontitavan (käyttäjä, hakemus tai väestötietojärjestelmä) sekä luonti- ja muokkausajan ja tekijän. Aikajanan näkevät Pääkäyttäjä ja Talous.
 
 Kun työntekijä lisää päämies- tai puolisosuhteen tai muuttaa sen päivämääriä, yöajo hakee päämiehen ja puolison huollettavat VTJ:stä seuraavana yönä, jos niitä ei ole vielä haettu. Myöhemmin alkavan suhteen huollettavat haetaan alkupäivän jälkeen. Samalla yöajo lisää samassa osoitteessa asuvat lapset perheeseen (ks. Automaatio VTJ-tiedon pohjalta).
 
@@ -192,16 +194,13 @@ Kaksi ajastettua siivousta voi poistaa henkilöitä ja suhteita. Molemmat ovat o
 
 # Perheyhteystiedot
 
-Kullekin lapselle järjestelmä muodostaa listan perheyhteystiedoista roolin mukaan:
+Lapsen tietojen osio Perheen yhteystiedot ja varahakijat listaa lapsen huoltajat ja sijaisvanhemmat sekä muut lapsen talouden aikuiset. Lapsen talouteen kuuluvat hänen päämiehensä ja päämiehen puoliso. Roolit ovat:
 
-- **Lähihuoltaja**: huoltaja, joka asuu samassa osoitteessa lapsen kanssa
-- **Lähisijaishuoltaja**: sijaishuoltaja, joka asuu samassa osoitteessa
-- **Lähiaikuinen**: muu samassa taloudessa asuva aikuinen (esim. päämiehen puoliso, joka ei ole huoltaja)
-- **Lähisisarus**: sisarus samassa jääkaappiperheessä
-- **Etähuoltaja**: huoltaja, joka asuu eri osoitteessa
-- **Etäsijaishuoltaja**: sijaishuoltaja, joka asuu eri osoitteessa
+- **Huoltaja**: lapsen huoltaja, joko lapsen taloudesta tai muualta
+- **Sijaisvanhempi**: voimassa oleva sijaishuoltaja, joko lapsen taloudesta tai muualta
+- **Aikuinen samassa taloudessa**: päämies tai päämiehen puoliso, joka ei ole lapsen huoltaja eikä sijaishuoltaja
 
-Henkilökunta voi muuttaa yhteystietojen prioriteettijärjestystä lapsikohtaisesti.
+Oletusjärjestys on: lapsen talouden huoltajat ja sijaisvanhemmat, muut huoltajat ja sijaisvanhemmat ja viimeisenä muut lapsen talouden aikuiset. Henkilökunta voi muuttaa yhteystietojen prioriteettijärjestystä lapsikohtaisesti.
 
 # Raportit
 

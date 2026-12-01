@@ -8,6 +8,6 @@ Toimintojen avauksissa pääkäyttäjä voi avata erilaisia toiminnallisuuksia k
 - Mobiiliviestintä: avaa viestinnän mobiililaitteelle
 - Paikan irtisanominen: avaa kuntalaiselle mahdollisuuden irtisanoa paikan eVakassa (ei käytetä esim. palveluseteliyksiköissä, joissa irtisanomisaika voi olla erikseen määritelty)
 - Henkilökunnan reaaliaikainen läsnäolo: mahdollistaa henkilökunnan läsnäolojen kirjaamisen eVakassa. Vaikuttaa käyttöasteeseen. Ei käytetä esim. yksityisissä yksiköissä, joissa on oma läsnäolokirjausjärjestelmä/useita toimintamuotoja.
-- Mobiilinotifikaatiot: avaa yksikölle mahdollisuuden ottaa viestiherätteet käyttöön ryhmittäin
+- Mobiilinotifikaatiot: avaa yksikölle mahdollisuuden ottaa mobiilin push-ilmoitukset käyttöön ryhmittäin: saapuneet viestit, lasten kuluvan päivän poissaolomerkinnät sekä varatut ja perutut keskusteluajat
 - Palveluntarpeen muutoshakemukset: avaa yksikön huoltajille mahdollisuuden ilmoittaa palveluntarpeen muutostoiveesta.
 - Työvuorosuunnitteluintegraatio: avataan, kun integroitutyövuorojärjestelmä otetaan käyttöön yksikössä. Tuo ja vie henkilökunnan työvuorosuunnitelmat ja - toteumat järjestelmästä.

@@ -29,7 +29,7 @@ Lapsen sivulle pääsee esim. asiakastiedot-välilehdeltä etsimällä lapsen ni
 - Mikäli kunnassa on käytössä varhaiskasvatuspaikkatakuu, päätetään nykyinen sijoitus siihen päivään, kun lapsi jää pois varhaiskasvatuksesta. Samassa yhteydessä lapselle tehdään tulevaisuuteen uusi sijoitus siitä päivästä lähtien, kun lapsi palaa takaisin varhaiskasvatukseen. Sijoitus merkitään varhaiskasvatuspaikkatakuu - tiedolla. Sijoituksen tilana käyttöliittymässä näkyy "takuupaikka". Uudelle sijoitukselle tulee muistaa asettaa oikea palveluntarve. Varhaiskasvatuspaikkatakuulla olevat lapset löytyvät Raportit-välilehdeltä Varhaiskasvatuspaikkatakuu-raportilta. Raportin päivämäärä näyttää ne lapset, ketkä ovat ko. päivänä varhaiskasvatuspaikkatakuulla sekä ko. takuupaikkaan liittyvän ajanjakson. 
 
 ### Esiopetuksen poissaolohakemukset
-- Kuntalainen voi täyttää omassa käyttöliittymässään esiopetuksen poissaolohakemuksen (yli 5 päivää), joka tulee johtajalle hyväksyttäväksi/hylättäväksi. Mikäli poissaolo hyväksytään, tallentuvat anotut päivät automaattisesti päiväkirjalle. Huoltajalle lähtee hyväksytystä/hylätystä päätöksestä sähköposti-ilmoitus. 
+- Kuntalainen voi täyttää omassa käyttöliittymässään esiopetuksen poissaolohakemuksen (yli viisi esiopetuspäivää), joka tulee johtajalle hyväksyttäväksi/hylättäväksi. Enintään viiden esiopetuspäivän hakemuksen voi käsitellä myös lapsen ryhmän henkilökunta. Toiminto ei ole käytössä kaikissa kunnissa. Mikäli poissaolo hyväksytään, tallentuvat anotut päivät automaattisesti päiväkirjalle. Huoltajalle lähtee hyväksytystä/hylätystä päätöksestä sähköposti-ilmoitus. 
 
 ### Palveluntarpeen muutoshakemukset
 - Tässä näkyy, mikäli perhe on tehnyt palveluntarpeen muutoshakemuksen
@@ -49,13 +49,13 @@ päivälle (säännöllinen varhaiskasvatusaika) tai viikonpäivittäin vaihtuvi
 Lapselle voi myös merkitä vaihtelevan varhaiskasvatusajan, joka tarkoittaa että ajat eivät ole tiedossa etukäteen
 lainkaan.
 
-Uutta päivittäistä varhaiskasvatusaikaa ei voi merkitä menneisyyteen.
+Uutta päivittäistä varhaiskasvatusaikaa ei voi merkitä menneisyyteen, vaan se voi alkaa aikaisintaan seuraavasta päivästä.
 
 Mikäli lapselle merkitään epäsäännöllinen varhaiskasvatusaika, jossa joidenkin viikonpäivien merkintä jätetään tyhjäksi,
-luodaan lapselle automaattisesti poissaolomerkinnät näille päiville sijoituksen loppuun asti. Poissaolomerkinnät
+luodaan lapselle automaattisesti poissaolomerkinnät näille päiville varhaiskasvatusajan voimassaolon loppuun asti niinä päivinä, kun lapsella on sijoitus ja yksikkö on toiminnassa. Poissaolomerkinnät
 poistetaan tai muutetaan, jos lapselle luodaan myöhemmin uusi erilainen päivittäinen varhaiskasvatusaika.
 
-Jos varauksia muutetaan, näytetään lapsen huoltajalle kehotus tarkistaa varaukset, kun hän seuraavan kerran käyttää eVakan kalenteria.
+Jos päivittäistä varhaiskasvatusaikaa muutetaan, näytetään lapsen huoltajalle kehotus tarkistaa varaukset, kun hän seuraavan kerran käyttää eVakan kalenteria.
 
 Päivittäinen varhaiskasvatusaika tulee tarkistaa, kun lapsen sijoitus muuttuu uuteen yksikköön. Ajat eivät poistu, vaikka sijoitusyksikkö vaihtuu.
 

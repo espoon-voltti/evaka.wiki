@@ -35,24 +35,26 @@ Kun 5-vuotiaiden varhaiskasvatuksesta osa on maksutonta ja osasta peritään mak
 
 ## Lapsikohtaiset maksuvapautukset
 
-Kun yksittäisen lapsen tai perheen maksu jätetään perimättä (esimerkiksi huojennuksena), maksuasetukset määritetään normaalisti tulorajoilla ja lapsen maksu nollataan maksumuutoksella tai päätöstyypillä. Tällöin kyse ei ole kunnan yleisestä maksuttomuudesta, ja Vardaan maksun perusteeksi lähetetään **maksu** 0 €:n asiakasmaksulla.
+Kun yksittäisen lapsen tai perheen maksu jätetään perimättä (esimerkiksi huojennuksena), maksuasetukset määritetään normaalisti tulorajoilla ja lapsen maksu nollataan maksumuutoksella. Päätöstyypillä päätös voidaan lisäksi merkitä huojennuspäätökseksi. Tällöin kyse ei ole kunnan yleisestä maksuttomuudesta, ja Vardaan maksun perusteeksi lähetetään **maksu** 0 €:n asiakasmaksulla.
 
 ### Maksumuutosten käyttö
 
-Maksuttomille lapsille kirjataan lapsen tietoihin **maksumuutos** (tyyppi: vapautus) halutulle ajanjaksolle. Tämä nollaa kyseisen lapsen maksun, mutta muiden lasten ja perheiden maksut lasketaan normaalisti tulotietojen perusteella.
+Maksuttomille lapsille kirjataan lapsen tietoihin **maksumuutos** (muutostyyppi Huojennus, 100 %) halutulle ajanjaksolle. Tämä nollaa kyseisen lapsen maksun, mutta muiden lasten ja perheiden maksut lasketaan normaalisti tulotietojen perusteella.
 
-Maksumuutos voidaan kirjata lapsikohtaisesti Lapsen sivu → Talous → Maksumuutokset.
+Maksumuutos voidaan kirjata lapsikohtaisesti lapsen sivun Alennukset, vapautukset ja korotukset -osiossa.
 
 ### Päätöstyypin käyttö
 
-Vaihtoehtoisesti maksupäätöksen tyypiksi voidaan asettaa luonnosvaiheessa:
+Päätöstyyppi ei itsessään muuta maksua. Maksumuutoksen lisäksi maksupäätöksen tyypiksi voidaan asettaa luonnosvaiheessa:
 
-- **Huojennushakemus hyväksytty** — kokonainen vapautus maksuista
-- **Huojennushakemus hyväksytty osittain** — osittainen vapautus
+- **Huojennus hyväksytty** — kokonainen vapautus maksuista
+- **Osittainen huojennus hyväksytty** — osittainen vapautus (ei käytössä kaikissa kunnissa)
+
+Huojennustyyppiset päätökset lähetetään aina manuaalisesti.
 
 ### Tulotiedot ja muistutukset
 
-Tulotietomuistutukset lähetetään normaalisti perheille joilta peritään maksua. Vapautetuille perheille voidaan kirjata "Korkein maksuluokka hyväksytty" ilman päättymispäivää muistutusten estämiseksi.
+Tulotietomuistutukset lähetetään normaalisti perheille joilta peritään maksua. Vapautetuille perheille voidaan kirjata tulotiedot, joiden maksun peruste on "Huoltaja on suostunut korkeimpaan maksuluokkaan", ilman päättymispäivää muistutusten estämiseksi.
 
 ## Yhteenveto
 
@@ -60,4 +62,4 @@ Tulotietomuistutukset lähetetään normaalisti perheille joilta peritään maks
 |---------|----------|-------------------------|-----------------------|
 | Kunnan päätöksellä maksuton lapsijoukko | Palveluntarve, jonka maksukerroin on 0 | Yleinen maksuttomuus | Eivät lähde maksuttomien palveluntarpeiden perusteella |
 | 5-vuotiaiden osittain maksuton varhaiskasvatus | 5-vuotiaiden sijoitustyyppi, maksukerroin yli 0 | Osittainen maksuttomuus | Lähtevät normaalisti |
-| Lapsikohtainen vapautus | Maksumuutos (vapautus) tai huojennuspäätös | Maksu | Vapautetuille voi kirjata "Korkein maksuluokka hyväksytty" |
+| Lapsikohtainen vapautus | Maksumuutos (huojennus), tarvittaessa huojennuspäätöksenä | Maksu | Vapautetuille voi kirjata "Huoltaja on suostunut korkeimpaan maksuluokkaan" |
