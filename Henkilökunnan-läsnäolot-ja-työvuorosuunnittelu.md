@@ -121,4 +121,4 @@ Automaattisesti katkaistut läsnäolot merkitään automaattikatkaistuiksi, ja t
 
 eVakassa voidaan merkitä myös ulkopuolisen henkilöstön (esim. sijaisten) läsnäoloja. Näitä voi kirjata yksikön henkilökunta, jolla on oikeudet ryhmään. Ulkopuoliselle henkilöstölle merkitään nimi, ryhmä, saapumis- ja lähtöaika sekä tieto siitä, vaikuttaako henkilö mitoitukseen.
 
-Ulkopuolisen henkilöstön läsnäoloille ei kirjata tyyppiä eikä niitä verrata työvuorosuunnitelmiin.
+Ulkopuolisen henkilöstön läsnäoloille ei kirjata tyyppiä eikä niitä verrata työvuorosuunnitelmiin. Myös ulkopuolisten henkilöiden läsnäolot katkaistaan automaattisesti 12 tunnin jälkeen, jos niille ei ole merkitty päättymisaikaa.
