@@ -100,6 +100,8 @@ Lapsen sijoitustyypistä ja läsnäoloajoista voidaan päätellä tarvitseeko me
 
 Auki jääneet läsnäolot katkaistaan keskiyöllä ajettavassa ajossa, ja lähtöajaksi asetetaan 23:59. Tämä ei koske vuorohoidossa olevia lapsia silloin, kun yksikön vuorohoidon toiminta-aika jatkuu kyseisenä viikonpäivänä keskiyöhön asti, paitsi jos sijoitus on päättynyt kyseiseen yksikköön eli läsnäolo unohtui auki (vara)sijoituksen viimeisenä päivänä.
 
+Kun yksikön kalenterissa vie hiiren automaattisesti asetetun lähtöajan päälle, näkyy että kirjauksen on tehnyt eVaka. Automaattisesti asetettua lähtöaikaa ei merkitä tähdellä, jolla kalenterissa merkitään jälkikäteen kirjatut ja muokatut ajat (ks. [Jälkikäteen kirjatut ja muokatut läsnäoloajat](https://github.com/espoon-voltti/evaka/wiki/Yksikkö#jälkikäteen-kirjatut-ja-muokatut-läsnäoloajat)).
+
 # Vuorohoito, toimintapäivät, toiminta-ajat
 
 Yksikölle asetetaan toimintapäivät ja -ajat. Huoltaja voi tehdä varauksia/poissaoloja vain näiden sisällä.
