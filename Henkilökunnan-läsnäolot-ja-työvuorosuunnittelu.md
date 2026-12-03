@@ -106,6 +106,8 @@ Yksikön johtajat ja pääkäyttäjät voivat hallinnoida henkilökunnan läsnä
 
 Henkilökunta voi muokata vain omia työvuorototeumamerkintöjään.
 
+Jälkikäteen kirjatut ja muokatut saapumis- ja lähtöajat merkitään yksikön kalenterin henkilökuntanäkymässä tähdellä (ks. [Jälkikäteen kirjatut ja muokatut läsnäoloajat](https://github.com/espoon-voltti/evaka/wiki/Yksikkö#jälkikäteen-kirjatut-ja-muokatut-läsnäoloajat)).
+
 ## Läsnäolojen automaattinen katkaiseminen
 
 Avoimiksi jääneet sisäänkirjautumiset katkaistaan automaattisesti tunnin välein ajettavassa operaatiossa. Katkaisusäännöt ovat:
@@ -119,4 +121,4 @@ Automaattisesti katkaistut läsnäolot merkitään automaattikatkaistuiksi, ja t
 
 eVakassa voidaan merkitä myös ulkopuolisen henkilöstön (esim. sijaisten) läsnäoloja. Näitä voi kirjata yksikön henkilökunta, jolla on oikeudet ryhmään. Ulkopuoliselle henkilöstölle merkitään nimi, ryhmä, saapumis- ja lähtöaika sekä tieto siitä, vaikuttaako henkilö mitoitukseen.
 
-Ulkopuolisen henkilöstön läsnäoloille ei kirjata tyyppiä eikä niitä verrata työvuorosuunnitelmiin. Myös ulkopuolisten henkilöiden läsnäolot katkaistaan automaattisesti 12 tunnin jälkeen, jos niille ei ole merkitty päättymisaikaa.
+Ulkopuolisen henkilöstön läsnäoloille ei kirjata tyyppiä eikä niitä verrata työvuorosuunnitelmiin.
