@@ -11,6 +11,28 @@ Kalenterista voidaa tarkastella myös viikko- tai kuukausitasolla ryhmien ja las
 
 <img width="440" alt="Ryhmäkalenteri" src="https://github.com/user-attachments/assets/41ecf448-c5d9-4f9d-85b1-b56cfe257407" />
 
+### Jälkikäteen kirjatut ja muokatut läsnäoloajat
+  
+Yksikön kalenterissa lapsen, henkilökunnan tai ulkopuolisen henkilöstön saapumis- tai lähtöajan perässä voi näkyä tähti (\*). Tähti kertoo, että aika on kirjattu jälkikäteen tai sitä on muutettu kirjaamisen jälkeen.
+  
+Aika saa tähden, kun
+  
+ - joku muuttaa aikaa sen jälkeen, kun se on kirjattu ensimmäisen kerran, tai
+ - aika kirjataan ensimmäisen kerran vasta myöhempänä päivänä. Saapumisaika on myöhässä kirjattu, jos se kirjataan vasta läsnäolon päättymispäivän jälkeen, ja lähtöaika, jos se kirjataan vasta lähtöpäivän jälkeen.
+  
+Esimerkiksi jos maanantain lähtöaika kirjataan vasta tiistaina, tai jos maanantaina kirjattu lähtöaika 16:00 korjataan myöhemmin ajaksi 16:30, lähtöajan perässä näkyy tähti. Yön yli jatkuvassa läsnäolossa saapumisaika ei saa tähteä, jos se kirjataan viimeistään lähtöpäivänä. Tähti määräytyy samalla tavalla riippumatta siitä, kirjataanko tai muutetaanko aika mobiilissa vai yksikön kalenterissa.
+  
+Kun hiiren vie ajan päälle, näkyy kuka ajan on kirjannut ja milloin (*Merkintä luotu*). Jos aikaa on muutettu, näkyy myös kuka sitä on viimeksi muuttanut ja milloin (*Muokattu*). Tähdellä merkityn ajan kohdalla tähti näkyy tässä tekstissä sen rivin edessä, josta tähti johtuu: *Merkintä luotu* ‑rivin edessä, jos aika on kirjattu myöhässä, ja *Muokattu*‑rivin edessä, jos aikaa on muutettu.
+  
+Tähteä ei tule eVakan automaattisesti tekemistä kirjauksista:
+  
+ - Auki jäänyt läsnäolo katkaistaan automaattisesti. Automaattisesti asetettu lähtöaika ei saa tähteä. Jos joku korjaa sitä myöhemmin, korjattu aika saa tähden.
+ - Lapsen yön yli jatkuva läsnäolo näkyy kalenterissa kahtena osana: ensimmäinen päättyy 23:59 ja toinen alkaa 00:00. eVaka lisää nämä ajat itse, kun lähtö kirjataan, joten ne eivät saa tähteä, vaikka lähtö kirjattaisiin vasta seuraavana päivänä.
+  
+Tähti on käytössä vain läsnäoloajoissa. Lasten varauksia ja poissaoloja ei merkitä tähdellä. Jos varauksen on tehnyt henkilökunta, varauksen päälle vietäessä näkyy teksti *Henkilökunnan tekemä merkintä*.
+  
+Ennen tämän toiminnon käyttöönottoa kirjatuista ajoista ei ole tallessa tietoa siitä, kuka ajan alun perin kirjasi ja milloin. Niissä ei ole tähteä, ellei aikaa muuteta myöhemmin.
+
 
 ## Ryhmät
 
