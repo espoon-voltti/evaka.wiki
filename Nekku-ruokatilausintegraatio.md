@@ -14,7 +14,7 @@ Viikkotilaus tehdään 11 arkipäivää ennen, eli perjantaina aamuyöstä aina 
 
 eVaka tekee kaksi erilaista tarkentavaa tilausta Nekkuun. Molemmat tarkentavat tilaukset tehdään ryhmäkohtaisesti. Tarkentavat tilaukset ovat päiväkohtaisia.
 
-1) Ensimmäinen tarkentava tilaus tapahtuu neljä päivää ennen tilaushetkeä. Ensimmäinen tarkentava tilaus tehdään aamuyöstä klo 5. 
+1) Ensimmäinen tarkentava tilaus tapahtuu neljä arkipäivää ennen toimituspäivää. Ensimmäinen tarkentava tilaus tehdään aamuyöstä klo 5.
 
 2) Toinen tarkentava tilaus tapahtuu edellisenä arkipäivänä. Toinen tarkentava tilaus tehdään klo 9:30. Tällöin keittiö tietää, että mitä ruokia sulatetaan seuraavalle päivälle.
 
@@ -138,9 +138,9 @@ _Failed to send meal order to Nekku: date=DATE, groupId=GUID,error=VIRHEILMOITUS
 Asettamalla front-end feature flag `nekkuIntegration` `true`ksi voidaan näyttää henkilökuntanäkymästä kaikki ruokatilauksiin liittyvät osiot; esim. päiväkodin ruokailuajat, ryhmän Nekku asiakasnumero, tilausraportti ja lapsen sivun ruokavalio ja "Syö aamupalaa"-tieto.
 
 # Ympäristömuuttujat / Spring propertyt
-- `evaka.job.send_nekku_order.enabled = true` Tilataan Nekku tilaus 1 viikoksi kerrallaan
-- `evaka.job.evaka_send_nekku_specify_orders.enabled = true` Tilataan tarkennustilaus neljä päivää ennen
-- `evaka.job.send_nekku_daily_order.enabled = true` Tilataan tarkennustilaus edellisenä arkipäivänä
+- `evaka.job.send_nekku_orders.enabled = true` Tilataan Nekku tilaus 1 viikoksi kerrallaan
+- `evaka.job.send_nekku_specify_orders.enabled = true` Tilataan tarkennustilaus neljä arkipäivää ennen
+- `evaka.job.send_nekku_daily_orders.enabled = true` Tilataan tarkennustilaus edellisenä arkipäivänä
 - `evaka.job.sync_nekku_customers.enabled = true` Synkataan Nekku asiakkaat eVakaan
 - `evaka.job.sync_nekku_products.enabled = true` Synkataan Nekku tuotteet eVakaan
 - `evaka.job.sync_nekku_special_diets.enabled = true` Synkataan Nekku erityisruokavaliot eVakaan
