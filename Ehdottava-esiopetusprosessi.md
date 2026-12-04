@@ -31,7 +31,9 @@ lapsen_id;esiopetusyksikon_id
 ...
 ```
 
-Tiedoston syöttämisen yhteydessä tarkistetaan perustiedot, kuten tulevan esiopetuskauden olemassaolo, sekä lasketaan luotavien ja yliajettavien hakemusten määrät. Tallentamisen yhteydessä jokaisesta tiedoston parista muodostetaan paperihakemus ja viedään se konfiguraatiomuuttujassa määritettyyn tavoitetilaan. Mikäli lapsen tietona on henkilötunnus, tarkistetaan ensin lapsen olemassaolo eVakassa ja lapsen puuttuessa haetaan tiedot VTJ:stä.
+Tiedoston syöttämisen yhteydessä tarkistetaan perustiedot, kuten tulevan esiopetuskauden olemassaolo, sekä lasketaan luotavien hakemusten määrä ja se, kuinka monella lapsella on jo esiopetushakemus tulevalle kaudelle. Tuonti tekee uuden hakemuksen myös näille lapsille. Tallentamisen yhteydessä jokaisesta tiedoston parista muodostetaan paperihakemus ja viedään se konfiguraatiomuuttujassa määritettyyn tilaan. Mikäli lapsen tietona on henkilötunnus, tarkistetaan ensin lapsen olemassaolo eVakassa ja lapsen puuttuessa haetaan tiedot VTJ:stä.
+
+Hakemukset ja päätösluonnokset luodaan järjestelmän (eVaka) nimissä. Päätöksen päättäjä määräytyy kuten muissakin paikkapäätöksissä, ks. [[Päätökset]].
 
 Toiminto on oletuksena käytettävissä pääkäyttäjän roolilla.
 
@@ -39,7 +41,12 @@ Toiminto on oletuksena käytettävissä pääkäyttäjän roolilla.
 
 - **Palveluntarve** (`evaka.placement_tool.service_need_option_id`): Hakemukseen asetettava palveluntarve voidaan määrittää ympäristömuuttujalla. Palveluntarpeen olemassaolo määrittää myös muodostettavien hakemusten tyypin; puuttuva palveluntarve muodostaa pelkästään esiopetushakemuksia, määritelty palveluntarve muodostaa esiopetus + liittyvä varhaiskasvatus hakemuksia.
 
-- **Tavoitetila** (`FeatureConfig.placementToolApplicationStatus`): Hakemuksen tavoitetila voidaan määrittää eVakan servicen ominaisuuslipulla. Tavoitetila määrittää myös sähköpostiherätteen käyttäytymisen; sähköpostiheräte luodusta hakemuksesta lähetetään ainoastaan, jos huoltajaa pyydetään hyväksymään esiopetuspaikkaehdotus. Kaikkia hakemuksen tilasiirtymiä ei ole automatisoitu, joten liian pitkälle asetettu tavoitetila aiheuttaa poikkeuksen puuttuvasta toteutuksesta. Lipun oletusarvo on `vahvistettavana huoltajalla` (`ApplicationStatus.SENT`).
+- **Hakemusten tila tuonnin jälkeen** (`FeatureConfig.placementToolApplicationStatus`): Määrittää, mihin tilaan luodut hakemukset viedään. Asetus määritetään eVakan servicen ominaisuuslipulla ja vaihtelee kunnittain. Oletus on Saapunut (`SENT`). Tuetut arvot:
+  - **Saapunut** (`SENT`): Hakemus näkyy huoltajalle. Huoltaja saa palveluohjauksen nimissä eVaka-viestin esitäytetystä hakemuksesta ja siitä tavallisen sähköposti-ilmoituksen. Palveluohjaus käsittelee hakemuksen tavalliseen tapaan.
+  - **Odottaa sijoitusta** (`WAITING_PLACEMENT`): Hakemus ei näy huoltajalle, eikä huoltaja saa viestiä. Huoltaja näkee vasta päätökset. Palveluohjaus tekee sijoitussuunnitelman.
+  - **Päätöksen valmistelu** (`WAITING_DECISION`): Kuten edellinen, mutta eVaka tekee lisäksi sijoitussuunnitelman tiedostossa annettuun yksikköön sekä päätösluonnokset. Esiopetuksen jakso on tuleva esiopetuskausi, ja liittyvän varhaiskasvatuksen jakso jatkuu heinäkuun loppuun. Palveluohjaus lähettää sijoitusehdotukset johtajille tai päätökset suoraan.
+
+  Muita arvoja ei tueta.
 
 ## Kuntakohtaisia huomioita
 
