@@ -53,6 +53,7 @@
     - [[Tampereen seudun arkistointi-integraatiot|Tampereen seudun arkistointi-integraatiot]]
     - [[Uuden kunnan arkistointi-integraatio|Uuden kunnan arkistointi-integraatio]]
   - [[BI|BI-integraatio]]
+  - [[Turun SAP-talousintegraatio|Turun-SAP-talousintegraatio]]
 - Tarkempi tekninen dokumentaatio:
   - [[Sessiohallinta ja kirjautumismekanismit|Sessiohallinta-ja-kirjautumismekanismit]]
   - [[Käyttöoikeusmalli|Käyttöoikeusmalli]]
