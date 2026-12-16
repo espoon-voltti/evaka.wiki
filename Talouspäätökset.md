@@ -283,6 +283,33 @@ Tyyppiä voi muuttaa luonnos-tilassa.
    - Vain päämiehen tiedot ratkaisevat, lähteekö päätös Suomi.fi:n kautta vai manuaalisesti. Manuaalisesti lähetettävä päätös postitetaan molemmille.
 8. Päämies ja kanssavelallinen saavat uudesta päätöksestä sähköposti- ja push-ilmoituksen omien ilmoitusasetustensa mukaan. Ilmoitukset lähtevät myös, kun manuaalisesti lähetettävä päätös merkitään lähetetyksi.
 
+### Päätöksentekijä
+
+Päätöksen PDF:n Päätöksentekijä-kohtaan tulostuva henkilö ratkeaa, kun päätös hyväksytään. Järjestelmä käy säännöt läpi järjestyksessä ja käyttää ensimmäistä, joka täyttyy.
+
+Maksupäätös:
+
+1. Hyväksyjä valitsi päätöksentekijän hyväksymisen yhteydessä → valittu työntekijä. Valinta ei ole käytössä kaikissa kunnissa.
+2. Kunnassa on käytössä asetus, jolla käytetään aina yksikön talouspäätösten käsittelijää, ja yksikölle on asetettu käsittelijä → yksikön talouspäätösten käsittelijä.
+3. Päätös on takautuva → hyväksyjä.
+4. Päätös on tavallinen päätös (ei huojennuspäätös) ja yksikölle on asetettu talouspäätösten käsittelijä → yksikön talouspäätösten käsittelijä.
+5. Muuten → hyväksyjä.
+
+Yksikkö on maksupäätöksessä perheen nuorimman lapsen sijoitusyksikkö.
+
+Arvopäätös:
+
+1. Hyväksyjä valitsi päätöksentekijän hyväksymisen yhteydessä → valittu työntekijä.
+2. Yksikölle on asetettu talouspäätösten käsittelijä ja kunnassa on käytössä asetus, jolla käsittelijää käytetään aina → yksikön talouspäätösten käsittelijä.
+3. Päätös on tavallinen päätös (ei huojennuspäätös) ja yksikölle on asetettu talouspäätösten käsittelijä → yksikön talouspäätösten käsittelijä.
+4. Muuten → hyväksyjä.
+
+Arvopäätöksessä takautuvuus ei vaikuta päätöksentekijään.
+
+Talouspäätösten käsittelijä asetetaan yksikön tiedoissa kentässä Talouspäätösten käsittelijä.
+
+Kuntakohtainen päätöspohja voi näyttää huojennuspäätöksessä näiden sijaan pääkäyttäjän Asetukset-sivulla määrittämän päätöksentekijän nimen ja tittelin. Samoja asetuksia voidaan käyttää paikkapäätöksissä, ks. [[Päätökset]].
+
 ### Näkyvyys kuntalaiselle
 
 Lähetetty päätös näkyy eVakan kuntalaisnäkymässä päämiehelle ja kanssavelalliselle, ja he voivat ladata sen PDF:n. Puoliso, joka ei ole kanssavelallinen, ei näe päätöstä, eikä häntä näytetä päätöksen kanssavelallisena.
@@ -317,6 +344,6 @@ Esimerkki: Voimassa oleva päätös kattaa 1.1.–31.12. Hyväksytään kaksi uu
 
 ### Takautuvat päätökset
 
-Päätös on takautuva, jos sen voimassaolon alkupäivä on ennen lähetyskuukauden 1. päivää. Takautuvat päätökset löytyvät maksu- ja arvopäätösten listoilta Muuta huomioitavaa -kohdan Takautuva päätös -suodattimella. Jos päätöksentekijää ei valita (valinta ei ole käytössä kaikissa kunnissa), takautuvan maksupäätöksen päätöksentekijäksi tulee hyväksyjä eikä yksikön talouspäätösten käsittelijä. Kuntakohtaisella asetuksella päätöksentekijänä voidaan kuitenkin käyttää aina yksikön talouspäätösten käsittelijää, jos se on asetettu.
+Päätös on takautuva, jos sen voimassaolon alkupäivä on ennen lähetyskuukauden 1. päivää. Takautuvat päätökset löytyvät maksu- ja arvopäätösten listoilta Muuta huomioitavaa -kohdan Takautuva päätös -suodattimella. Takautuvuus vaikuttaa myös maksupäätöksen päätöksentekijään, ks. [Päätöksentekijä](#päätöksentekijä).
 
 eVaka luo uusia luonnoksia automaattisesti kuntakohtaisesti määriteltyyn aikaisimpaan päivämäärään asti. Tämän rajoituksen voi ohittaa päämiehen "Luo takautuvia maksupäätösluonnoksia" ja "Luo takautuvia arvopäätösluonnoksia" -toiminnallisuuksien avulla. Yli viisi vuotta vanhoille ajanjaksoille luonnoksia ei luoda koskaan, ei myöskään takautuvasti.
