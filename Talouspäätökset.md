@@ -285,30 +285,36 @@ Tyyppiä voi muuttaa luonnos-tilassa.
 
 ### Päätöksentekijä
 
-Päätöksen PDF:n Päätöksentekijä-kohtaan tulostuva henkilö ratkeaa, kun päätös hyväksytään. Järjestelmä käy säännöt läpi järjestyksessä ja käyttää ensimmäistä, joka täyttyy.
+Päätöksen PDF:n Päätöksentekijä-kohtaan tulostuva henkilö ratkeaa, kun päätös hyväksytään. Sama henkilö näkyy eVakassa päätöksen tiedoissa kohdassa Päätöksen käsittelijä. Järjestelmä käy säännöt läpi järjestyksessä ja käyttää ensimmäistä, joka täyttyy.
 
 Maksupäätös:
 
-1. Hyväksyjä valitsi päätöksentekijän hyväksymisen yhteydessä → valittu työntekijä. Valinta ei ole käytössä kaikissa kunnissa.
-2. Kunnassa on käytössä asetus, jolla käytetään aina yksikön talouspäätösten käsittelijää, ja yksikölle on asetettu käsittelijä → yksikön talouspäätösten käsittelijä.
-3. Päätös on takautuva → hyväksyjä.
+1. Hyväksyjä valitsi päätöksentekijän hyväksymisen yhteydessä → valittu työntekijä.
+2. Kunnalle on määritetty, että päätöksentekijänä käytetään aina yksikön talouspäätösten käsittelijää, ja yksikölle on asetettu käsittelijä → yksikön talouspäätösten käsittelijä.
+3. Päätös on takautuva eli sen voimassaolo alkaa ennen hyväksymiskuukauden 1. päivää → hyväksyjä.
 4. Päätös on tavallinen päätös (ei huojennuspäätös) ja yksikölle on asetettu talouspäätösten käsittelijä → yksikön talouspäätösten käsittelijä.
 5. Muuten → hyväksyjä.
-
-Yksikkö on maksupäätöksessä perheen nuorimman lapsen sijoitusyksikkö.
 
 Arvopäätös:
 
 1. Hyväksyjä valitsi päätöksentekijän hyväksymisen yhteydessä → valittu työntekijä.
-2. Yksikölle on asetettu talouspäätösten käsittelijä ja kunnassa on käytössä asetus, jolla käsittelijää käytetään aina → yksikön talouspäätösten käsittelijä.
+2. Kunnalle on määritetty, että päätöksentekijänä käytetään aina yksikön talouspäätösten käsittelijää, ja yksikölle on asetettu käsittelijä → yksikön talouspäätösten käsittelijä.
 3. Päätös on tavallinen päätös (ei huojennuspäätös) ja yksikölle on asetettu talouspäätösten käsittelijä → yksikön talouspäätösten käsittelijä.
 4. Muuten → hyväksyjä.
 
 Arvopäätöksessä takautuvuus ei vaikuta päätöksentekijään.
 
-Talouspäätösten käsittelijä asetetaan yksikön tiedoissa kentässä Talouspäätösten käsittelijä.
+Sääntöjen tarkennukset:
 
-Kuntakohtainen päätöspohja voi näyttää huojennuspäätöksessä näiden sijaan pääkäyttäjän Asetukset-sivulla määrittämän päätöksentekijän nimen ja tittelin. Samoja asetuksia voidaan käyttää paikkapäätöksissä, ks. [[Päätökset]].
+- **Valinta hyväksymisen yhteydessä** (sääntö 1) ei ole käytössä kaikissa kunnissa. Kun se on käytössä, se koskee sekä maksu- että arvopäätöksiä.
+  - Valittavana ovat työntekijät, joilla on Talous-rooli.
+  - Jos valintaikkunassa jätetään oletus Yksikön tiedoissa asetettu päätöksentekijä, päätöksentekijä ratkeaa muiden sääntöjen mukaan.
+  - Kun kerralla hyväksytään useita päätöksiä, valinta koskee niitä kaikkia.
+- **Yksikkö** on maksupäätöksessä päätöksellä olevista lapsista nuorimman sijoitusyksikkö. Arvopäätöksessä se on päätöksen lapsen sijoitusyksikkö.
+- **Yksikön talouspäätösten käsittelijä** asetetaan yksikön tiedoissa kentässä Talouspäätösten käsittelijä. Käsittelijän vaihtaminen ei muuta jo hyväksyttyjä päätöksiä.
+- **Säännön 2 määritys** on kuntakohtainen, eikä sitä voi muuttaa käyttöliittymästä.
+
+Osassa kunnista päätöspohja tulostaa huojennuspäätökseen näiden sijaan pääkäyttäjän Asetukset-sivulla määritetyn päätöksentekijän nimen ja tittelin. Jos kentät ovat tyhjät, päätöksentekijän nimi jää päätöksestä pois. eVakassa päätöksen tiedoissa näkyy silloinkin sääntöjen mukainen henkilö. Samoja asetuksia voidaan käyttää paikkapäätöksissä, ks. [[Päätökset]].
 
 ### Näkyvyys kuntalaiselle
 

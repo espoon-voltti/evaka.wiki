@@ -9,12 +9,12 @@ Virkailija tekee eVakassa virkamiespäätöksiä. Päätökset lähetetään pdf
 
 ### Päätökseen tulostuva päättäjä
 
-Päätöksen PDF:n Päätöksentekijä-kohtaan tulostuva henkilö riippuu kunnan päätöspohjasta. Pohja voi käyttää kolmea eri lähdettä:
+Päätöksen PDF:n Päätöksentekijä-kohtaan tulostuva henkilö riippuu kunnan päätöspohjasta. Osassa päätöksistä kohdan otsikko on Päättäjä. Pohja voi käyttää kolmea eri lähdettä:
 
 | Vaihtoehto | Kuka päätökseen tulostuu | Mistä tieto tulee |
 | --- | --- | --- |
-| Päätöksen lähettäjä (oletus) | Työntekijä, joka lähettää sijoitusehdotuksen yksikön johtajalle (Lähetä sijoitusehdotus) tai lähettää päätökset suoraan (Lähetä päätökset) | Määräytyy automaattisesti hakemuksen käsittelystä |
-| Yksikön johtaja | Sen yksikön johtaja, johon lapsi sijoitetaan | Yksikön tietojen kenttä Yksikön johtaja |
+| Päätöksen lähettäjä (yleisin) | Työntekijä, joka lähettää sijoitusehdotuksen yksikön johtajalle (Lähetä sijoitusehdotus) tai lähettää päätökset suoraan (Lähetä päätökset) | Määräytyy automaattisesti hakemuksen käsittelystä |
+| Yksikön johtaja | Päätökselle valitun yksikön johtaja | Yksikön tietojen kenttä Johtajan nimi kohdassa Varhaiskasvatusyksikön johtajan yhteystiedot |
 | Asetuksissa määritetty päättäjä | Sama henkilö kaikissa päätöksissä, esimerkiksi varhaiskasvatusjohtaja | Pääkäyttäjän Asetukset-sivun kentät Päätöksentekijän nimi ja Päätöksentekijän titteli |
 
 Päätöksen lähettäjä:
@@ -25,29 +25,31 @@ Päätöksen lähettäjä:
 
 Yksikön johtaja:
 
-* Esiopetuksen ja valmistavan opetuksen päätöksissä käytetään yksikön tietojen kenttää Yksikön esiopetuksen johtaja. Jos se on tyhjä, käytetään yksikön johtajaa.
-* Nimi luetaan yksikön tiedoista päätöksen lähetyshetkellä. Johtajan vaihtuessa yksikön tiedot on päivitettävä ennen seuraavien päätösten lähettämistä.
+* Yksikkö on se, joka päätösluonnoksessa on valittu kohtaan Päätökselle valittava yksikkö. Se voi olla eri kuin sijoitusyksikkö.
+* Esiopetuksen ja valmistavan opetuksen päätöksissä käytetään yksikön tietojen kenttää Esiopetuksen johtajan nimi kohdassa Esiopetuksen johtajan yhteystiedot. Jos se on tyhjä, käytetään yksikön johtajaa.
+* Esiopetukseen liittyvän varhaiskasvatuksen ja esiopetuksen kerhon päätöksissä käytetään aina yksikön johtajaa. Saman lapsen esiopetuspäätöksessä ja siihen liittyvässä varhaiskasvatuspäätöksessä voi siksi olla eri nimi.
+* Nimi on yksikön tietoihin kirjoitettu teksti. Se ei riipu siitä, kuka sijoitusehdotuksen hyväksyy.
+* Yksikön johtajan nimi näkyy päätöksessä myös yksikön yhteystiedoissa. Se ei vielä tarkoita, että johtaja on päätöksen päättäjä.
 
 Asetuksissa määritetty päättäjä:
 
 * Nimi ja titteli on täytettävä Asetukset-sivulle ennen käyttöönottoa. Tyhjillä kentillä päättäjän nimi jää päätöksestä pois.
-* Muutos asetuksissa vaikuttaa heti seuraaviin lähetettäviin päätöksiin.
+* Samat asetukset voivat tulostua myös maksu- ja arvopäätösten huojennuspäätöksiin, ks. [[Talouspäätökset]]. Asetusten muutos vaikuttaa silloin niihinkin.
 
 Päätöspohja voi yhdistellä vaihtoehtoja:
 
 * Päättäjä voi olla eri päätöstyypeillä eri. Esimerkiksi esiopetuspäätöksessä voi olla yksikön johtaja ja varhaiskasvatuspäätöksessä päätöksen lähettäjä.
-* Palveluseteliyksikköön tehtävällä varhaiskasvatuspäätöksellä on oma päätöspohjansa. Sille voidaan siksi valita eri päättäjä kuin kunnallisen yksikön päätökselle.
-* Pohja voi näyttää asetuksissa määritetyn päättäjän vain silloin, kun päätös on lähetetty järjestelmän nimissä eikä yksittäisen työntekijän.
+* Palveluseteliyksikköön tehtävällä varhaiskasvatuksen, esiopetukseen liittyvän varhaiskasvatuksen ja esiopetuksen kerhon päätöksellä on oma päätöspohjansa. Sille voidaan siksi valita eri päättäjä kuin muiden yksiköiden päätöksille. Esiopetuksen, valmistavan opetuksen ja kerhon päätöksillä erillistä palvelusetelipohjaa ei ole.
 
-Jo lähetettyjen päätösten PDF ei muutu, vaikka yksikön johtaja, asetukset tai päätöspohja muuttuisivat myöhemmin.
+Yksikön johtajan nimi, asetukset ja päätöspohja luetaan, kun päätöksen PDF muodostetaan. PDF muodostetaan heti Lähetä päätökset -toiminnon jälkeen tai, sijoitusehdotusta käytettäessä, kun ehdotus hyväksytään. Sen jälkeen PDF ei muutu, vaikka yksikön johtaja, asetukset tai päätöspohja muuttuisivat. Johtajan vaihtuessa yksikön tiedot on siksi päivitettävä ennen seuraavien päätösten lähettämistä tai hyväksymistä.
 
 #### Päättäjän vaihtaminen (pääkäyttäjille ja kuntien kehittäjille)
 
-* Käytössä oleva vaihtoehto on määritetty kunnan päätöspohjassa. Sitä ei voi vaihtaa käyttöliittymästä.
+* Käytössä oleva vaihtoehto vaihtelee kunnittain ja on määritetty kunnan päätöspohjassa. Sitä ei voi vaihtaa käyttöliittymästä.
 * Vaihtoehdon vaihtaminen vaatii muutoksen kunnan päätöspohjaan ja uuden version julkaisun. Kaikki kolme lähdettä ovat jo päätöspohjien käytettävissä, joten muuta ohjelmointityötä ei tarvita.
-* Muutos tulee voimaan julkaisuhetkellä, ei päivämäärän mukaan. Jos päättäjä vaihtuu tiettynä päivänä, julkaisu on ajoitettava sen mukaan.
-* Päättäjän titteli tulee asetuksista vain kolmannessa vaihtoehdossa. Lähettäjän ja yksikön johtajan titteli on kiinteä teksti päätöspohjassa.
-* Käytössä oleva vaihtoehto vaihtelee kunnittain.
+* Muutos tulee voimaan julkaisuhetkellä, ei päivämäärän mukaan. Jos päättäjä vaihtuu tiettynä päivänä, julkaisu on ajoitettava sen mukaan. Ennen julkaisua lähetetty sijoitusehdotus, joka hyväksytään vasta julkaisun jälkeen, saa uuden pohjan mukaisen päättäjän.
+* Päättäjän titteli tulee asetuksista vain kolmannessa vaihtoehdossa. Lähettäjän ja yksikön johtajan titteli on kiinteä teksti päätöspohjassa tai puuttuu kokonaan.
+* Päätöspohja vaikuttaa vain päätöksen PDF:ään. Asianhallinnan tilahistorian Päätöksenteko-vaiheen tekijäksi kirjautuu se, joka käynnistää päätösten muodostamisen: Lähetä päätökset -toiminnon käyttäjä tai sijoitusehdotuksen hyväksyjä. Ks. [[Asianhallintaprosessit ja metatiedot]].
 
 Maksu- ja arvopäätösten päätöksentekijä määräytyy eri tavalla, ks. [[Talouspäätökset]].
 
